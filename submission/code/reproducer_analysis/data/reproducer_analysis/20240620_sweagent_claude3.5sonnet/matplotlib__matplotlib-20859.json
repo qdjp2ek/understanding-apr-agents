@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce_bug.py that successfully reproduced the exact error mentioned in the issue ('TypeError: Legend needs either Axes or Figure as parent'). After implementing the fix by modifying the legend.py file to check for objects with a 'figure' attribute instead of strict type checking, the agent re-ran the reproducer multiple times and confirmed the script completed successfully without errors, indicating the bug was fully resolved.",
+  "traj_id": "matplotlib__matplotlib-20859",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 51,
+    "steps_total": 51,
+    "fields_truncated": []
+  }
+}

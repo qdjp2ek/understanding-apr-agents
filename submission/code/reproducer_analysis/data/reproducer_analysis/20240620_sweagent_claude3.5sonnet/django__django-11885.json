@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Trajectory too long for analysis: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'prompt is",
+  "traj_id": "django__django-11885",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 40,
+    "steps_total": 40,
+    "fields_truncated": []
+  }
+}

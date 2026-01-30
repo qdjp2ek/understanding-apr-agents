@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py with the exact code from the issue report, successfully reproduced the TypeError when multiplying masked NDData with constants, implemented a fix by modifying the _arithmetic_mask method to handle None masks properly, and verified the fix by re-running the reproducer which showed correct mask outputs instead of the previous error.",
+  "traj_id": "astropy__astropy-14995",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 9,
+    "steps_total": 9,
+    "fields_truncated": []
+  }
+}

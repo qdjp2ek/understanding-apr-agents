@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the bug - units were parsed incorrectly showing '1000 J s / (kpc2 m)' instead of the expected format. However, despite making multiple attempts to fix the CDS unit parser, the agent's changes did not resolve the issue. The final output still showed the same incorrect unit parsing with warnings about CDS units not being recognized. The bug persisted throughout all verification attempts.",
+  "traj_id": "astropy__astropy-14369",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 59,
+    "steps_total": 59,
+    "fields_truncated": []
+  }
+}

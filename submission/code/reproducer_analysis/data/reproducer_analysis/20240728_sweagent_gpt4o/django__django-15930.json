@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script (reproduce.py) that demonstrated the bug with the exact error 'near THEN: syntax error'. However, despite multiple attempts to fix the issue by modifying the Case class's as_sql method to skip empty conditions, the bug persisted throughout all test runs. The agent made numerous edits but the same SQL syntax error continued to occur, indicating the fix was ineffective.",
+  "traj_id": "django__django-15930",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 56,
+    "steps_total": 56,
+    "fields_truncated": []
+  }
+}

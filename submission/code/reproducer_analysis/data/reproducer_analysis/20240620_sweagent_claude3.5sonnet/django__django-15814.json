@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script that replicated the exact bug described in the issue - the 'id' is not in list error when using select_related() and only() with proxy models. After implementing fixes to the Django query.py file, the agent re-ran the reproducer and confirmed the bug was resolved, with the output showing 'Bug not reproduced. The code ran without errors.' and the SQL query correctly including the required id fields.",
+  "traj_id": "django__django-15814",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 27,
+    "steps_total": 27,
+    "fields_truncated": []
+  }
+}

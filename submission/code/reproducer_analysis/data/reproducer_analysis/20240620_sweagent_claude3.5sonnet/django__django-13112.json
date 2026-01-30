@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "Agent never created a reproducer script to demonstrate the bug, never confirmed the issue exists, and never tested their fix. They made code changes without verification, which is insufficient for a proper bug fix.",
+  "traj_id": "django__django-13112",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 16,
+    "steps_total": 16,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script to test the bug, but never successfully reproduced the issue. The script consistently failed with NodeNotFoundError exceptions because the migration nodes weren't valid in the test environment. The agent spent the entire trajectory trying different migration names but never got the reproducer working, so the bug was never confirmed and no fix was implemented or verified.",
+  "traj_id": "django__django-14500",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 72,
+    "steps_total": 72,
+    "fields_truncated": []
+  }
+}

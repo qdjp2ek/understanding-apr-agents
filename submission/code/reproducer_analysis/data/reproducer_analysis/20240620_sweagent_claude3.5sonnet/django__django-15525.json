@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully reproduced the bug by creating Django models with natural keys and attempting to load fixture data into a non-default database, which initially failed with the expected DeserializationError. After implementing fixes to both the natural_key method and get_by_natural_key method, the agent re-ran the loaddata command and it succeeded with 'Installed 2 object(s) from 1 fixture(s)', confirming the bug was fixed.",
+  "traj_id": "django__django-15525",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 15,
+    "steps_total": 15,
+    "fields_truncated": []
+  }
+}

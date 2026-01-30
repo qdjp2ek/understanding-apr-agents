@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that successfully reproduced the bug, showing only [x3**3, x2**3, x1**3] instead of all degree-3 monomials. After fixing the code by changing the condition from 'max(powers.values()) >= min_degree' to 'min_degree <= sum(powers.values()) <= max_degree', they re-ran the reproducer and confirmed the fix worked, showing the correct output with all 10 degree-3 monomials including mixed terms like x2*x3**2, x1*x2*x3, etc.",
+  "traj_id": "sympy__sympy-21847",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 11,
+    "steps_total": 11,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16485",
+    "agent": "20240728_sweagent_gpt4o",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "\ndiff --git a/django/template/defaultfilters.py b/django/template/defaultfilters.py\nindex 23c3a08c67..3032a36f76 100644\n--- a/django/template/defaultfilters.py\n+++ b/django/template/defaultfilters.py\n@@ -183,7 +183,7 @@ def floatformat(text, arg=-1):\n     tupl = d.as_tuple()\n     units = len(tupl[1])\n     units += -tupl[2] if m else tupl[2]\n-    prec = abs(p) + units + 1\n+    prec = max(1, abs(p) + units + 1)\n \n     # Avoid conversion to scientific notation by accessing `sign`, `digits`,\n     # and `exponent` from Decimal.as_tuple() directly.\n",
+    "ground_truth_patch": "diff --git a/django/template/defaultfilters.py b/django/template/defaultfilters.py\n--- a/django/template/defaultfilters.py\n+++ b/django/template/defaultfilters.py\n@@ -168,7 +168,7 @@ def floatformat(text, arg=-1):\n     except (ValueError, OverflowError, InvalidOperation):\n         return input_val\n \n-    if not m and p < 0:\n+    if not m and p <= 0:\n         return mark_safe(\n             formats.number_format(\n                 \"%d\" % (int(d)),\n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies a precision calculation by wrapping `abs(p) + units + 1` with a `max(1, ...)` function to ensure the precision value is at least 1. The code in code sample 2 modifies a conditional statement by changing the comparison operator from `p < 0` to `p <= 0`, which changes when the condition evaluates to true to include the case where p equals 0.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they modify completely different parts of the code with different purposes. Sample 1 changes a mathematical calculation to enforce a minimum value, while sample 2 changes a conditional logic by modifying a comparison operator. They have different functionality, different syntax patterns, and are located at different line numbers in the same file.\"}"
+}

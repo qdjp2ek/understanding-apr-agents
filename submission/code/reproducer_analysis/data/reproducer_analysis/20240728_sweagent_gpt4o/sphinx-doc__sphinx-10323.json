@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.rst file with a literalinclude directive that used :prepend: with indentation, successfully reproduced the issue where the prepend content lost its leading whitespace, then modified the filter order in sphinx/directives/code.py to apply dedent_filter before prepend_filter and append_filter, and finally verified the fix by rebuilding the documentation and confirming the HTML output now preserves the indentation in the prepend content.",
+  "traj_id": "sphinx-doc__sphinx-10323",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 46,
+    "steps_total": 46,
+    "fields_truncated": []
+  }
+}

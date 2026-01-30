@@ -1,0 +1,165 @@
+======================================================================
+MODEL: 20240620_sweagent_claude3.5sonnet
+======================================================================
+
+OVERALL (n=486):
+  Agent claims resolved (fix verified): 248/486 (51.0%)
+  Ground truth resolved: 168/486 (34.6%)
+  OVERFIT RATE: 128/486 (26.3%)
+
+  Additional stats:
+    Reproducer attempted: 398/486 (81.9%)
+    Issue reproduced: 279/486 (57.4%)
+
+BY DIFFICULTY:
+  Easy (n=189):
+    Agent claims resolved (fix verified): 96/189 (50.8%)
+    Ground truth resolved: 93/189 (49.2%)
+    OVERFIT RATE: 39/189 (20.6%)
+  Moderate (n=253):
+    Agent claims resolved (fix verified): 134/253 (53.0%)
+    Ground truth resolved: 73/253 (28.9%)
+    OVERFIT RATE: 73/253 (28.9%)
+  Hard (n=41):
+    Agent claims resolved (fix verified): 16/41 (39.0%)
+    Ground truth resolved: 2/41 (4.9%)
+    OVERFIT RATE: 14/41 (34.1%)
+  Very Hard (n=3):
+    Agent claims resolved (fix verified): 2/3 (66.7%)
+    Ground truth resolved: 0/3 (0.0%)
+    OVERFIT RATE: 2/3 (66.7%)
+
+OVERFITTING ISSUES (128 total):
+  Easy (39):
+    - django__django-10097
+    - django__django-11490
+    - django__django-11951
+    - django__django-11964
+    - django__django-12209
+    - django__django-13023
+    - django__django-13297
+    - django__django-13417
+    - django__django-13551
+    - django__django-13794
+    - django__django-14315
+    - django__django-14539
+    - django__django-14787
+    - django__django-16595
+    - matplotlib__matplotlib-20676
+    - matplotlib__matplotlib-20859
+    - matplotlib__matplotlib-25479
+    - psf__requests-5414
+    - pydata__xarray-4094
+    - pylint-dev__pylint-7277
+    - pytest-dev__pytest-7432
+    - pytest-dev__pytest-7521
+    - scikit-learn__scikit-learn-13328
+    - scikit-learn__scikit-learn-14983
+    - scikit-learn__scikit-learn-25973
+    - sphinx-doc__sphinx-7910
+    - sphinx-doc__sphinx-8269
+    - sphinx-doc__sphinx-8621
+    - sphinx-doc__sphinx-9320
+    - sphinx-doc__sphinx-9367
+    - sympy__sympy-15017
+    - sympy__sympy-15345
+    - sympy__sympy-15875
+    - sympy__sympy-17139
+    - sympy__sympy-17655
+    - sympy__sympy-18189
+    - sympy__sympy-19954
+    - sympy__sympy-22714
+    - sympy__sympy-24562
+  Moderate (73):
+    - astropy__astropy-12907
+    - astropy__astropy-13033
+    - astropy__astropy-14096
+    - astropy__astropy-14365
+    - astropy__astropy-7606
+    - astropy__astropy-8707
+    - astropy__astropy-8872
+    - django__django-11206
+    - django__django-11532
+    - django__django-11728
+    - django__django-11790
+    - django__django-11848
+    - django__django-12262
+    - django__django-12273
+    - django__django-12663
+    - django__django-12713
+    - django__django-12754
+    - django__django-13158
+    - django__django-13513
+    - django__django-13964
+    - django__django-14034
+    - django__django-14140
+    - django__django-14170
+    - django__django-14311
+    - django__django-15037
+    - django__django-15525
+    - django__django-15814
+    - django__django-15916
+    - django__django-15973
+    - django__django-16082
+    - django__django-16454
+    - matplotlib__matplotlib-14623
+    - matplotlib__matplotlib-20488
+    - matplotlib__matplotlib-22871
+    - matplotlib__matplotlib-23314
+    - matplotlib__matplotlib-24026
+    - matplotlib__matplotlib-24637
+    - matplotlib__matplotlib-24870
+    - matplotlib__matplotlib-25775
+    - matplotlib__matplotlib-26466
+    - mwaskom__seaborn-3069
+    - psf__requests-2931
+    - pydata__xarray-3151
+    - pydata__xarray-4695
+    - pydata__xarray-6599
+    - pydata__xarray-6938
+    - pydata__xarray-7229
+    - pydata__xarray-7233
+    - pytest-dev__pytest-10051
+    - pytest-dev__pytest-7490
+    - scikit-learn__scikit-learn-14053
+    - scikit-learn__scikit-learn-14629
+    - scikit-learn__scikit-learn-15100
+    - scikit-learn__scikit-learn-26194
+    - scikit-learn__scikit-learn-26323
+    - sphinx-doc__sphinx-7748
+    - sphinx-doc__sphinx-8551
+    - sphinx-doc__sphinx-9602
+    - sphinx-doc__sphinx-9658
+    - sympy__sympy-13091
+    - sympy__sympy-13615
+    - sympy__sympy-13798
+    - sympy__sympy-13877
+    - sympy__sympy-14531
+    - sympy__sympy-15599
+    - sympy__sympy-15976
+    - sympy__sympy-17318
+    - sympy__sympy-19346
+    - sympy__sympy-20438
+    - sympy__sympy-21612
+    - sympy__sympy-21930
+    - sympy__sympy-22456
+    - sympy__sympy-24066
+  Hard (14):
+    - django__django-11400
+    - django__django-12325
+    - django__django-13128
+    - django__django-13344
+    - django__django-14007
+    - django__django-15503
+    - pytest-dev__pytest-10356
+    - pytest-dev__pytest-6197
+    - sphinx-doc__sphinx-11510
+    - sphinx-doc__sphinx-8548
+    - sphinx-doc__sphinx-9229
+    - sympy__sympy-14248
+    - sympy__sympy-16597
+    - sympy__sympy-17630
+  Very Hard (2):
+    - pydata__xarray-6992
+    - sympy__sympy-13878
+

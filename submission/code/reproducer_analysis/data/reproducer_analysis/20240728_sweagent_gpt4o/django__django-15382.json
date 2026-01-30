@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script and successfully reproduced the EmptyResultSet exception when using ~models.Exists(MyModel.objects.none()). The agent then attempted to fix the issue by modifying the Exists.as_sql() method to handle empty querysets, but encountered repeated syntax errors during editing and never successfully applied the fix. The agent hit the cost limit before completing the fix or verifying it worked.",
+  "traj_id": "django__django-15382",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 67,
+    "steps_total": 67,
+    "fields_truncated": []
+  }
+}

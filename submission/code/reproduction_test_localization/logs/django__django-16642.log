@@ -1,0 +1,49 @@
+[2026-01-11 22:19:23] Step 1 (File-Level Localization): STARTED
+[2026-01-11 22:19:23] Step 1 (File-Level Localization): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:19:23] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-11 22:19:23] Step 2 (File-Level Irrelevant Filtering): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:19:23] Step 3 (Embedding Retrieval): STARTED
+[2026-01-11 22:19:23] Step 3 (Embedding Retrieval): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:19:23] Step 4 (Combine Localization): STARTED
+[2026-01-11 22:19:23] Step 4 (Combine Localization): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:19:23] Step 5 (Related Elements Localization): STARTED
+[2026-01-11 22:19:23] Step 5 (Related Elements Localization): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:19:23] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-11 22:19:23] Step 6 (Fine-Grain Line-Level Localization): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:19:23] Step 7 (Merge Localization): STARTED
+[2026-01-11 22:19:23] Step 7 (Merge Localization): FAILED (exit code: 127)
+--- BEGIN ERROR ---
+./run_localization_pipeline.sh: line 105: python: command not found
+--- END ERROR ---
+[2026-01-11 22:26:10] Step 1 (File-Level Localization): STARTED
+[2026-01-11 22:26:44] Step 1 (File-Level Localization): COMPLETED
+[2026-01-11 22:26:44] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-11 22:27:15] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-11 22:27:15] Step 3 (Embedding Retrieval): STARTED
+[2026-01-11 22:27:52] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-11 22:27:52] Step 4 (Combine Localization): STARTED
+[2026-01-11 22:27:52] Step 4 (Combine Localization): COMPLETED
+[2026-01-11 22:27:52] Step 5 (Related Elements Localization): STARTED
+[2026-01-11 22:28:26] Step 5 (Related Elements Localization): COMPLETED
+[2026-01-11 22:28:26] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-11 22:29:15] Step 6 (Fine-Grain Line-Level Localization): COMPLETED
+[2026-01-11 22:29:15] Step 7 (Merge Localization): STARTED
+[2026-01-11 22:29:16] Step 7 (Merge Localization): COMPLETED

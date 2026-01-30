@@ -1,0 +1,24 @@
+# Config to build evaluation dataset for Claude 3.5 Sonnet backbone agents
+#
+# Edit the 'agents' list below to include/exclude specific agents.
+# Each agent needs:
+#   - name: The name to use in the output JSON
+#   - folder: The folder name in traj_base_dir (if different from name)
+
+parquet_path: "/Users/ic/Desktop/understanding-apr-agents/submission/data/swe-bench-verified.parquet"
+traj_base_dir: "/Users/ic/Desktop/all_traj_data"
+output_path: "data/evaluation_results_claude35_backbone.json"
+
+# Claude 3.5 Sonnet backbone agents
+agents:
+  - name: "20240620_sweagent_claude3.5sonnet"
+    folder: "20240620_sweagent_claude3.5sonnet"
+
+  - name: "20241029_OpenHands-CodeAct-2.1-sonnet-20241022"
+    folder: "20241029_OpenHands-CodeAct-2.1-sonnet-20241022"
+
+  - name: "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022"
+    folder: "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022"
+
+  - name: "20241202_agentless-1.5_claude-3.5-sonnet-20241022"
+    folder: "20241202_agentless-1.5_claude-3.5-sonnet-20241022"

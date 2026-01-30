@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script but never successfully demonstrated the original auth.E003 bug - the system showed no issues both before and after the fix. Without reproducing the original error, there's no way to verify the fix actually resolved the reported issue.",
+  "traj_id": "django__django-13568",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 36,
+    "steps_total": 36,
+    "fields_truncated": []
+  }
+}

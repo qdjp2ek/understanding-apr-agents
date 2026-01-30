@@ -1,0 +1,19 @@
+preds_path: "/Users/ic/Desktop/Agents/submission/data/raw_patch_data_agent_vs_developer_with_preds.json"
+summary_path: "/Users/ic/Desktop/Agents/submission/data/clone_summary.txt"   
+plot_path: "/Users/ic/Desktop/Agents/submission/data/clone_distribution.png" 
+latex_path: "/Users/ic/Desktop/Agents/submission/data/clone_distribution.tex"
+latex_path_breakdown: "/Users/ic/Desktop/Agents/submission/data/clone_breakdown.tex"
+plot_path_breakdown: "/Users/ic/Desktop/Agents/submission/data/clone_breakdown.png"
+summary_path_breakdown: "/Users/ic/Desktop/Agents/submission/data/clone_breakdown.txt"
+
+agent_labels:
+  "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022": "ACR"
+  "20241202_agentless-1.5_claude-3.5-sonnet-20241022": "A"
+  "20241029_OpenHands-CodeAct-2.1-sonnet-20241022": "OH"
+  "20240620_sweagent_claude3.5sonnet": "SA"
+  "20240612_MASAI_gpt4o": "M"
+
+difficulty_map:
+  "<15 min fix": "Easy"
+  "15 min - 1 hour": "Moderate"
+  "1-4 hours": "Hard"

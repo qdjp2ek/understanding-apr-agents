@@ -1,0 +1,5 @@
+input_path: "/Users/ic/Desktop/Agents/submission/data/raw_patch_data_agent_vs_developer.json"
+
+output_path: "/Users/ic/Desktop/Agents/submission/data/unique_and_common_issues_by_agent.json"
+
+ground_truth_parquet:  "/Users/ic/Desktop/Agents/submission/data/swe-bench-verified.parquet"

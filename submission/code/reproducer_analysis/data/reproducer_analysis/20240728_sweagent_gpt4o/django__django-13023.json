@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the TypeError when passing a dictionary to DecimalField.to_python(). After implementing the fix (catching TypeError and converting it to ValidationError), the agent re-ran the reproducer and confirmed the TypeError no longer occurs - instead getting a proper ValidationError with the message 'Invalid value for DecimalField.'. This shows the bug was fixed as intended.",
+  "traj_id": "django__django-13023",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 17,
+    "steps_total": 17,
+    "fields_truncated": []
+  }
+}

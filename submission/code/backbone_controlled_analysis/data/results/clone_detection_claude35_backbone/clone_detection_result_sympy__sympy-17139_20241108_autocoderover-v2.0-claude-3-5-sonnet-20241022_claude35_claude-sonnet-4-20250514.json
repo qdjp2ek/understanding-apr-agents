@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-17139",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/simplify/fu.py b/sympy/simplify/fu.py\nindex ad1130ef96..d4480d4770 100644\n--- a/sympy/simplify/fu.py\n+++ b/sympy/simplify/fu.py\n@@ -500,6 +500,10 @@ def _f(rv):\n         # change is not going to allow a simplification as far as I can tell.\n         if not (rv.is_Pow and rv.base.func == f):\n             return rv\n+            \n+        # Skip transformation for non-real exponents\n+        if not rv.exp.is_real:\n+            return rv\n \n         if (rv.exp < 0) == True:\n             return rv\n",
+    "ground_truth_patch": "diff --git a/sympy/simplify/fu.py b/sympy/simplify/fu.py\n--- a/sympy/simplify/fu.py\n+++ b/sympy/simplify/fu.py\n@@ -500,6 +500,8 @@ def _f(rv):\n         # change is not going to allow a simplification as far as I can tell.\n         if not (rv.is_Pow and rv.base.func == f):\n             return rv\n+        if not rv.exp.is_real:\n+            return rv\n \n         if (rv.exp < 0) == True:\n             return rv\n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a check to skip transformation for non-real exponents, with the new code including a comment '# Skip transformation for non-real exponents' followed by the condition 'if not rv.exp.is_real: return rv' with extra whitespace/blank lines. The code in code sample 2 does exactly the same thing - it adds the identical check to skip transformation for non-real exponents, but without the explanatory comment and with different formatting/whitespace.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they contain identical functional code (the same if condition and return statement) that differs only in whitespace, layout, and the presence/absence of a comment. The core logic being added is exactly the same in both patches.\"}"
+}

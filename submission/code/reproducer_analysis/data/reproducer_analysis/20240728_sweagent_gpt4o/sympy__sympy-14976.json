@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that successfully demonstrated the issue where rational numbers weren't wrapped with mpf() when using lambdify with 'mpmath' module. The agent then implemented a fix by adding a _print_Rational method to handle Rational objects correctly, and when re-running the reproducer, the output showed that rational numbers were now properly wrapped as mpf(), confirming the fix worked.",
+  "traj_id": "sympy__sympy-14976",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 53,
+    "steps_total": 53,
+    "fields_truncated": []
+  }
+}

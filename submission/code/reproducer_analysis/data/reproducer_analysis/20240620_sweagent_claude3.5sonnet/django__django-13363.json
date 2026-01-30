@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created test files but never reproduced the actual SQL generation bug described in the issue. Their tests only verified object attributes rather than the core SQL generation problem. While they made the correct code changes, they never demonstrated that the original issue existed or that their fix resolved the actual SQL generation behavior.",
+  "traj_id": "django__django-13363",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 33,
+    "steps_total": 33,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script using the example code from the issue, successfully reproduced the bug (output was 'Etc/GMT-10' instead of '+10'), implemented a fix in the _get_timezone_name function to handle Etc/GMT timezones by flipping the sign, and then re-ran the reproducer which confirmed the fix worked (output changed to '+10' as expected).",
+  "traj_id": "django__django-14792",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 9,
+    "steps_total": 9,
+    "fields_truncated": []
+  }
+}

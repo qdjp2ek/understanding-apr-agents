@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created test_caplog_issue.py to reproduce the bug, confirmed the AssertionError showing caplog.get_records('call') != caplog.records after clear(), implemented a fix by adding self._item.stash[caplog_records_key].clear() to the clear() method, and verified the fix by re-running the test which then passed successfully.",
+  "traj_id": "pytest-dev__pytest-10051",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 18,
+    "steps_total": 18,
+    "fields_truncated": []
+  }
+}

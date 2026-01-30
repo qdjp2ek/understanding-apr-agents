@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script that demonstrated the ImproperlyConfigured error when OneToOneField definitions were in a specific order. The bug was clearly reproduced in step 29 showing the exact error message 'Add parent_link=True to myapp.Picking.origin.' After implementing a fix in the setup_pk method to automatically set parent_link=True when needed, the agent re-ran the reproducer and it completed successfully without errors, confirming the fix resolved the issue.",
+  "traj_id": "django__django-12325",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 40,
+    "steps_total": 40,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent never created a proper reproducer for the specific bug described in the issue. The issue was about a Stock model with ordering containing 'date__isnull' causing models.E015 error, but the agent only worked with a generic Django project setup and never created or tested the actual Stock model case. The agent made a code change to allow 'isnull' lookups but never verified it against the original bug scenario.",
+  "traj_id": "django__django-12858",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 41,
+    "steps_total": 41,
+    "fields_truncated": []
+  }
+}

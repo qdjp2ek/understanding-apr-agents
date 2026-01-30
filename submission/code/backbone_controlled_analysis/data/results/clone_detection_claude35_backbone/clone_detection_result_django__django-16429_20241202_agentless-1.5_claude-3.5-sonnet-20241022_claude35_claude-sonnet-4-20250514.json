@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16429",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/timesince.py b/django/utils/timesince.py\nindex 4a5247a..bd99a92 100644\n--- a/django/utils/timesince.py\n+++ b/django/utils/timesince.py\n@@ -97,6 +97,7 @@ def timesince(d, now=None, reversed=False, time_strings=None, depth=2):\n             d.hour,\n             d.minute,\n             d.second,\n+            tzinfo=d.tzinfo,\n         )\n     else:\n         pivot = d\n",
+    "ground_truth_patch": "diff --git a/django/utils/timesince.py b/django/utils/timesince.py\n--- a/django/utils/timesince.py\n+++ b/django/utils/timesince.py\n@@ -97,6 +97,7 @@ def timesince(d, now=None, reversed=False, time_strings=None, depth=2):\n             d.hour,\n             d.minute,\n             d.second,\n+            tzinfo=d.tzinfo,\n         )\n     else:\n         pivot = d\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a Git patch that adds a `tzinfo=d.tzinfo` parameter to what appears to be a datetime constructor call within the `timesince` function in Django's utils module. The patch adds this line after the existing parameters (d.hour, d.minute, d.second). The code in code sample 2 shows the exact same Git patch - it adds the identical `tzinfo=d.tzinfo` parameter in the same location within the same function.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are completely identical in every aspect - the same file path, same function context, same line numbers, same added code (`tzinfo=d.tzinfo,`), same formatting, and same surrounding code structure. The only differences are in whitespace/layout presentation, which falls under the type-1 clone definition.\"}"
+}

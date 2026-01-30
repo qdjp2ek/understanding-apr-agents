@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent spent the entire trajectory searching for the oauth2_provider app and related migration files, but this repository appears to be the core Django framework repository, not the django-oauth-toolkit repository where the actual issue exists. No reproducer was created, no bug was reproduced, and no fix was implemented. The agent was looking in the wrong codebase entirely.",
+  "traj_id": "django__django-15278",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 44,
+    "steps_total": 44,
+    "fields_truncated": []
+  }
+}

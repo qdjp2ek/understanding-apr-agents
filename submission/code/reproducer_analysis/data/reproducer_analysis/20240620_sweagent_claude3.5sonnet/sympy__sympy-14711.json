@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "Agent created exact reproducer from bug report, confirmed TypeError occurred, implemented logical fix to handle scalar zero in _check_vector function, and re-ran reproducer showing bug was completely resolved with correct output N.x",
+  "traj_id": "sympy__sympy-14711",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 9,
+    "steps_total": 9,
+    "fields_truncated": []
+  }
+}

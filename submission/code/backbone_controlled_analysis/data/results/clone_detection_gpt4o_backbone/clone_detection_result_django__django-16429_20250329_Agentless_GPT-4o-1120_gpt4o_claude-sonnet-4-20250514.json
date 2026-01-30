@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16429",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/timesince.py b/django/utils/timesince.py\nindex 4a5247a..bd99a92 100644\n--- a/django/utils/timesince.py\n+++ b/django/utils/timesince.py\n@@ -97,6 +97,7 @@ def timesince(d, now=None, reversed=False, time_strings=None, depth=2):\n             d.hour,\n             d.minute,\n             d.second,\n+            tzinfo=d.tzinfo,\n         )\n     else:\n         pivot = d\n",
+    "ground_truth_patch": "diff --git a/django/utils/timesince.py b/django/utils/timesince.py\n--- a/django/utils/timesince.py\n+++ b/django/utils/timesince.py\n@@ -97,6 +97,7 @@ def timesince(d, now=None, reversed=False, time_strings=None, depth=2):\n             d.hour,\n             d.minute,\n             d.second,\n+            tzinfo=d.tzinfo,\n         )\n     else:\n         pivot = d\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a `tzinfo=d.tzinfo` parameter to what appears to be a datetime constructor call within the `timesince` function in Django's utility module. The code in code sample 2 shows the exact same patch - adding the same `tzinfo=d.tzinfo` parameter to the same datetime constructor call in the same function.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are identical in every aspect - they show the exact same patch adding the same line of code (`tzinfo=d.tzinfo,`) in the same location within the same function. The only difference is that code sample 1 includes the full diff header with file paths and commit hashes, while code sample 2 has a truncated header, but the actual code changes are completely identical including whitespace, layout, and the specific modification being made.\"}"
+}

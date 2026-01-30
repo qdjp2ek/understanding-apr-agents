@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer by setting up a Django project with models containing inner classes, and confirmed the bug exists in the migration file which incorrectly references 'test_app.models.Outer.Inner' instead of the proper nested class path. However, the agent only documented the issue and created a bug report - no actual code fix was implemented or tested against the reproducer.",
+  "traj_id": "django__django-12125",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 46,
+    "steps_total": 46,
+    "fields_truncated": []
+  }
+}

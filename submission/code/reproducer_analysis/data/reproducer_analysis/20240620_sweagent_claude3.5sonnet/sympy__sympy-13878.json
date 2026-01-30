@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created multiple test scripts to reproduce the reported CDF issues across different distributions. The reproduction confirmed the bugs - some distributions returned unevaluated integrals, some timed out, and some returned floats instead of exact values. The agent then implemented precomputed CDFs for Arcsin and Dagum distributions by adding _cdf methods to their classes. The verification tests showed these fixes worked correctly - the CDFs now return symbolic expressions instead of unevaluated integrals, with test outputs confirming 'Test passed: CDF is not an unevaluated integral' for both distributions.",
+  "traj_id": "sympy__sympy-13878",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 75,
+    "steps_total": 75,
+    "fields_truncated": []
+  }
+}

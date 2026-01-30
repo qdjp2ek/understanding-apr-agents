@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-15875",
+    "agent": "20240728_sweagent_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "\ndiff --git a/sympy/core/add.py b/sympy/core/add.py\nindex 83a5f2aedc..58918cb0c0 100644\n--- a/sympy/core/add.py\n+++ b/sympy/core/add.py\n@@ -561,7 +561,7 @@ def _eval_is_zero(self):\n             if not im_or_z and not im:\n                 return True\n             if im and not im_or_z:\n-                return False\n+                return None  # Changed from False to None\n         if b.is_zero is False:\n             return False\n \n",
+    "ground_truth_patch": "diff --git a/sympy/core/add.py b/sympy/core/add.py\n--- a/sympy/core/add.py\n+++ b/sympy/core/add.py\n@@ -554,7 +554,7 @@ def _eval_is_zero(self):\n                 return\n         if z == len(self.args):\n             return True\n-        if len(nz) == len(self.args):\n+        if len(nz) == 0 or len(nz) == len(self.args):\n             return None\n         b = self.func(*nz)\n         if b.is_zero:\n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies a return statement in the `_eval_is_zero` method, changing `return False` to `return None` when a condition involving `im` (imaginary part) and `im_or_z` is met. The code in code sample 2 modifies a different conditional statement in the same `_eval_is_zero` method, changing `if len(nz) == len(self.args):` to `if len(nz) == 0 or len(nz) == len(self.args):` to add an additional condition checking if the length of `nz` is zero.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they modify completely different parts of the same method with different logic. Sample 1 changes a return value from False to None in an imaginary number handling section, while sample 2 adds a new condition to check for empty arrays in a different section that deals with zero/non-zero argument counting. The modifications serve different purposes and operate on different variables and logic paths within the method.\"}"
+}

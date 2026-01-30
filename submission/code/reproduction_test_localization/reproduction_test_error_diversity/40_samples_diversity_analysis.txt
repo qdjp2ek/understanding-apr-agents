@@ -1,0 +1,185 @@
+================================================================================
+ERROR DIVERSITY ACROSS TEMPERATURES (40-sample experiments)
+================================================================================
+
+Analyzing 50 issues total
+  - 49 issues with complete data (all 3 temperatures)
+  - 1 issues with incomplete data
+
+### Issues with Incomplete Data:
+  - django__django-11333: Missing T=0.2 (has T=0.6, T=1.0)
+
+## Average Unique Error Types per Temperature (40 samples)
+
+  T=0.2: 2.08 unique error types (across 49 issues)
+  T=0.6: 2.44 unique error types (across 50 issues)
+  T=1.0: 2.76 unique error types (across 50 issues)
+
+  Increase from T=0.2 to T=0.6: +0.36
+  Increase from T=0.6 to T=1.0: +0.32
+  Total increase T=0.2 to T=1.0: +0.68 (32.6%)
+
+================================================================================
+## Average Success Rates per Temperature (40 samples)
+================================================================================
+
+  T=0.2: 47.3% success rate (across 49 issues)
+  T=0.6: 43.4% success rate (across 50 issues)
+  T=1.0: 43.2% success rate (across 50 issues)
+
+  Change from T=0.2 to T=0.6: -3.9%
+  Change from T=0.6 to T=1.0: -0.2%
+  Total change T=0.2 to T=1.0: -4.1%
+
+================================================================================
+## Diversity Patterns Across Temperature
+================================================================================
+
+(Based on 49 issues with complete data)
+
+Monotonic Increase (0.2 < 0.6 < 1.0): 3 issues (6.1%)
+Generally Increasing: 13 issues (26.5%)
+Stable (no change): 20 issues (40.8%)
+Decreasing: 1 issues (2.0%)
+Other patterns: 12 issues (24.5%)
+Incomplete data: 1 issues (not categorized)
+
+================================================================================
+## Exploration-Exploitation Trade-off Analysis
+================================================================================
+
+Comparing diversity changes vs success rate changes (T=0.2 to T=1.0):
+
+Diversity ↑ AND Success ↓: 11 issues (22.4%) - Exploration-exploitation trade-off
+Diversity ↑ AND Success ↑: 5 issues (10.2%) - Best case!
+Diversity ↑ AND Success stable: 9 issues (18.4%)
+Diversity stable AND Success ↓: 1 issues (2.0%)
+Diversity stable AND Success ↑: 3 issues (6.1%)
+Both stable: 20 issues (40.8%)
+
+================================================================================
+## Top Issues with Monotonic Diversity Increase
+================================================================================
+
+(Issues where diversity strictly increases: T=0.2 < T=0.6 < T=1.0)
+
+
+### django__django-11265
+  Diversity: T=0.2: 2 types → T=0.6: 4 types → T=1.0: 5 types
+  Diversity increase: +2 → +1 (total: +3)
+  Success rate: T=0.2: 82.5% → T=0.6: 52.5% → T=1.0: 50.0%
+  Success change: -32.5%
+    T=0.2: SUCCESS:33, ATTRIBUTE_ERROR:7
+    T=0.6: SUCCESS:21, ATTRIBUTE_ERROR:16, OTHER_ISSUES:2, FILE_NOT_FOUND:1
+    T=1.0: SUCCESS:20, ATTRIBUTE_ERROR:14, OTHER_ISSUES:4, FILE_NOT_FOUND:1, IMPORT_ERROR:1
+
+### django__django-16661
+  Diversity: T=0.2: 1 types → T=0.6: 2 types → T=1.0: 3 types
+  Diversity increase: +1 → +1 (total: +2)
+  Success rate: T=0.2: 0.0% → T=0.6: 0.0% → T=1.0: 0.0%
+  Success change: +0.0%
+    T=0.2: OTHER_ISSUES:40
+    T=0.6: OTHER_ISSUES:35, IMPORT_ERROR:5
+    T=1.0: OTHER_ISSUES:29, IMPORT_ERROR:9, TYPE_ERROR:2
+
+### django__django-14017
+  Diversity: T=0.2: 1 types → T=0.6: 2 types → T=1.0: 3 types
+  Diversity increase: +1 → +1 (total: +2)
+  Success rate: T=0.2: 100.0% → T=0.6: 97.5% → T=1.0: 90.0%
+  Success change: -10.0%
+    T=0.2: SUCCESS:40
+    T=0.6: SUCCESS:39, ATTRIBUTE_ERROR:1
+    T=1.0: SUCCESS:36, TEST_EXECUTION_FAILED:2, OTHER_ISSUES:2
+
+================================================================================
+## Issues with Stable Diversity (No Change Across Temperatures)
+================================================================================
+
+### pydata__xarray-6992
+  Diversity: 1 types (constant across all temperatures)
+    T=0.2: SUCCESS:40
+    T=0.6: SUCCESS:40
+    T=1.0: SUCCESS:40
+
+### django__django-16136
+  Diversity: 5 types (constant across all temperatures)
+    T=0.2: NOT_REPRODUCED:32, SUCCESS:5, OTHER_ISSUES:1, TEST_EXECUTION_FAILED:1, FILE_NOT_FOUND:1
+    T=0.6: NOT_REPRODUCED:24, SUCCESS:8, FILE_NOT_FOUND:3, TEST_EXECUTION_FAILED:3, OTHER_ISSUES:2
+    T=1.0: NOT_REPRODUCED:25, SUCCESS:8, TEST_EXECUTION_FAILED:3, OTHER_ISSUES:2, FILE_NOT_FOUND:2
+
+### sphinx-doc__sphinx-9229
+  Diversity: 1 types (constant across all temperatures)
+    T=0.2: FILE_NOT_FOUND:40
+    T=0.6: FILE_NOT_FOUND:40
+    T=1.0: FILE_NOT_FOUND:40
+
+### django__django-15368
+  Diversity: 3 types (constant across all temperatures)
+    T=0.2: SUCCESS:34, OTHER_ISSUES:5, ATTRIBUTE_ERROR:1
+    T=0.6: SUCCESS:20, OTHER_ISSUES:12, ATTRIBUTE_ERROR:8
+    T=1.0: SUCCESS:16, ATTRIBUTE_ERROR:13, OTHER_ISSUES:11
+
+### django__django-11532
+  Diversity: 1 types (constant across all temperatures)
+    T=0.2: OTHER_ISSUES:40
+    T=0.6: OTHER_ISSUES:40
+    T=1.0: OTHER_ISSUES:40
+
+### matplotlib__matplotlib-24870
+  Diversity: 2 types (constant across all temperatures)
+    T=0.2: SUCCESS:39, OTHER_ISSUES:1
+    T=0.6: SUCCESS:39, OTHER_ISSUES:1
+    T=1.0: SUCCESS:39, OTHER_ISSUES:1
+
+### django__django-11095
+  Diversity: 2 types (constant across all temperatures)
+    T=0.2: TEST_EXECUTION_FAILED:30, FILE_NOT_FOUND:10
+    T=0.6: TEST_EXECUTION_FAILED:24, FILE_NOT_FOUND:16
+    T=1.0: TEST_EXECUTION_FAILED:23, FILE_NOT_FOUND:17
+
+### django__django-16642
+  Diversity: 2 types (constant across all temperatures)
+    T=0.2: OTHER_ISSUES:37, FILE_NOT_FOUND:3
+    T=0.6: OTHER_ISSUES:36, FILE_NOT_FOUND:4
+    T=1.0: OTHER_ISSUES:39, FILE_NOT_FOUND:1
+
+### django__django-15863
+  Diversity: 1 types (constant across all temperatures)
+    T=0.2: SUCCESS:40
+    T=0.6: SUCCESS:40
+    T=1.0: SUCCESS:40
+
+### sphinx-doc__sphinx-8721
+  Diversity: 2 types (constant across all temperatures)
+    T=0.2: OTHER_ISSUES:29, FILE_NOT_FOUND:11
+    T=0.6: OTHER_ISSUES:25, FILE_NOT_FOUND:15
+    T=1.0: OTHER_ISSUES:25, FILE_NOT_FOUND:15
+
+... and 10 more issues
+
+================================================================================
+## Distribution of Diversity Values by Temperature
+================================================================================
+
+Temperature 0.2 (49 issues):
+  1 types: 19 issues (38.8%)
+  2 types: 17 issues (34.7%)
+  3 types:  7 issues (14.3%)
+  4 types:  2 issues ( 4.1%)
+  5 types:  4 issues ( 8.2%)
+
+Temperature 0.6 (50 issues):
+  1 types: 13 issues (26.0%)
+  2 types: 18 issues (36.0%)
+  3 types: 10 issues (20.0%)
+  4 types:  3 issues ( 6.0%)
+  5 types:  5 issues (10.0%)
+  6 types:  1 issues ( 2.0%)
+
+Temperature 1.0 (50 issues):
+  1 types: 10 issues (20.0%)
+  2 types: 14 issues (28.0%)
+  3 types: 12 issues (24.0%)
+  4 types:  6 issues (12.0%)
+  5 types:  8 issues (16.0%)
+

@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-17139",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/simplify/fu.py b/sympy/simplify/fu.py\nindex 0cdedc1..09c5cd9 100644\n--- a/sympy/simplify/fu.py\n+++ b/sympy/simplify/fu.py\n@@ -501,7 +501,7 @@ def _TR56(rv, f, g, h, max, pow):\n         if not (rv.is_Pow and rv.base.func == f):\n             return rv\n \n-        if (rv.exp < 0) == True:\n+        if not rv.exp.is_extended_real or (rv.exp < 0) == True:\n             return rv\n         if (rv.exp > max) == True:\n             return rv\n",
+    "ground_truth_patch": "diff --git a/sympy/simplify/fu.py b/sympy/simplify/fu.py\n--- a/sympy/simplify/fu.py\n+++ b/sympy/simplify/fu.py\n@@ -500,6 +500,8 @@ def _f(rv):\n         # change is not going to allow a simplification as far as I can tell.\n         if not (rv.is_Pow and rv.base.func == f):\n             return rv\n+        if not rv.exp.is_real:\n+            return rv\n \n         if (rv.exp < 0) == True:\n             return rv\n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies an existing if condition by adding an additional check `not rv.exp.is_extended_real or` to the beginning of the condition that was already checking `(rv.exp < 0) == True`. The code in code sample 2 adds a completely new if statement `if not rv.exp.is_real: return rv` before the existing if condition that checks `(rv.exp < 0) == True`.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they implement different logical structures to achieve similar functionality. Sample 1 combines two conditions into a single if statement using OR logic, while sample 2 creates two separate if statements that execute sequentially. Although both are checking properties of rv.exp and returning rv in certain cases, the control flow and structure are fundamentally different - one uses compound boolean logic while the other uses separate conditional blocks.\"}"
+}

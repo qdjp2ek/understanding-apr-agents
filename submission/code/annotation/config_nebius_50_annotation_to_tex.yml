@@ -1,0 +1,10 @@
+json_files:
+  - /Users/ic/Desktop/Agents/submission/data/filled_patch_differences.json
+  - /Users/ic/Desktop/Agents/submission/data/annotations_nebius-50_appendix.json
+
+output: /Users/ic/Desktop/Agents/submission/data/nebius_50_annotations_appendix_table.tex
+
+title: Annotation Results
+
+patch_truncate_length: 100   
+patch_wrap_width: 40        

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent made the requested code changes by moving the use_required_attribute method from ClearableFileInput to FileInput, but never created any reproducer script or test to demonstrate the original bug or verify that the fix works. The agent went straight to implementation without validation.",
+  "traj_id": "django__django-12276",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 14,
+    "steps_total": 14,
+    "fields_truncated": []
+  }
+}

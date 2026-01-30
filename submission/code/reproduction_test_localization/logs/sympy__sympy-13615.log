@@ -1,0 +1,112 @@
+[2026-01-12 00:38:14] Step 1 (File-Level Localization): STARTED
+[2026-01-12 00:38:53] Step 1 (File-Level Localization): COMPLETED
+[2026-01-12 00:38:53] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-12 00:39:28] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-12 00:39:28] Step 3 (Embedding Retrieval): STARTED
+[2026-01-12 00:40:12] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-12 00:40:12] Step 4 (Combine Localization): STARTED
+[2026-01-12 00:40:12] Step 4 (Combine Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+  0%|[35m          [0m| 0/29 [00:00<?, ?it/s] 83%|[35m████████▎ [0m| 24/29 [00:00<00:00, 15787.84it/s]
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 82, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 78, in main
+    combine_file_level(args)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 28, in combine_file_level
+    retrieve_loc = [x for x in embed_used_locs if x["instance_id"] == instance_id][
+IndexError: list index out of range
+--- END ERROR ---
+[2026-01-12 00:40:12] Step 5 (Related Elements Localization): STARTED
+[2026-01-12 00:40:39] Step 5 (Related Elements Localization): COMPLETED
+[2026-01-12 00:40:39] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-12 00:40:42] Step 6 (Fine-Grain Line-Level Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 630, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 626, in main
+    localize(args)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 447, in localize
+    start_file_locs = load_jsonl(args.start_file) if args.start_file else None
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/util/utils.py", line 16, in load_jsonl
+    with open(filepath, "r") as file:
+FileNotFoundError: [Errno 2] No such file or directory: 'results/swe-bench-verified/related_elements_sympy__sympy-13615/loc_outputs.jsonl'
+--- END ERROR ---
+[2026-01-12 00:40:42] Step 7 (Merge Localization): STARTED
+[2026-01-12 00:40:43] Step 7 (Merge Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 630, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 622, in main
+    merge(args)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 484, in merge
+    start_file_locs = load_jsonl(args.start_file)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/util/utils.py", line 16, in load_jsonl
+    with open(filepath, "r") as file:
+FileNotFoundError: [Errno 2] No such file or directory: 'results/swe-bench-verified/edit_location_samples_sympy__sympy-13615/loc_outputs.jsonl'
+--- END ERROR ---
+[2026-01-12 00:56:37] Step 1 (File-Level Localization): STARTED
+[2026-01-12 00:56:40] Step 1 (File-Level Localization): COMPLETED
+[2026-01-12 00:56:40] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-12 00:56:42] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-12 00:56:42] Step 3 (Embedding Retrieval): STARTED
+[2026-01-12 00:56:48] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-12 00:56:48] Step 4 (Combine Localization): STARTED
+[2026-01-12 00:56:48] Step 4 (Combine Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 82, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 70, in main
+    assert not os.path.exists(args.output_file), "Output file already exists"
+AssertionError: Output file already exists
+--- END ERROR ---
+[2026-01-12 00:56:48] Step 5 (Related Elements Localization): STARTED
+[2026-01-12 01:04:20] Step 1 (File-Level Localization): STARTED
+[2026-01-12 01:04:23] Step 1 (File-Level Localization): COMPLETED
+[2026-01-12 01:04:23] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-12 01:04:26] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-12 01:04:26] Step 3 (Embedding Retrieval): STARTED
+[2026-01-12 01:04:31] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-12 01:04:31] Step 4 (Combine Localization): STARTED
+[2026-01-12 01:04:31] Step 4 (Combine Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 82, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 70, in main
+    assert not os.path.exists(args.output_file), "Output file already exists"
+AssertionError: Output file already exists
+--- END ERROR ---
+[2026-01-12 01:04:31] Step 5 (Related Elements Localization): STARTED
+[2026-01-12 01:04:59] Step 5 (Related Elements Localization): COMPLETED
+[2026-01-12 01:04:59] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-12 01:05:02] Step 6 (Fine-Grain Line-Level Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 630, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 626, in main
+    localize(args)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 447, in localize
+    start_file_locs = load_jsonl(args.start_file) if args.start_file else None
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/util/utils.py", line 16, in load_jsonl
+    with open(filepath, "r") as file:
+FileNotFoundError: [Errno 2] No such file or directory: 'results/swe-bench-verified/related_elements_sympy__sympy-13615/loc_outputs.jsonl'
+--- END ERROR ---
+[2026-01-12 01:05:02] Step 7 (Merge Localization): STARTED
+[2026-01-12 01:05:03] Step 7 (Merge Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 630, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 622, in main
+    merge(args)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/localize.py", line 484, in merge
+    start_file_locs = load_jsonl(args.start_file)
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/util/utils.py", line 16, in load_jsonl
+    with open(filepath, "r") as file:
+FileNotFoundError: [Errno 2] No such file or directory: 'results/swe-bench-verified/edit_location_samples_sympy__sympy-13615/loc_outputs.jsonl'
+--- END ERROR ---

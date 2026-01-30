@@ -1,0 +1,16 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a minimal reproducer using RST files with py:function directives containing typing.Literal annotations. The bug was confirmed when sphinx-build produced the error 'py:class reference target not found: True'. After modifying the _parse_annotation function in sphinx/domains/python.py to handle Literal types properly, the agent re-ran sphinx-build and confirmed the build succeeded without warnings, and the HTML output correctly rendered the Literal types without treating True/False as class references.",
+  "traj_id": "sphinx-doc__sphinx-9602",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 37,
+    "steps_total": 37,
+    "fields_truncated": [
+      "observation"
+    ]
+  }
+}

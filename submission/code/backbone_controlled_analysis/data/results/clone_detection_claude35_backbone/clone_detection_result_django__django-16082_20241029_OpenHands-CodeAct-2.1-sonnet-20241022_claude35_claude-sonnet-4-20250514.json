@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16082",
+    "agent": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/db/models/expressions.py b/django/db/models/expressions.py\nindex 5e3c7cab82..cbf4fd8296 100644\n--- a/django/db/models/expressions.py\n+++ b/django/db/models/expressions.py\n@@ -533,6 +533,7 @@ _connector_combinations = [\n             Combinable.SUB,\n             Combinable.MUL,\n             Combinable.DIV,\n+            Combinable.MOD,\n         )\n     },\n     # Bitwise operators.\n",
+    "ground_truth_patch": "diff --git a/django/db/models/expressions.py b/django/db/models/expressions.py\n--- a/django/db/models/expressions.py\n+++ b/django/db/models/expressions.py\n@@ -533,6 +533,7 @@ def __hash__(self):\n             Combinable.SUB,\n             Combinable.MUL,\n             Combinable.DIV,\n+            Combinable.MOD,\n         )\n     },\n     # Bitwise operators.\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds 'Combinable.MOD' to a tuple containing arithmetic operators (ADD, SUB, MUL, DIV) within what appears to be a _connector_combinations data structure. The code in code sample 2 shows the exact same patch - adding 'Combinable.MOD' to the same tuple of arithmetic operators in the same location within the same file.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are identical in every aspect - they show the exact same line addition (+ Combinable.MOD,) in the exact same context within the same tuple structure. The only difference is in the patch header metadata (the hash values after the file path), but the actual code change being made is completely identical, including whitespace, layout, and the specific code being added.\"}"
+}

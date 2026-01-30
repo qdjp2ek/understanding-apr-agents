@@ -1,0 +1,6 @@
+{
+    "regression_run": true,
+    "regression_gold": false,
+    "reproducer_run": false,
+    "task_status": false
+}

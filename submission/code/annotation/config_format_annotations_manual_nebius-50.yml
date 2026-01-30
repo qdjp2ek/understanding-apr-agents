@@ -1,0 +1,5 @@
+input_csvs:
+  - /Users/ic/Desktop/Agents/submission/data/annotations_nebius_50-1.csv
+  - /Users/ic/Desktop/Agents/submission/data/annotations_nebius_50-3.csv
+save_json_full: /Users/ic/Desktop/Agents/submission/data/annotations_nebius-50_full.json
+save_json_reduced: /Users/ic/Desktop/Agents/submission/data/annotations_nebius-50_appendix.json

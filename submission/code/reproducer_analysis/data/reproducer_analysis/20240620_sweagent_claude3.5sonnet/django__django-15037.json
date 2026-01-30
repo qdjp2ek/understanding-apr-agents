@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test script that reproduces the exact scenario from the bug report - tables with foreign keys referencing non-primary key fields. The initial test run showed the bug: the generated ForeignKey field lacked the required 'to_field' parameter. After implementing the fix, the final test run clearly shows the bug is resolved - the generated code now includes 'to_field='other_id'' in the ForeignKey definition, which is exactly what was needed to fix the issue.",
+  "traj_id": "django__django-15037",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 23,
+    "steps_total": 23,
+    "fields_truncated": []
+  }
+}

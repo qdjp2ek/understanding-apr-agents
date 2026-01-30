@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent attempted to create a reproducer script (reproduce_issue.py) but was unable to reproduce the reported bug. The script ran successfully without errors and showed correct serialization of time deltas (345ms, 678ms, 901ms), not the rounding errors described in the issue. The agent concluded the issue is likely specific to the marshmallow library rather than Django core, and no code changes were made to fix any Django bug since none was reproduced.",
+  "traj_id": "django__django-17084",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 30,
+    "steps_total": 30,
+    "fields_truncated": []
+  }
+}

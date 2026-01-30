@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py to demonstrate the bug, successfully reproduced the issue showing 'func=functools.partial' in the output (step 3), implemented a fix to handle functools.partial objects properly, then re-ran the reproducer (step 9) which showed the corrected output displaying the underlying function and partial arguments instead of just 'functools.partial'. The fix clearly resolved the reported issue.",
+  "traj_id": "django__django-14155",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 11,
+    "steps_total": 11,
+    "fields_truncated": []
+  }
+}

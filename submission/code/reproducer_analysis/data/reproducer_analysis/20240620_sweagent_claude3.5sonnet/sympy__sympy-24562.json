@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that successfully demonstrated the bug - Rational('0.5', '100') returned 1/100100 while Rational(0.5, 100) returned 1/200. After implementing a fix in the Rational class to handle string inputs for both numerator and denominator, the agent re-ran the reproducer and confirmed both expressions now correctly return 1/200 and are equal.",
+  "traj_id": "sympy__sympy-24562",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 17,
+    "steps_total": 17,
+    "fields_truncated": []
+  }
+}

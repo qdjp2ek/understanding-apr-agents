@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "medium",
+  "reasoning": "The agent added a test case `test_email_change_invalidates_token` to verify the fix, but never actually ran this specific test in isolation to confirm the bug existed before the fix or that it was resolved after. The agent ran all tests in the test_tokens.py file which passed, but this doesn't definitively prove the specific bug was reproduced and fixed since the test was added at the same time as the code change.",
+  "traj_id": "django__django-13551",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 32,
+    "steps_total": 32,
+    "fields_truncated": []
+  }
+}

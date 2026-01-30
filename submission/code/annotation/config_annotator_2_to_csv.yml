@@ -1,0 +1,7 @@
+input:
+  path: /Users/ic/Desktop/Agents/submission/data/raw_patch_data_agent_vs_developer_verified_50_annotator_split.json
+
+
+output:
+  path: /Users/ic/Desktop/Agents/submission/data/annotations_nebius_50-2.csv
+

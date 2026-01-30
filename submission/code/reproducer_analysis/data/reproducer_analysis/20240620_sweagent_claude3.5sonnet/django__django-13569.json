@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created multiple reproduction scripts, successfully reproduced the bug showing that order_by('?') was breaking grouping in annotated queries (producing duplicate rows instead of proper aggregation), then implemented a fix in the Django SQL compiler to exclude Random expressions from GROUP BY clauses, and finally verified the fix by re-running the reproducer which showed the correct behavior with proper grouping maintained.",
+  "traj_id": "django__django-13569",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 75,
+    "steps_total": 75,
+    "fields_truncated": []
+  }
+}

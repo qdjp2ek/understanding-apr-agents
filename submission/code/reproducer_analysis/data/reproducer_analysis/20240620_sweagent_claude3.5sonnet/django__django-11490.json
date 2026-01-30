@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created multiple reproducer scripts (reproduce_issue.py and reproduce.py) to demonstrate the bug. The initial reproduction in step 20 showed the incorrect behavior where qs1.union(qs1).values_list('email').get() returned both username and email instead of just email, confirming the bug. After implementing the fix in the get_combinator_sql method of compiler.py, the agent re-ran the reproducer in steps 58 and 62, and the output showed the bug was fixed - Result 2 correctly contained only the email field as expected.",
+  "traj_id": "django__django-11490",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 63,
+    "steps_total": 63,
+    "fields_truncated": []
+  }
+}

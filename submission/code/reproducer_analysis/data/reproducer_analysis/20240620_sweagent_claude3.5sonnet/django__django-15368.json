@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a test case but never reproduced the original bug - they went straight to implementing the fix. Their test passed after the fix but they never showed it would fail before the fix, so the verification is incomplete.",
+  "traj_id": "django__django-15368",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 34,
+    "steps_total": 34,
+    "fields_truncated": []
+  }
+}

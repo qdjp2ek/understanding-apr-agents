@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script in step 1-2 and successfully reproduced the bug in step 3, confirming that Rational('0.5', '100') returns 1/100100 instead of 1/200. However, the agent then spent the remaining 50+ steps attempting to fix the code but repeatedly encountered syntax errors with every edit attempt. The agent never successfully applied any changes to the code, and therefore never re-ran the reproducer to verify if a fix worked. The bug remains unfixed.",
+  "traj_id": "sympy__sympy-24562",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 57,
+    "steps_total": 57,
+    "fields_truncated": []
+  }
+}

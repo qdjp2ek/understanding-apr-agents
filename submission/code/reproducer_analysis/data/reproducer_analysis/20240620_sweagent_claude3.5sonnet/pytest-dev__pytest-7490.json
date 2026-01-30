@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a test file (test_foo.py) that demonstrated the issue where dynamically added xfail markers were not being recognized (step 3 showed test failing instead of being marked as xfail). After implementing the fix by modifying the pytest_runtest_makereport function to re-evaluate xfail marks, the agent re-ran the test (step 34) and confirmed the fix worked - both tests were properly marked as XFAIL with their respective reasons, showing the bug was resolved.",
+  "traj_id": "pytest-dev__pytest-7490",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 35,
+    "steps_total": 35,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent made the correct change to update SECURE_REFERRER_POLICY from None to 'same-origin' in global_settings.py, but never created a reproducer script to verify the issue or test the fix. The agent spent most of the trajectory struggling with test setup issues and module import problems, repeatedly trying to run unittest discover which failed due to missing test_settings module. No actual verification was done to confirm the fix works as intended.",
+  "traj_id": "django__django-12419",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 61,
+    "steps_total": 61,
+    "fields_truncated": []
+  }
+}

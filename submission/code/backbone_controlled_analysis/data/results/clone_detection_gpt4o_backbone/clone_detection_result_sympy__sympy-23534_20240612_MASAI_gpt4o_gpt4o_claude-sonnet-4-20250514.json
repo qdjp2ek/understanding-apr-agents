@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-23534",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/sympy/core/symbol.py\t\n+++ b/sympy/core/symbol.py\t\n@@ -791,7 +791,8 @@\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            # Recursively call symbols to handle nested tuples and apply cls correctly\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "ground_truth_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies a function call from `symbols(name, **args)` to `symbols(name, cls=cls, **args)` and adds a comment explaining the purpose of the change. The code in code sample 2 makes the exact same functional change from `symbols(name, **args)` to `symbols(name, cls=cls, **args)` but without adding any comment.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they make identical functional changes to the same line of code. The only difference is that code sample 1 includes an additional comment while code sample 2 does not. According to the type-1 clone definition, differences in comments (along with whitespace and layout) are ignored, making these identical clones.\"}"
+}

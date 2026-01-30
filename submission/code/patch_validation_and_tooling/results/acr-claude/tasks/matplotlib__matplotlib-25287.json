@@ -1,0 +1,7 @@
+{
+    "regression_run": true,
+    "regression_gold": true,
+    "reproducer_run": true,
+    "reproducer_triggered": true,
+    "task_status": true
+}

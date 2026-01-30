@@ -1,0 +1,24 @@
+# Config to build evaluation dataset for GPT-4o backbone agents
+#
+# Edit the 'agents' list below to include/exclude specific agents.
+# Each agent needs:
+#   - name: The name to use in the output JSON
+#   - folder: The folder name in traj_base_dir (if different from name)
+
+parquet_path: "/Users/ic/Desktop/understanding-apr-agents/submission/data/swe-bench-verified.parquet"
+traj_base_dir: "/Users/ic/Desktop/all_traj_data"
+output_path: "data/evaluation_results_gpt4o_backbone.json"
+
+# GPT-4o backbone agents
+agents:
+  - name: "20240612_MASAI_gpt4o"
+    folder: "20240612_MASAI_gpt4o"
+
+  - name: "20240728_sweagent_gpt4o"
+    folder: "20240728_sweagent_gpt4o"
+
+  - name: "20250329_Agentless_GPT-4o-1120"
+    folder: "20250329_Agentless_GPT-4o-1120"
+
+  - name: "20250329_OpenHands_GPT-4o-1120"
+    folder: "20250329_OpenHands_GPT-4o-1120"

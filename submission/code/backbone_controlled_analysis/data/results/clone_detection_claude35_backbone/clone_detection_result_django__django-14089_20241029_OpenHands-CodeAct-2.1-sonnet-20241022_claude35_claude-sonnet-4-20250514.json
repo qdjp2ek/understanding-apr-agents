@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-14089",
+    "agent": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/datastructures.py b/django/utils/datastructures.py\nindex 871b016715..3f9059df2f 100644\n--- a/django/utils/datastructures.py\n+++ b/django/utils/datastructures.py\n@@ -34,6 +34,9 @@ class OrderedSet:\n     def __len__(self):\n         return len(self.dict)\n \n+    def __reversed__(self):\n+        return reversed(list(self.dict.keys()))\n+\n \n class MultiValueDictKeyError(KeyError):\n     pass\n",
+    "ground_truth_patch": "diff --git a/django/utils/datastructures.py b/django/utils/datastructures.py\n--- a/django/utils/datastructures.py\n+++ b/django/utils/datastructures.py\n@@ -25,6 +25,9 @@ def discard(self, item):\n     def __iter__(self):\n         return iter(self.dict)\n \n+    def __reversed__(self):\n+        return reversed(self.dict)\n+\n     def __contains__(self, item):\n         return item in self.dict\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a `__reversed__` method that returns `reversed(list(self.dict.keys()))`, which creates a list from the dictionary keys and then reverses it. The code in code sample 2 adds a `__reversed__` method that returns `reversed(self.dict)`, which directly reverses the dictionary (iterating over its keys in reverse order).\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical structure and purpose (both add a `__reversed__` method to enable reverse iteration), but they differ in the implementation details. Sample 1 uses `reversed(list(self.dict.keys()))` while sample 2 uses `reversed(self.dict)`. This represents a difference in the literal values/expressions used, which falls under type-2 clone definition.\"}"
+}

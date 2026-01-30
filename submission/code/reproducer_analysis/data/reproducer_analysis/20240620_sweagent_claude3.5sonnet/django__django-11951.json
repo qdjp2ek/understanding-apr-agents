@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent did not create a specific reproducer script, but the bug was reproduced when running the Django test suite, which failed with a TypeError showing the exact issue described in the bug report. The agent then fixed the issue by adding batch size calculation and converting ImmutableList to list. After the fix, the bulk_create tests passed successfully, confirming the bug was resolved.",
+  "traj_id": "django__django-11951",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 17,
+    "steps_total": 17,
+    "fields_truncated": []
+  }
+}

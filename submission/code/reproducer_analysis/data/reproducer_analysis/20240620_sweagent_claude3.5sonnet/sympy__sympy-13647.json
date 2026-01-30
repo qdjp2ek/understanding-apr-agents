@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce_bug.py and test_col_insert.py scripts that successfully demonstrated the bug - showing that after col_insert, the identity matrix part was incorrectly shifted. The agent then identified and fixed the issue in the _eval_col_insert method by changing the column mapping logic. After the fix, the agent re-ran the test script which showed the correct behavior with all assertions passing, confirming the bug was resolved.",
+  "traj_id": "sympy__sympy-13647",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 82,
+    "steps_total": 82,
+    "fields_truncated": []
+  }
+}

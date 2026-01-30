@@ -1,0 +1,11 @@
+# Config for Levenshtein edit distance analysis by backbone
+#
+# NOTE: All paths are relative to the backbone_controlled_analysis folder.
+# Run the script from that folder: python compute_levenshtein_by_backbone.py config_levenshtein.yml
+
+gpt4o_data_path: "data/evaluation_results_gpt4o_backbone.json"
+claude35_data_path: "data/evaluation_results_claude35_backbone.json"
+output_dir: "data/results/levenshtein"
+
+# Enable parallel processing for faster computation
+use_parallel: true

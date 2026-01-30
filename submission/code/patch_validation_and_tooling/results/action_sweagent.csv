@@ -1,0 +1,13 @@
+all,easy,moderate,hard,veryhard
+2049,634,1209,197,9,open
+1379,421,879,71,8,goto
+60,24,33,3,0,scroll_down
+2,1,1,0,0,scroll_up
+1415,453,889,63,10,search_file
+32,10,21,1,0,search_dir
+672,278,359,30,5,find_file
+4868,1395,2857,563,53,edit
+0,0,0,0,0,end_of_edit
+662,221,357,66,18,create
+408,173,205,29,1,submit
+5268,1579,2992,648,49,other

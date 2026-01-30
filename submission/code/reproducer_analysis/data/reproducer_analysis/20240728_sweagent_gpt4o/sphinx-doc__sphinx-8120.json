@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent attempted to create a test setup with locale override files and configuration to reproduce the issue. The bug was confirmed - the custom translations ('Foobar %s' for 'Fig. %s' and 'Whatever %s' for 'Listing %s') were not being applied, and the HTML output consistently showed the default 'Fig. 1' and 'Listing 1' text instead of the expected translated versions. However, the agent never implemented any actual fix to the Sphinx codebase - they only tried different configuration approaches without modifying the source code, so the issue remained unresolved throughout the entire trajectory.",
+  "traj_id": "sphinx-doc__sphinx-8120",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 66,
+    "steps_total": 66,
+    "fields_truncated": []
+  }
+}

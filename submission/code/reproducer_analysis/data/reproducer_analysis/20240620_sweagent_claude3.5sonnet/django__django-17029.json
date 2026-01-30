@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a test to check the cache clearing behavior, but never ran it before making the fix to confirm the bug existed. The test only passed after the fix was already implemented, so there's no evidence the original bug was reproduced or that the fix actually resolved a real issue.",
+  "traj_id": "django__django-17029",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 36,
+    "steps_total": 36,
+    "fields_truncated": []
+  }
+}

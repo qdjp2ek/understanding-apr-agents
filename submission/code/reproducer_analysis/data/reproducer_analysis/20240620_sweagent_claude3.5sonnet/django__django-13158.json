@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive test script (test_queryset_none.py) that successfully reproduced the bug, showing that when an empty list was submitted to a ModelMultipleChoiceField with a union queryset, it incorrectly retained all existing publications (6 != 0). The agent then implemented a fix by adding a clean_publications method and custom save method to handle empty submissions properly. After the fix, the test passed with 0 publications as expected, confirming the bug was resolved.",
+  "traj_id": "django__django-13158",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 74,
+    "steps_total": 74,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully triggered the UnicodeEncodeError when using Unicode DNS names with iso-8859-1 encoding. After implementing the fix using idna.encode() to convert Unicode domain names to Punycode, the agent re-ran the reproducer and confirmed the issue was resolved - the script ran without errors and generated a proper Message-ID with the Punycode domain 'xn--p8s937b' instead of the problematic Unicode characters.",
+  "traj_id": "django__django-11532",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 13,
+    "steps_total": 13,
+    "fields_truncated": []
+  }
+}

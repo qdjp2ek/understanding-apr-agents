@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test Django project to reproduce the issue, modified the PostgreSQL client to print command arguments instead of executing psql, and successfully demonstrated that the fix works. The output shows the database name (testdb) is correctly placed at the end after the additional parameters (-c \"SELECT version();\"), which resolves the original issue where parameters were being placed after the database name in psql commands.",
+  "traj_id": "django__django-15851",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 22,
+    "steps_total": 22,
+    "fields_truncated": []
+  }
+}

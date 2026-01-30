@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent added a test case for single-element tuples (1,) to the existing test file, which initially failed showing the bug (returned '(1)' instead of '(1,)'). After fixing the visit_Tuple method in sphinx/pycode/ast.py to handle single-element tuples correctly, they re-ran the tests and all 42 tests passed, confirming the fix works.",
+  "traj_id": "sphinx-doc__sphinx-9367",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 12,
+    "steps_total": 12,
+    "fields_truncated": []
+  }
+}

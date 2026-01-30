@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent attempted to create a test reproducer file (test_exists_exclude.py) with the provided test case, but never successfully reproduced the original bug. They spent the entire trajectory struggling with Django setup issues (imports, settings, model app_labels) and never got to the point where they could run the test and see the reported crash with exclude() and Exists(). Since the bug was never reproduced, no actual fix was implemented or verified.",
+  "traj_id": "django__django-11734",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 69,
+    "steps_total": 69,
+    "fields_truncated": []
+  }
+}

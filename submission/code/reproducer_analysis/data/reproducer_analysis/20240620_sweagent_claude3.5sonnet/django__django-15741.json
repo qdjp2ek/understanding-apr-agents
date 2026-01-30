@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "medium",
+  "reasoning": "The agent created a test file to reproduce the issue but never actually demonstrated the original bug occurring. The test was written to check if get_format() raises TypeError with lazy strings, but the agent went straight to implementing the fix without first showing the bug exists. When the final test passed, it only confirmed the fix works, not that there was originally a problem. The agent didn't establish a baseline showing the bug before applying the solution.",
+  "traj_id": "django__django-15741",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 29,
+    "steps_total": 29,
+    "fields_truncated": []
+  }
+}

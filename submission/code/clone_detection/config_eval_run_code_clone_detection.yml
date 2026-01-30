@@ -1,0 +1,7 @@
+filtered_data_path: "/Users/ic/Desktop/Agents/submission/data/raw_patch_data_agent_vs_developer.json"
+
+output_dir: "/Users/ic/Desktop/Agents/submission/data/individual_results_prompt_just_test_anthropic_engine"
+
+save_path:  "/Users/ic/Desktop/Agents/submission/data/raw_patch_data_agent_vs_developer_with_preds.json"
+
+dedupe_strategy: "newest"   # or "first"

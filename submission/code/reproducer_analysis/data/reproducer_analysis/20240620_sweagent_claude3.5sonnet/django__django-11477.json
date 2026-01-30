@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "Agent created test files but failed to reproduce the actual NoReverseMatch error with optional named groups. The tests and fix addressed URL language code translation instead of the reported exception issue.",
+  "traj_id": "django__django-11477",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 28,
+    "steps_total": 28,
+    "fields_truncated": []
+  }
+}

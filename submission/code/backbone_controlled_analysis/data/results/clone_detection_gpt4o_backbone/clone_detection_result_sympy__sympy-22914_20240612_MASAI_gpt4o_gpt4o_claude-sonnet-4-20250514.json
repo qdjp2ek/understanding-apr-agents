@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-22914",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/sympy/printing/pycode.py\t\n+++ b/sympy/printing/pycode.py\t\n@@ -424,7 +424,15 @@\n \n class PythonCodePrinter(AbstractPythonCodePrinter):\n \n-    def _print_sign(self, e):\n+    # Add method to handle Min function\n+    def _print_Min(self, expr):\n+        return \"min({})\".format(\", \".join(self._print(arg) for arg in expr.args))\n+\n+    # Add method to handle Max function\n+    def _print_Max(self, expr):\n+        return \"max({})\".format(\", \".join(self._print(arg) for arg in expr.args))\n+\n+    def _print_sign(self, e):  # Existing method\n         return '(0.0 if {e} == 0 else {f}(1, {e}))'.format(\n             f=self._module_format('math.copysign'), e=self._print(e.args[0]))\n \n",
+    "ground_truth_patch": "diff --git a/sympy/printing/pycode.py b/sympy/printing/pycode.py\n--- a/sympy/printing/pycode.py\n+++ b/sympy/printing/pycode.py\n@@ -18,6 +18,8 @@\n \n _known_functions = {\n     'Abs': 'abs',\n+    'Min': 'min',\n+    'Max': 'max',\n }\n _known_functions_math = {\n     'acos': 'acos',\n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds two new methods (_print_Min and _print_Max) to the PythonCodePrinter class that handle Min and Max functions by converting them to Python's built-in min() and max() functions with formatted arguments. The code in code sample 2 adds entries to a dictionary (_known_functions) that maps 'Min' to 'min' and 'Max' to 'max' string values.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they implement completely different approaches to handle Min/Max functions. Sample 1 defines custom method implementations within a class, while sample 2 simply adds dictionary mappings. They have different syntactic structures, different logic, and serve different purposes in the codebase despite being related to the same feature.\"}"
+}

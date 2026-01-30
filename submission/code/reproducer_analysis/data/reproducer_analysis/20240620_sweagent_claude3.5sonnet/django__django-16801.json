@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created comprehensive test files to demonstrate the issue where ImageField was connecting post_init signals even when width_field/height_field weren't set. The tests confirmed the bug existed initially (signals connected for both models). After implementing the fix to only connect signals when dimension fields are present, the tests passed showing the signal is now only connected for models with dimension fields, successfully addressing the performance issue.",
+  "traj_id": "django__django-16801",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 55,
+    "steps_total": 55,
+    "fields_truncated": []
+  }
+}

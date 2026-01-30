@@ -1,0 +1,17 @@
+# Config for clone detection on Claude 3.5 Sonnet backbone patches
+# Using Claude 4 Sonnet as the LLM judge
+#
+# NOTE: All paths are relative to the backbone_controlled_analysis folder.
+# Run the script from that folder: python run_clone_detection_claude4.py config_clone_detection_claude35.yml
+
+filtered_data_path: "data/evaluation_results_claude35_backbone.json"
+model: "claude-sonnet-4-20250514"
+output_dir: "data/results/clone_detection_claude35_backbone"
+backbone: "claude35"
+
+# Optional: Filter to specific agents (null = all)
+agents: null
+
+# Concurrency settings
+max_workers: 32
+rate_limit_per_sec: 1.8

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "medium",
+  "reasoning": "The agent created a test script to reproduce the issue, but the reproduction was unsuccessful due to various setup problems with Django models and migrations. The agent made changes to the deletion logic in django/db/models/deletion.py, attempting to combine queries, but the final output still showed separate DELETE queries for each condition rather than combined queries. The fix was not properly implemented or verified against the original issue description.",
+  "traj_id": "django__django-11885",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 66,
+    "steps_total": 66,
+    "fields_truncated": []
+  }
+}

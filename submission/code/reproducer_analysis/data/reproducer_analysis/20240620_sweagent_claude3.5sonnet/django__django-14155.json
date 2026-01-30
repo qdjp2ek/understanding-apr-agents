@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "medium",
+  "reasoning": "The agent created a test file to verify their changes work, but they did not actually reproduce the original bug first. The test shows their implementation handles functools.partial objects, but there's no evidence they demonstrated the original issue (likely an AttributeError or incorrect behavior when ResolverMatch received a partial function). Without reproducing the original bug, we cannot confirm the fix actually addresses the reported issue.",
+  "traj_id": "django__django-14155",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 8,
+    "steps_total": 8,
+    "fields_truncated": []
+  }
+}

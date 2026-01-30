@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16333",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/contrib/auth/forms.py b/django/contrib/auth/forms.py\nindex d73d1c8495..4c9a4f5556 100644\n--- a/django/contrib/auth/forms.py\n+++ b/django/contrib/auth/forms.py\n@@ -141,6 +141,7 @@ class UserCreationForm(forms.ModelForm):\n         user.set_password(self.cleaned_data[\"password1\"])\n         if commit:\n             user.save()\n+            self.save_m2m()\n         return user\n \n \n",
+    "ground_truth_patch": "diff --git a/django/contrib/auth/forms.py b/django/contrib/auth/forms.py\n--- a/django/contrib/auth/forms.py\n+++ b/django/contrib/auth/forms.py\n@@ -141,6 +141,8 @@ def save(self, commit=True):\n         user.set_password(self.cleaned_data[\"password1\"])\n         if commit:\n             user.save()\n+            if hasattr(self, \"save_m2m\"):\n+                self.save_m2m()\n         return user\n \n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a single line `self.save_m2m()` unconditionally after `user.save()` within the commit block. The code in code sample 2 shows a patch that adds two lines: a conditional check `if hasattr(self, \\\"save_m2m\\\"):` followed by `self.save_m2m()` only if the method exists.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they implement different logic. Code sample 1 unconditionally calls `self.save_m2m()`, while code sample 2 adds a safety check using `hasattr()` before calling the method. This represents a fundamental difference in behavior - one assumes the method exists while the other defensively checks for its existence first. The structural and logical differences are too significant to qualify as any type of clone.\"}"
+}

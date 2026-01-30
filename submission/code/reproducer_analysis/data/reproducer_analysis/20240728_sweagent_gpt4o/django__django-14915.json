@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "medium",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the TypeError with ModelChoiceIteratorValue being unhashable. However, the 'fix' was only applied to the reproducer script itself, not to the actual Django codebase. The agent modified their custom widget code to use value.value instead of value for dictionary lookups, but never identified or modified the actual Django source files where ModelChoiceIteratorValue should be made hashable. The verification only showed their workaround worked, not that the underlying issue in Django was fixed.",
+  "traj_id": "django__django-14915",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 8,
+    "steps_total": 8,
+    "fields_truncated": []
+  }
+}

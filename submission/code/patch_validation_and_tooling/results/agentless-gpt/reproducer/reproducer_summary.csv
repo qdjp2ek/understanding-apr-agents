@@ -1,0 +1,6 @@
+task difficulty,R generated,R triggered,R resolved,R overfit,generated+resolved,generated+unresolved,total
+easy,194,73,43,4,107,87,194
+moderate,261,114,41,16,73,188,261
+hard,42,16,2,2,1,41,42
+very_hard,3,1,1,1,0,3,3
+all,500,204,87,23,181,319,500

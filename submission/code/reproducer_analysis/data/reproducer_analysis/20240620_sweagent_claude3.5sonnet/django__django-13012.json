@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive test file to reproduce the issue and confirmed the bug - constant expressions wrapped in ExpressionWrapper were being included in GROUP BY clauses. However, while the agent attempted to fix the issue by modifying the get_group_by method in compiler.py, the final test run failed due to a NameError ('cols' is not defined), indicating the fix was incomplete and the agent ran out of cost before resolving it.",
+  "traj_id": "django__django-13012",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 68,
+    "steps_total": 68,
+    "fields_truncated": []
+  }
+}

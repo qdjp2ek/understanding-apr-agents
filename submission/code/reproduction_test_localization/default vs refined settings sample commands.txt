@@ -1,0 +1,60 @@
+================================================================================
+Default vs Localization Experiment - Sample Commands
+================================================================================
+
+# NOTE: This experiment needs to be run for all 50 Nebius samples.
+# Starting with 1 sample first to validate the process.
+
+# Configuration
+TARGET_ID="sympy__sympy-15017"  # Change this for each of the 50 Nebius bugs
+NUM_SAMPLES=30
+TEMP=0.8
+
+
+================================================================================
+Experiment A: Default Settings (No Localization Info)
+================================================================================
+
+# Step 1: Generate reproduction tests
+python agentless/test/generate_reproduction_tests.py \
+    --max_samples ${NUM_SAMPLES} \
+    --output_folder results/${TARGET_ID}/reproduction_test_default_temp_${TEMP}_${NUM_SAMPLES}_samples \
+    --target_id ${TARGET_ID} \
+    --model claude-sonnet-4-20250514 \
+    --backend anthropic \
+    --num_threads 10
+
+# Step 2: Run reproduction tests
+for i in {0..29}; do
+    echo "Processing $i"
+    python agentless/test/run_reproduction_tests.py \
+        --run_id="${TARGET_ID}_default_temp_${TEMP}_${NUM_SAMPLES}_samples_$i" \
+        --test_jsonl="results/${TARGET_ID}/reproduction_test_default_temp_${TEMP}_${NUM_SAMPLES}_samples/output_${i}_processed_reproduction_test.jsonl" \
+        --num_workers=2 \
+        --testing
+done
+
+
+================================================================================
+Experiment B: Refined Settings (With Localization Info)
+================================================================================
+
+# Step 1: Generate reproduction tests with localization info
+python agentless/test/generate_reproduction_tests_refined.py \
+    --max_samples ${NUM_SAMPLES} \
+    --output_folder results/${TARGET_ID}/reproduction_test_localized_0-0_temp_${TEMP}_${NUM_SAMPLES}_samples \
+    --target_id ${TARGET_ID} \
+    --model claude-sonnet-4-20250514 \
+    --backend anthropic \
+    --num_threads 10 \
+    --extra_info_file /Users/ic/Desktop/Agents/Agentless/results/swe-bench-verified/edit_location_individual_${TARGET_ID}/loc_merged_0-0_outputs.jsonl
+
+# Step 2: Run reproduction tests
+for i in {0..29}; do
+    echo "Processing $i"
+    python agentless/test/run_reproduction_tests.py \
+        --run_id="${TARGET_ID}_localized_0-0_temp_${TEMP}_${NUM_SAMPLES}_samples_$i" \
+        --test_jsonl="results/${TARGET_ID}/reproduction_test_localized_0-0_temp_${TEMP}_${NUM_SAMPLES}_samples/output_${i}_processed_reproduction_test.jsonl" \
+        --num_workers=2 \
+        --testing
+done

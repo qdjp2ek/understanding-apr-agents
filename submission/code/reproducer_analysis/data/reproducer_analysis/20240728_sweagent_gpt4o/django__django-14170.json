@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent spent extensive effort creating reproducer scripts and setting up Django configuration but never successfully executed the reproduction script due to persistent Django configuration and import errors. The agent got stuck in configuration issues and never actually reproduced the reported bug or implemented any fixes. The trajectory shows repeated failed attempts to run the reproducer with various Django setup errors, and the agent exited due to cost limits without ever successfully reproducing the issue or making any code changes to fix it.",
+  "traj_id": "django__django-14170",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 67,
+    "steps_total": 67,
+    "fields_truncated": []
+  }
+}

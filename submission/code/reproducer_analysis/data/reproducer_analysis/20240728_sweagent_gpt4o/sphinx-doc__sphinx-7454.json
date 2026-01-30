@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer by setting up the test files and running Sphinx with different autodoc_typehints settings. They confirmed the bug exists - None links appear with 'description' setting but not with 'signature' setting. However, the agent attempted to fix the issue by modifying the format_args methods but encountered repeated syntax errors and never successfully applied the changes. No verification was done because the fix was never properly implemented.",
+  "traj_id": "sphinx-doc__sphinx-7454",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 67,
+    "steps_total": 67,
+    "fields_truncated": []
+  }
+}

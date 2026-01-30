@@ -1,0 +1,118 @@
+{
+  "by_model": {
+    "SWE-agent Claude 3.5": {
+      "backbone": "Claude 3.5",
+      "single_test": {
+        "resolved": 131,
+        "attempted": 345,
+        "rate": 37.971014492753625
+      },
+      "multi_test": {
+        "resolved": 37,
+        "attempted": 155,
+        "rate": 23.870967741935484
+      }
+    },
+    "SWE-agent GPT-4o": {
+      "backbone": "GPT-4o",
+      "single_test": {
+        "resolved": 88,
+        "attempted": 309,
+        "rate": 28.478964401294498
+      },
+      "multi_test": {
+        "resolved": 28,
+        "attempted": 141,
+        "rate": 19.858156028368796
+      }
+    },
+    "Agentless Claude 3.5": {
+      "backbone": "Claude 3.5",
+      "single_test": {
+        "resolved": 166,
+        "attempted": 343,
+        "rate": 48.39650145772595
+      },
+      "multi_test": {
+        "resolved": 46,
+        "attempted": 152,
+        "rate": 30.263157894736842
+      }
+    },
+    "Agentless GPT-4o": {
+      "backbone": "GPT-4o",
+      "single_test": {
+        "resolved": 145,
+        "attempted": 339,
+        "rate": 42.772861356932154
+      },
+      "multi_test": {
+        "resolved": 36,
+        "attempted": 152,
+        "rate": 23.684210526315788
+      }
+    },
+    "OpenHands Claude 3.5": {
+      "backbone": "Claude 3.5",
+      "single_test": {
+        "resolved": 205,
+        "attempted": 341,
+        "rate": 60.117302052785924
+      },
+      "multi_test": {
+        "resolved": 60,
+        "attempted": 153,
+        "rate": 39.21568627450981
+      }
+    },
+    "OpenHands GPT-4o": {
+      "backbone": "GPT-4o",
+      "single_test": {
+        "resolved": 105,
+        "attempted": 334,
+        "rate": 31.437125748502993
+      },
+      "multi_test": {
+        "resolved": 23,
+        "attempted": 148,
+        "rate": 15.54054054054054
+      }
+    },
+    "AutoCodeRover Claude 3.5": {
+      "backbone": "Claude 3.5",
+      "single_test": {
+        "resolved": 186,
+        "attempted": 342,
+        "rate": 54.385964912280706
+      },
+      "multi_test": {
+        "resolved": 45,
+        "attempted": 154,
+        "rate": 29.22077922077922
+      }
+    },
+    "MASAI GPT-4o": {
+      "backbone": "GPT-4o",
+      "single_test": {
+        "resolved": 132,
+        "attempted": 335,
+        "rate": 39.40298507462687
+      },
+      "multi_test": {
+        "resolved": 31,
+        "attempted": 151,
+        "rate": 20.52980132450331
+      }
+    }
+  },
+  "by_backbone": {
+    "Claude 3.5": {
+      "single": {},
+      "multi": {}
+    },
+    "GPT-4o": {
+      "single": {},
+      "multi": {}
+    }
+  }
+}

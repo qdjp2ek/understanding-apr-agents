@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent attempted to reproduce the issue by running 'python manage.py runserver 0:8000' and created multiple test scripts, but faced persistent timeout issues and was unable to capture the actual server output that would show the bug (incorrect URL display). While they made the correct code fix in runserver.py (converting '0' to '0.0.0.0'), they could not verify it worked because all attempts to run the server and capture output either timed out or only showed 'Watching for file changes with StatReloader' without the actual server startup message that would demonstrate the fix.",
+  "traj_id": "django__django-16145",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 78,
+    "steps_total": 78,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test that simulates the issue by having _post_process yield duplicate files. The test initially failed showing 5 processed files instead of 3 unique ones, confirming the bug. After implementing the fix using a yielded_files set in HashedFilesMixin.post_process, the test passed, showing only unique files were yielded once (plus the expected 'All' entry). The fix was properly verified.",
+  "traj_id": "django__django-14053",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 42,
+    "steps_total": 42,
+    "fields_truncated": []
+  }
+}

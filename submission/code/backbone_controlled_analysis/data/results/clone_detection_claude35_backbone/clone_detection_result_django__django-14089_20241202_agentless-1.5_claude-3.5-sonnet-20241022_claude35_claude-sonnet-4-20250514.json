@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-14089",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/datastructures.py b/django/utils/datastructures.py\nindex d3f62c3..6c7a927 100644\n--- a/django/utils/datastructures.py\n+++ b/django/utils/datastructures.py\n@@ -1,3 +1,4 @@\n+\n import copy\n from collections.abc import Mapping\n \n@@ -34,6 +35,9 @@ class OrderedSet:\n     def __len__(self):\n         return len(self.dict)\n \n+    def __reversed__(self):\n+        return reversed(self.dict)\n+\n \n class MultiValueDictKeyError(KeyError):\n     pass\n",
+    "ground_truth_patch": "diff --git a/django/utils/datastructures.py b/django/utils/datastructures.py\n--- a/django/utils/datastructures.py\n+++ b/django/utils/datastructures.py\n@@ -25,6 +25,9 @@ def discard(self, item):\n     def __iter__(self):\n         return iter(self.dict)\n \n+    def __reversed__(self):\n+        return reversed(self.dict)\n+\n     def __contains__(self, item):\n         return item in self.dict\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a `__reversed__` method to what appears to be an OrderedSet class, positioned after the `__len__` method. The code in code sample 2 shows a patch that adds the exact same `__reversed__` method to the same class, but positioned after the `__iter__` method instead.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they contain identical code additions - the exact same `__reversed__` method implementation with `return reversed(self.dict)`. The only difference is the positioning/context within the class where the method is being added, but the actual code being added is identical in terms of whitespace, layout, and content.\"}"
+}

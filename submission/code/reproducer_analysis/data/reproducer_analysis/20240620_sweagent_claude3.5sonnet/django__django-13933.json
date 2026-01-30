@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test file to reproduce the issue and successfully demonstrated that ModelChoiceField validation errors now include the invalid value in the error message. The tests passed after implementing the fix, confirming that the error messages now properly include the invalid value using the %(value)s placeholder as requested in the issue.",
+  "traj_id": "django__django-13933",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 26,
+    "steps_total": 26,
+    "fields_truncated": []
+  }
+}

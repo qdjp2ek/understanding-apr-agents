@@ -1,0 +1,6 @@
+task_difficulty,R_triggered,R_triggered+res,R_triggered+unres,R_nontrig,R_nontrig+res,R_nontrig+unres,total_tasks
+all,178,88,90,322,143,179,500
+easy,63,43,20,131,85,46,194
+moderate,97,44,53,164,56,108,261
+hard,16,1,15,26,2,24,42
+very_hard,2,0,2,1,0,1,3

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test script (test_url_validator.py) that successfully demonstrated the bug by showing that invalid URLs with unencoded special characters (@, /, :) in the username/password section were being accepted. After implementing the regex fix, the agent re-ran the test and confirmed that these invalid URLs were now correctly rejected while valid URLs continued to be accepted, proving the fix worked.",
+  "traj_id": "django__django-10097",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 13,
+    "steps_total": 13,
+    "fields_truncated": []
+  }
+}

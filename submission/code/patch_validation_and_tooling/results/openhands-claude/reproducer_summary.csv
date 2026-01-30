@@ -1,0 +1,4 @@
+all,easy,moderate,hard,veryhard
+500,194,261,42,3,META.COUNT
+488,190,255,40,3,agent_attempt
+192,94,92,5,1,agent_resolved

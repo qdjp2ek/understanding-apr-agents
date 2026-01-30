@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "medium",
+  "reasoning": "The agent did not create a specific reproducer script but identified the issue through test failures showing missing imports. The bug was reproduced via failing tests that showed 'cannot import name ismock' errors. The agent fixed the issue by adding the missing ismock function to sphinx/util/inspect.py and updating imports in autodoc/__init__.py. The fix was verified by running the test suite which went from 37 failures to all 70 tests passing, confirming the bug was resolved.",
+  "traj_id": "sphinx-doc__sphinx-9658",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 30,
+    "steps_total": 30,
+    "fields_truncated": []
+  }
+}

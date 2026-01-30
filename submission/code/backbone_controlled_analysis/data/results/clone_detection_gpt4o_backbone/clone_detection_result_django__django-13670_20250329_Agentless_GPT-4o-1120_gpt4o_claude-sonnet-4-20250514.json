@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-13670",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/dateformat.py b/django/utils/dateformat.py\nindex d97c9c0..82b0db4 100644\n--- a/django/utils/dateformat.py\n+++ b/django/utils/dateformat.py\n@@ -326,7 +326,7 @@ class DateFormat(TimeFormat):\n \n     def y(self):\n         \"Year, 2 digits; e.g. '99'\"\n-        return str(self.data.year)[2:]\n+        return f\"{self.data.year % 100:02}\"\n \n     def Y(self):\n         \"Year, 4 digits; e.g. '1999'\"\n",
+    "ground_truth_patch": "diff --git a/django/utils/dateformat.py b/django/utils/dateformat.py\n--- a/django/utils/dateformat.py\n+++ b/django/utils/dateformat.py\n@@ -325,8 +325,8 @@ def W(self):\n         return self.data.isocalendar()[1]\n \n     def y(self):\n-        \"Year, 2 digits; e.g. '99'\"\n-        return str(self.data.year)[2:]\n+        \"\"\"Year, 2 digits with leading zeros; e.g. '99'.\"\"\"\n+        return '%02d' % (self.data.year % 100)\n \n     def Y(self):\n         \"Year, 4 digits; e.g. '1999'\"\n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies a method `y()` that returns a 2-digit year representation by changing from `str(self.data.year)[2:]` to `f\\\"{self.data.year % 100:02}\\\"`. The code in code sample 2 modifies the same method `y()` by changing from `str(self.data.year)[2:]` to `'%02d' % (self.data.year % 100)` and also updates the docstring from a simple string to a triple-quoted docstring with slightly different wording.\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical structure and functionality but differ in literal values (the formatting approach: f-string vs % formatting) and comments (different docstring styles and wording). Both patches accomplish the same goal of fixing the 2-digit year formatting using modulo arithmetic and zero-padding, but use different string formatting techniques.\"}"
+}

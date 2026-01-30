@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-17655",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/geometry/entity.py b/sympy/geometry/entity.py\nindex cbf5cb4..267fdc3 100644\n--- a/sympy/geometry/entity.py\n+++ b/sympy/geometry/entity.py\n@@ -139,7 +139,7 @@ class GeometryEntity(Basic):\n \n     def __rmul__(self, a):\n         \"\"\"Implementation of reverse multiplication method.\"\"\"\n-        return a.__mul__(self)\n+        return self.__mul__(a)\n \n     def __rsub__(self, a):\n         \"\"\"Implementation of reverse subtraction method.\"\"\"\n",
+    "ground_truth_patch": "diff --git a/sympy/geometry/point.py b/sympy/geometry/point.py\n--- a/sympy/geometry/point.py\n+++ b/sympy/geometry/point.py\n@@ -278,6 +278,10 @@ def __mul__(self, factor):\n         coords = [simplify(x*factor) for x in self.args]\n         return Point(coords, evaluate=False)\n \n+    def __rmul__(self, factor):\n+        \"\"\"Multiply a factor by point's coordinates.\"\"\"\n+        return self.__mul__(factor)\n+\n     def __neg__(self):\n         \"\"\"Negate the point.\"\"\"\n         coords = [-x for x in self.args]\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a modification to the `__rmul__` method in the GeometryEntity class, changing from `return a.__mul__(self)` to `return self.__mul__(a)`. The code in code sample 2 shows the addition of a new `__rmul__` method in the Point class that implements `return self.__mul__(factor)`.\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they implement the same functionality (reverse multiplication by delegating to the `__mul__` method) with identical structure and logic, but differ in parameter names ('a' vs 'factor') and comments ('Implementation of reverse multiplication method.' vs 'Multiply a factor by point's coordinates.'). The core implementation `return self.__mul__(parameter)` is functionally identical despite the different identifier names.\"}"
+}

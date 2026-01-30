@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "Agent created reproducer script, confirmed bug with original output showing Symbol class instead of Function class, made targeted fix to pass cls parameter in recursive calls, and verified fix worked by re-running reproducer which showed correct UndefinedFunction class output",
+  "traj_id": "sympy__sympy-23534",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 20,
+    "steps_total": 20,
+    "fields_truncated": []
+  }
+}

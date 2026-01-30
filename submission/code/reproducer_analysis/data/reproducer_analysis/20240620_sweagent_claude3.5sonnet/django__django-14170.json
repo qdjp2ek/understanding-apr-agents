@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test case to reproduce the issue with YearLookup and iso_year functionality. The test initially failed, confirming the bug existed. After implementing a fix by creating a separate IsoYearLookup class that bypasses the problematic optimization for iso_year lookups, the test passed successfully, demonstrating that the fix resolved the issue.",
+  "traj_id": "django__django-14170",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 56,
+    "steps_total": 56,
+    "fields_truncated": []
+  }
+}

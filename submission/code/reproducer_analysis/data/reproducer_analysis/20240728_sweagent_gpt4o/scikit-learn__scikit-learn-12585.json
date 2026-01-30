@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py with the exact code from the issue report, successfully reproduced the TypeError about missing 'self' argument when calling get_params(), implemented the suggested fix by adding 'isinstance(estimator, type)' check to line 51 of sklearn/base.py, and then re-ran the reproducer which executed without any errors, confirming the bug was fixed.",
+  "traj_id": "scikit-learn__scikit-learn-12585",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 11,
+    "steps_total": 11,
+    "fields_truncated": []
+  }
+}

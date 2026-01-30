@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that confirmed the bug - quantile() with keep_attrs=True returned an empty OrderedDict() instead of preserving the 'units' attribute. After making changes to both dataarray.py and dataset.py to properly handle the keep_attrs parameter, the agent re-ran the reproducer and the output changed to OrderedDict([('units', 'K')]), confirming the fix worked correctly.",
+  "traj_id": "pydata__xarray-3305",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 29,
+    "steps_total": 29,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproduce.py script that triggered the exact error described in the bug report: 'TypeError: object HttpResponseNotAllowed can't be used in 'await' expression'. After implementing the fix in django/views/generic/base.py to make the http_method_not_allowed method return an awaitable response when view_is_async is True, the agent re-ran the reproducer and confirmed the fix worked - the output showed a proper 405 Method Not Allowed response instead of the TypeError, indicating the bug was resolved.",
+  "traj_id": "django__django-16136",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 22,
+    "steps_total": 22,
+    "fields_truncated": []
+  }
+}

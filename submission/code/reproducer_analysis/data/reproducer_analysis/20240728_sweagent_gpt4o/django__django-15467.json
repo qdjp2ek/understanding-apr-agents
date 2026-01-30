@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script with Django models and admin configuration to test the bug. The initial issue was that custom empty_label values in radio_fields were being overridden. After applying the fix (changing line 272 to use kwargs.get('empty_label') or _(\"None\")), the agent re-ran the reproducer and the output showed 'I WANT TO SET MY OWN EMPTY LABEL', confirming the custom empty label was preserved and the bug was fixed.",
+  "traj_id": "django__django-15467",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 26,
+    "steps_total": 26,
+    "fields_truncated": []
+  }
+}

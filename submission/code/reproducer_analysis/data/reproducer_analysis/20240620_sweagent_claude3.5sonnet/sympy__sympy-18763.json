@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: LaTeX representation:\n   3 \\left. - x + y \\right|_{\\substack{ x=1 }}",
+  "traj_id": "sympy__sympy-18763",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 21,
+    "steps_total": 21,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": true,
+  "confidence": "medium",
+  "reasoning": "The agent created a test case to reproduce the issue but did not first verify that the bug exists before fixing it. However, they did create a comprehensive test that validates the fix works correctly - the test specifically checks that ordering with '__isnull' lookup does not raise E015 error, and it passes after their code changes. The fix modifies the condition to only raise E015 when field is None rather than also checking for transforms, which directly addresses the reported issue.",
+  "traj_id": "django__django-12858",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 24,
+    "steps_total": 24,
+    "fields_truncated": []
+  }
+}

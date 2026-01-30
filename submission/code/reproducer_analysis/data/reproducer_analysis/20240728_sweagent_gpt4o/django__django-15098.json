@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a Django project reproducer with test_urls.py script that confirmed the bug - URLs with language codes containing script and region (en-latn-us, en-Latn-US) returned 404 errors while en-us worked. After modifying get_supported_language_variant() to handle case-insensitive language code matching, the agent re-ran the test script and confirmed all three URLs now return 200 status codes, demonstrating the fix resolved the issue.",
+  "traj_id": "django__django-15098",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 47,
+    "steps_total": 47,
+    "fields_truncated": []
+  }
+}

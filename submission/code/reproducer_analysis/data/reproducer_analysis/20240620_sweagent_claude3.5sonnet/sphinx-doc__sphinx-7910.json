@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test case `test_automethod_for_decorated_init` to reproduce the issue with decorated `__init__` methods not being documented. The test initially failed, confirming the bug existed. After creating the test class `DecoratedInit` with a decorated `__init__` method and fixing the test setup, the test passed, demonstrating that Sphinx can now properly document decorated `__init__` methods including their docstrings.",
+  "traj_id": "sphinx-doc__sphinx-7910",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 43,
+    "steps_total": 43,
+    "fields_truncated": []
+  }
+}

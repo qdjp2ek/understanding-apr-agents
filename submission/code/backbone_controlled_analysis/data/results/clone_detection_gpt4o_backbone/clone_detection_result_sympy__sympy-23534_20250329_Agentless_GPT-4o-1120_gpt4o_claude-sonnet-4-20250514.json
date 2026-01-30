@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-23534",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\nindex e6fdcf8..c8260c5 100644\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def symbols(names, *, cls=Symbol, **args) -> Any:\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "ground_truth_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch to the `symbols` function in sympy/core/symbol.py, where line 794 is modified to change `result.append(symbols(name, **args))` to `result.append(symbols(name, cls=cls, **args))` to explicitly pass the `cls` parameter. The code in code sample 2 shows the exact same patch with the same file path, line numbers, and code changes, but with a different function name in the patch header (`literal` instead of `symbols`).\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they are identical in structure and functionality except for the difference in the function name identifier in the patch header (`symbols` vs `literal`). The actual code change being made is exactly the same - adding `cls=cls` to the function call parameters. This constitutes a difference in identifier names while maintaining identical syntax and semantics.\"}"
+}

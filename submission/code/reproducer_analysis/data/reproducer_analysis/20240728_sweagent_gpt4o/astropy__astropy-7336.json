@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that successfully triggered the AttributeError: 'NoneType' object has no attribute 'to' bug. After modifying the decorators.py file to add a null check before calling the .to() method, the agent re-ran the reproducer script and it completed without errors, confirming the fix resolved the issue.",
+  "traj_id": "astropy__astropy-7336",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 17,
+    "steps_total": 17,
+    "fields_truncated": []
+  }
+}

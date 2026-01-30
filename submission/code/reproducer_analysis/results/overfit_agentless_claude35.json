@@ -1,0 +1,116 @@
+{
+  "overall": {
+    "total": 500,
+    "resolved": 212,
+    "reproducer_attempted": 495,
+    "reproducer_attempted_and_resolved": 212,
+    "reproducer_attempted_and_unresolved": 283,
+    "issue_reproduced": 206,
+    "issue_reproduced_and_resolved": 110,
+    "issue_reproduced_and_unresolved": 96,
+    "fix_verified": 102,
+    "fix_verified_and_resolved": 84,
+    "fix_verified_and_unresolved": 18
+  },
+  "by_difficulty": {
+    "easy": {
+      "total": 194,
+      "resolved": 120,
+      "reproducer_attempted": 192,
+      "reproducer_attempted_and_resolved": 120,
+      "reproducer_attempted_and_unresolved": 72,
+      "issue_reproduced": 81,
+      "issue_reproduced_and_resolved": 63,
+      "issue_reproduced_and_unresolved": 18,
+      "fix_verified": 52,
+      "fix_verified_and_resolved": 48,
+      "fix_verified_and_unresolved": 4
+    },
+    "moderate": {
+      "total": 261,
+      "resolved": 89,
+      "reproducer_attempted": 258,
+      "reproducer_attempted_and_resolved": 89,
+      "reproducer_attempted_and_unresolved": 169,
+      "issue_reproduced": 109,
+      "issue_reproduced_and_resolved": 45,
+      "issue_reproduced_and_unresolved": 64,
+      "fix_verified": 48,
+      "fix_verified_and_resolved": 35,
+      "fix_verified_and_unresolved": 13
+    },
+    "hard": {
+      "total": 42,
+      "resolved": 3,
+      "reproducer_attempted": 42,
+      "reproducer_attempted_and_resolved": 3,
+      "reproducer_attempted_and_unresolved": 39,
+      "issue_reproduced": 15,
+      "issue_reproduced_and_resolved": 2,
+      "issue_reproduced_and_unresolved": 13,
+      "fix_verified": 2,
+      "fix_verified_and_resolved": 1,
+      "fix_verified_and_unresolved": 1
+    },
+    "very_hard": {
+      "total": 3,
+      "resolved": 0,
+      "reproducer_attempted": 3,
+      "reproducer_attempted_and_resolved": 0,
+      "reproducer_attempted_and_unresolved": 3,
+      "issue_reproduced": 1,
+      "issue_reproduced_and_resolved": 0,
+      "issue_reproduced_and_unresolved": 1,
+      "fix_verified": 0,
+      "fix_verified_and_resolved": 0,
+      "fix_verified_and_unresolved": 0
+    }
+  },
+  "overfitting_issues": [
+    "astropy__astropy-13033",
+    "astropy__astropy-13236",
+    "astropy__astropy-14365",
+    "django__django-13023",
+    "matplotlib__matplotlib-22865",
+    "matplotlib__matplotlib-25332",
+    "matplotlib__matplotlib-25775",
+    "pydata__xarray-4695",
+    "pydata__xarray-6721",
+    "pydata__xarray-6744",
+    "pydata__xarray-6938",
+    "scikit-learn__scikit-learn-14983",
+    "scikit-learn__scikit-learn-26194",
+    "sphinx-doc__sphinx-7454",
+    "sympy__sympy-13974",
+    "sympy__sympy-15599",
+    "sympy__sympy-16597",
+    "sympy__sympy-21930"
+  ],
+  "overfitting_issues_by_difficulty": {
+    "easy": [
+      "django__django-13023",
+      "matplotlib__matplotlib-25332",
+      "scikit-learn__scikit-learn-14983",
+      "sphinx-doc__sphinx-7454"
+    ],
+    "moderate": [
+      "astropy__astropy-13033",
+      "astropy__astropy-13236",
+      "astropy__astropy-14365",
+      "matplotlib__matplotlib-22865",
+      "matplotlib__matplotlib-25775",
+      "pydata__xarray-4695",
+      "pydata__xarray-6721",
+      "pydata__xarray-6744",
+      "pydata__xarray-6938",
+      "scikit-learn__scikit-learn-26194",
+      "sympy__sympy-13974",
+      "sympy__sympy-15599",
+      "sympy__sympy-21930"
+    ],
+    "hard": [
+      "sympy__sympy-16597"
+    ],
+    "very_hard": []
+  }
+}

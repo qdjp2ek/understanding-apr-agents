@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: AssertionError: '/path/to/view/(optional_group/)?' != '/en/path/to/view/'",
+  "traj_id": "django__django-11477",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 71,
+    "steps_total": 71,
+    "fields_truncated": []
+  }
+}

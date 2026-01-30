@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: AssertionError: Lists differ: [] != [(<MagicMock id='132418540885856'>, False)]",
+  "traj_id": "django__django-14500",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 42,
+    "steps_total": 42,
+    "fields_truncated": []
+  }
+}

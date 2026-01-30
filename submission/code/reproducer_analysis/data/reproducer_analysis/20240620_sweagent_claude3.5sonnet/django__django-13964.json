@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive reproducer script (reproduce_bug.py) that successfully demonstrated the bug where orders were created with empty product_id when assigning a Product instance after creating an Order. The bug was confirmed by output showing 'Order with empty product_id exists: True' and 'Order product_id: '. After implementing a fix in the Order model's save method to explicitly set product_id, the agent re-ran the reproducer multiple times and confirmed the fix worked - the final output showed 'Order with empty product_id exists: False', 'Order product_id: foo', and all tests passed successfully.",
+  "traj_id": "django__django-13964",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 56,
+    "steps_total": 56,
+    "fields_truncated": []
+  }
+}

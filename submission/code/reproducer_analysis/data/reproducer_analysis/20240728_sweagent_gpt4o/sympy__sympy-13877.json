@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "Agent created exact reproducer from bug report, confirmed the TypeError crash, applied a targeted fix to prevent cancel() being called on NaN values, and verified the fix by re-running the reproducer which now completes without the error.",
+  "traj_id": "sympy__sympy-13877",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 18,
+    "steps_total": 18,
+    "fields_truncated": []
+  }
+}

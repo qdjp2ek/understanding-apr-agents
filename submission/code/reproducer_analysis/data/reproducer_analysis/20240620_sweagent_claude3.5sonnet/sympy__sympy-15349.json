@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: Matrix([[1, 0, 0], [0, cos(x), sin(x)], [0, sin(x), cos(x)]])",
+  "traj_id": "sympy__sympy-15349",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 28,
+    "steps_total": 28,
+    "fields_truncated": []
+  }
+}

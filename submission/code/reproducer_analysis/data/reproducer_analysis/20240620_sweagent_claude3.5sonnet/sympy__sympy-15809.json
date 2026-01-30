@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a test file to reproduce the issue showing Min() and Max() returning class objects instead of infinity values. They implemented __new__ methods in both classes to handle empty arguments, but the final test runs still show the bug persisting - Min() and Max() continue to return class objects rather than the expected -oo and oo values. The fix was not successful.",
+  "traj_id": "sympy__sympy-15809",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 74,
+    "steps_total": 74,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-22914",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/printing/pycode.py b/sympy/printing/pycode.py\nindex d7c4404..d83cf1c 100644\n--- a/sympy/printing/pycode.py\n+++ b/sympy/printing/pycode.py\n@@ -465,6 +465,12 @@ class PythonCodePrinter(AbstractPythonCodePrinter):\n         else:\n             return name\n \n+    def _print_Min(self, expr):\n+        return \"min({})\".format(\", \".join(self._print(arg) for arg in expr.args))\n+\n+    def _print_Max(self, expr):\n+        return \"max({})\".format(\", \".join(self._print(arg) for arg in expr.args))\n+\n     _print_lowergamma = CodePrinter._print_not_supported\n     _print_uppergamma = CodePrinter._print_not_supported\n     _print_fresnelc = CodePrinter._print_not_supported\n",
+    "ground_truth_patch": "diff --git a/sympy/printing/pycode.py b/sympy/printing/pycode.py\n--- a/sympy/printing/pycode.py\n+++ b/sympy/printing/pycode.py\n@@ -18,6 +18,8 @@\n \n _known_functions = {\n     'Abs': 'abs',\n+    'Min': 'min',\n+    'Max': 'max',\n }\n _known_functions_math = {\n     'acos': 'acos',\n",
+    "response": "{\"explanation\": \"The code in code sample 1 defines two methods `_print_Min` and `_print_Max` in the PythonCodePrinter class that format Min and Max expressions by calling the built-in min() and max() functions with the arguments joined by commas. The code in code sample 2 adds entries to a dictionary `_known_functions` that maps 'Min' to 'min' and 'Max' to 'max'.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they implement completely different approaches to handle Min/Max functions. Sample 1 defines custom printing methods that format function calls, while sample 2 simply adds dictionary mappings. They have different syntax, structure, and logic - one uses method definitions with string formatting, the other uses dictionary key-value assignments.\"}"
+}

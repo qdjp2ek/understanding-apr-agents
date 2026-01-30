@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a test file to reproduce the issue and confirmed the bug exists - negative durations like '-1:00:00' were not being parsed correctly. However, despite multiple attempts to fix the parse_duration function and modifying the regex pattern, the final test runs still show all test cases failing. The agent was unable to successfully fix the issue within the cost limit.",
+  "traj_id": "django__django-10999",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 64,
+    "steps_total": 64,
+    "fields_truncated": []
+  }
+}

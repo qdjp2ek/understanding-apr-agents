@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a poc.py file that reproduced the exact error described in the issue (AttributeError: 'NoneType' object has no attribute 'to'), modified the decorator code to handle None return values, and successfully re-ran the reproducer which showed 'Script completed successfully, no errors', confirming the fix resolved the issue.",
+  "traj_id": "astropy__astropy-7336",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 7,
+    "steps_total": 7,
+    "fields_truncated": []
+  }
+}

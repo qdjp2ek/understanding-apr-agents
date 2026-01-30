@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: AttributeError: 'JSONField' object has no attribute 'prepare_value'",
+  "traj_id": "django__django-12308",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 19,
+    "steps_total": 19,
+    "fields_truncated": []
+  }
+}

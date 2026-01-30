@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script (reproduce_bug.py) and successfully triggered the bug, getting the error 'near \"FROM\": syntax error' when running Book.objects.annotate(idx=F(\"id\")).aggregate(Sum(\"id\", default=0)). However, the agent spent the majority of time analyzing the codebase to understand the issue but never implemented or tested any fix - the trajectory ends with the agent still examining Django's source code without making any changes or verification attempts.",
+  "traj_id": "django__django-15375",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 72,
+    "steps_total": 72,
+    "fields_truncated": []
+  }
+}

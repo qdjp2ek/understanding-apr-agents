@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-23950",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex 0b1e933..ec0d3ba 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,14 @@ class Contains(BooleanFunction):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n-        raise NotImplementedError()\n+        \"\"\"\n+        Return the set representation of the containment relation.\n+\n+        Examples\n+        ========\n+        >>> from sympy import Contains, Reals\n+        >>> from sympy.abc import x\n+        >>> Contains(x, Reals).as_set()\n+        Reals\n+        \"\"\"\n+        return self.args[1]\n",
+    "ground_truth_patch": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,4 @@ def binary_symbols(self):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n-        raise NotImplementedError()\n+        return self.args[1]\n",
+    "response": "{\"explanation\": \"The code in code sample 1 implements the `as_set` method by replacing a `raise NotImplementedError()` with a complete implementation that includes a docstring with examples and returns `self.args[1]`. The code in code sample 2 implements the same `as_set` method by replacing the same `raise NotImplementedError()` with just the return statement `return self.args[1]`, without any documentation.\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they have the same core functionality (both replace the NotImplementedError with the same return statement `return self.args[1]`), but code sample 1 has additional statements in the form of a docstring with examples and comments that are not present in code sample 2. The syntactic structure is similar but one version has added documentation statements.\"}"
+}

@@ -1,0 +1,668 @@
+====================================================================================================
+UNIQUE SOLUTIONS ANALYSIS
+====================================================================================================
+
+For each Venn diagram grouping, this shows issues solved ONLY by one agent
+(not solved by any other agent in the same grouping).
+
+====================================================================================================
+GPT-4o BACKBONE
+====================================================================================================
+
+--------------------------------------------------------------------------------
+Easy Tier (<15 min fix)
+--------------------------------------------------------------------------------
+
+  Agentless: 11 uniquely solved
+    Repos: {'sympy/sympy': 4, 'matplotlib/matplotlib': 2, 'scikit-learn/scikit-learn': 1, 'django/django': 3, 'psf/requests': 1}
+    Common keywords: import(7), error(6), trace(4), module(3), file(3), type(3), list(3), http(3), set(3), model(3)
+    Issues:
+      - django__django-11451
+        ModelBackend.authenticate() shouldn't make a database query when username is None
+      - django__django-15380
+        Migration autodetector crashes when renaming a model and field.
+      - django__django-16100
+        Add transaction handling to Changelist list_editable processing.
+      - matplotlib__matplotlib-24149
+        [Bug]: ax.bar raises for all-nan data on matplotlib 3.6.1 
+      - matplotlib__matplotlib-24570
+        [Bug]: `align` in `HPacker` is reversed
+      - psf__requests-1142
+        requests.get is ALWAYS sending content length
+      - scikit-learn__scikit-learn-11310
+        Retrieving time to refit the estimator in BaseSearchCV
+      - sympy__sympy-14711
+        vector add 0 error
+      - sympy__sympy-15017
+        `len` of rank-0 arrays returns 0
+      - sympy__sympy-17139
+        simplify(cos(x)**I): Invalid comparison of complex I (fu.py)
+      - sympy__sympy-19637
+        kernS: 'kern' referenced before assignment
+
+  MASAI: 4 uniquely solved
+    Repos: {'sympy/sympy': 2, 'pytest-dev/pytest': 1, 'pylint-dev/pylint': 1}
+    Common keywords: error(3), file(3), set(3), import(2), package(2), list(2), request(2), module(1), trace(1), exception(1)
+    Issues:
+      - pylint-dev__pylint-4970
+        Setting `min-similarity-lines` to `0` should stop pylint from checking duplicate code
+      - pytest-dev__pytest-5262
+        _pytest.capture.EncodedFile mode should not include `b` (binary)
+      - sympy__sympy-18189
+        diophantine: incomplete results depending on syms order with permute=True
+      - sympy__sympy-19954
+        sylow_subgroup() IndexError 
+
+  SWE-agent: 4 uniquely solved
+    Repos: {'django/django': 3, 'pytest-dev/pytest': 1}
+    Common keywords: string(3), http(3), bug(2), fail(2), test(2), crash(1), query(1), model(1), set(1), inheritance(1)
+    Issues:
+      - django__django-11555
+        order_by() a parent model crash when Meta.ordering contains expressions.
+      - django__django-14539
+        urlize() does not handle html escaped string and trailing punctuation correctly
+      - django__django-15572
+        Django 3.2.4+ autoreload breaks on empty string in TEMPLATES DIRS.
+      - pytest-dev__pytest-7432
+        skipping: --runxfail breaks pytest.mark.skip location reporting
+
+  OpenHands: 3 uniquely solved
+    Repos: {'matplotlib/matplotlib': 1, 'sphinx-doc/sphinx': 2}
+    Common keywords: error(3), bug(3), http(3), test(2), sphinx(2), fix(1), import(1), module(1), file(1), thread(1)
+    Issues:
+      - matplotlib__matplotlib-20859
+        Adding a legend to a `SubFigure` doesn't work
+      - sphinx-doc__sphinx-7440
+        glossary duplicate term with a different case
+      - sphinx-doc__sphinx-9320
+        `sphinx-quickstart` with existing conf.py doesn't exit easily
+
+--------------------------------------------------------------------------------
+Moderate Tier (15 min - 1 hour)
+--------------------------------------------------------------------------------
+
+  Agentless: 22 uniquely solved
+    Repos: {'matplotlib/matplotlib': 2, 'django/django': 9, 'scikit-learn/scikit-learn': 4, 'pydata/xarray': 1, 'astropy/astropy': 1, 'sympy/sympy': 3, 'pytest-dev/pytest': 1, 'sphinx-doc/sphinx': 1}
+    Common keywords: import(12), error(9), bug(9), test(9), file(9), set(9), http(8), model(8), list(8), array(7)
+    Issues:
+      - astropy__astropy-12907
+        Modeling's `separability_matrix` does not compute separability correctly for nested CompoundModels
+      - django__django-11292
+        Add --skip-checks option to management commands.
+      - django__django-13279
+        Session data cannot be decoded during the transition to Django 3.1.
+      - django__django-13315
+        limit_choices_to on a ForeignKey can render duplicate options in formfield
+      - django__django-13820
+        Permit migrations in non-namespace packages that don't have __file__
+      - django__django-14500
+        Squashed migration is not marked as unapplied
+      - django__django-14771
+        Auto-reloader should pass -X options (for cpython implementation)
+      - django__django-15037
+        Foreign key to a specific field is not handled in inspectdb
+      - django__django-15561
+        AlterField operation should be noop when adding/changing choices on SQLite.
+      - django__django-15814
+        QuerySet.only() after select_related() crash on proxy models.
+      - matplotlib__matplotlib-20488
+        test_huge_range_log is failing...
+      - matplotlib__matplotlib-24026
+        stackplot should not change Axes cycler
+      - pydata__xarray-3151
+        xr.combine_by_coords raises ValueError if identical coordinates are non-monotonic
+      - pytest-dev__pytest-5631
+        ValueError when collecting tests that patch an array 
+      - scikit-learn__scikit-learn-10297
+        linear_model.RidgeClassifierCV's Parameter store_cv_values issue
+      - scikit-learn__scikit-learn-14710
+        HistGradientBoostingClassifier does not work with string target when early stopping turned on
+      - scikit-learn__scikit-learn-26323
+        `ColumnTransformer.set_output` ignores the `remainder` if it's an estimator
+      - scikit-learn__scikit-learn-9288
+        KMeans gives slightly different result for n_jobs=1 vs. n_jobs > 1
+      - sphinx-doc__sphinx-8120
+        locale/<language>/LC_MESSAGES/sphinx.po translation ignored
+      - sympy__sympy-12419
+        Sum of the elements of an identity matrix is zero
+      - sympy__sympy-13877
+        Matrix determinant raises Invalid NaN comparison with particular symbolic entries
+      - sympy__sympy-22456
+        Argument invariance of codegen.ast String
+
+  MASAI: 16 uniquely solved
+    Repos: {'sphinx-doc/sphinx': 1, 'django/django': 8, 'pydata/xarray': 1, 'scikit-learn/scikit-learn': 1, 'sympy/sympy': 3, 'matplotlib/matplotlib': 2}
+    Common keywords: bug(8), set(8), http(6), model(6), import(6), class(5), response(4), function(4), query(4), parse(3)
+    Issues:
+      - django__django-11790
+        AuthenticationForm's username field doesn't set maxlength HTML attribute.
+      - django__django-12039
+        Use proper whitespace in CREATE INDEX statements
+      - django__django-13033
+        Self referencing foreign key doesn't correctly order by a relation "_id" field.
+      - django__django-13158
+        QuerySet.none() on combined queries returns all results.
+      - django__django-13569
+        order_by('?') unexpectedly breaking queryset aggregation
+      - django__django-14434
+        Statement created by _create_unique_sql makes references_column always false
+      - django__django-14559
+        Include number of rows matched in bulk_update() return value
+      - django__django-7530
+        makemigrations router.allow_migrate() calls for consistency checks use incorrect (app_label, model) pairs
+      - matplotlib__matplotlib-23314
+        [Bug]: set_visible() not working for 3d projection 
+      - matplotlib__matplotlib-24970
+        [Bug]: NumPy 1.24 deprecation warnings
+      - pydata__xarray-6599
+        `polyval` with timedelta64 coordinates produces wrong results
+      - scikit-learn__scikit-learn-25747
+        FeatureUnion not working when aggregating data and pandas transform output selected
+      - sphinx-doc__sphinx-10466
+        Message.locations duplicate unnecessary
+      - sympy__sympy-13031
+        Behavior of Matrix hstack and vstack changed in sympy 1.1
+      - sympy__sympy-20801
+        S(0.0) == S.false returns True
+      - sympy__sympy-24661
+        The evaluate=False parameter to `parse_expr` is ignored for relationals
+
+  OpenHands: 8 uniquely solved
+    Repos: {'django/django': 3, 'sphinx-doc/sphinx': 1, 'matplotlib/matplotlib': 1, 'pydata/xarray': 1, 'sympy/sympy': 1, 'astropy/astropy': 1}
+    Common keywords: error(5), test(4), import(4), type(4), class(4), http(3), doc(3), fix(3), package(3), file(3)
+    Issues:
+      - astropy__astropy-14096
+        Subclassed SkyCoord gives misleading attribute access message
+      - django__django-13012
+        Constant expressions of an ExpressionWrapper object are incorrectly placed at the GROUP BY clause
+      - django__django-13028
+        Queryset raises NotSupportedError when RHS has filterable=False attribute.
+      - django__django-15103
+        Make the element_id argument of json_script optional
+      - matplotlib__matplotlib-26291
+        [Bug]: Error while creating inset axes using `mpl_toolkits.axes_grid1.inset_locator.inset_axes`
+      - pydata__xarray-2905
+        Variable.__setitem__ coercing types on objects with a values property
+      - sphinx-doc__sphinx-10673
+        toctree contains reference to nonexisting document 'genindex', 'modindex', 'search'
+      - sympy__sympy-23262
+        Python code printer not respecting tuple with one element
+
+  SWE-agent: 3 uniquely solved
+    Repos: {'django/django': 1, 'scikit-learn/scikit-learn': 1, 'pylint-dev/pylint': 1}
+    Common keywords: import(3), path(3), error(2), bug(2), package(2), response(2), file(2), pattern(2), trace(2), module(2)
+    Issues:
+      - django__django-16136
+        object HttpResponseNotAllowed can't be used in 'await' expression
+      - pylint-dev__pylint-6528
+        Pylint does not respect ignores in `--recursive=y` mode
+      - scikit-learn__scikit-learn-14087
+        IndexError thrown with LogisticRegressionCV and refit=False
+
+--------------------------------------------------------------------------------
+Hard Tier (1-4 hours)
+--------------------------------------------------------------------------------
+
+  MASAI: 1 uniquely solved
+    Repos: {'django/django': 1}
+    Common keywords: fix(1), module(1), package(1), string(1), file(1), path(1), directory(1), doc(1), argument(1), command(1)
+    Issues:
+      - django__django-13837
+        Allow autoreloading of `python -m pkg_other_than_django runserver`
+
+  OpenHands: 1 uniquely solved
+    Repos: {'scikit-learn/scikit-learn': 1}
+    Common keywords: import(1), type(1), config(1), option(1), argument(1), set(1)
+    Issues:
+      - scikit-learn__scikit-learn-25102
+        Preserving dtypes for DataFrame output by transformers that do not modify the input values
+
+  SWE-agent: 0 uniquely solved
+    (none)
+
+  Agentless: 0 uniquely solved
+    (none)
+====================================================================================================
+Claude 3.5 BACKBONE
+====================================================================================================
+
+--------------------------------------------------------------------------------
+Easy Tier (<15 min fix)
+--------------------------------------------------------------------------------
+
+  OpenHands: 8 uniquely solved
+    Repos: {'psf/requests': 1, 'sympy/sympy': 2, 'django/django': 2, 'sphinx-doc/sphinx': 3}
+    Common keywords: import(4), http(4), test(4), model(3), bug(3), file(3), option(3), string(3), type(3), doc(3)
+    Issues:
+      - django__django-14580
+        Missing import statement in generated migration (NameError: name 'models' is not defined)
+      - django__django-14999
+        RenameModel with db_table should be a noop.
+      - psf__requests-5414
+        Getting http://.example.com raises UnicodeError
+      - sphinx-doc__sphinx-10449
+        `autodoc_typehints = "description"` causes autoclass to put a return type
+      - sphinx-doc__sphinx-9230
+        Doc rendering is incorrect when :param has datatype dict(str,str)
+      - sphinx-doc__sphinx-9258
+        [RFE] Support union types specification using | (vertical bar/pipe)
+      - sympy__sympy-15017
+        `len` of rank-0 arrays returns 0
+      - sympy__sympy-15345
+        mathematica_code gives wrong output with Max
+
+  Agentless: 7 uniquely solved
+    Repos: {'matplotlib/matplotlib': 2, 'django/django': 3, 'sphinx-doc/sphinx': 1, 'scikit-learn/scikit-learn': 1}
+    Common keywords: set(5), bug(4), type(4), error(3), import(3), response(3), http(3), fix(2), test(2), string(2)
+    Issues:
+      - django__django-10097
+        Make URLValidator reject invalid characters in the username and password
+      - django__django-14534
+        BoundWidget.id_for_label ignores id set by ChoiceWidget.options
+      - django__django-16642
+        Improper guessing of Mime Type for "br" and "Z" file types
+      - matplotlib__matplotlib-20676
+        interactive SpanSelector incorrectly forces axes limits to include 0
+      - matplotlib__matplotlib-25311
+        [Bug]: Unable to pickle figure with draggable legend
+      - scikit-learn__scikit-learn-25973
+        Unable to pass splits to SequentialFeatureSelector
+      - sphinx-doc__sphinx-10323
+        Use of literalinclude prepend results in incorrect indent formatting for code eamples
+
+  AutoCodeRover: 4 uniquely solved
+    Repos: {'sympy/sympy': 1, 'sphinx-doc/sphinx': 1, 'django/django': 1, 'pylint-dev/pylint': 1}
+    Common keywords: set(3), error(2), http(2), function(2), argument(1), doc(1), sphinx(1), exception(1), fail(1), test(1)
+    Issues:
+      - django__django-11299
+        CheckConstraint with OR operator generates incorrect SQL on SQLite and Oracle.
+      - pylint-dev__pylint-4970
+        Setting `min-similarity-lines` to `0` should stop pylint from checking duplicate code
+      - sphinx-doc__sphinx-9281
+        Python Enum values (used to show default values in function signatures) are rendered ugly.
+      - sympy__sympy-15809
+        Zero-argument Min() and Max()
+
+  SWE-agent: 1 uniquely solved
+    Repos: {'django/django': 1}
+    Common keywords: error(1), fix(1), crash(1), fail(1), package(1), file(1), database(1), sql(1), query(1), model(1)
+    Issues:
+      - django__django-13807
+        loaddata crashes on SQLite when table names are SQL keywords.
+
+--------------------------------------------------------------------------------
+Moderate Tier (15 min - 1 hour)
+--------------------------------------------------------------------------------
+
+  OpenHands: 18 uniquely solved
+    Repos: {'django/django': 9, 'sympy/sympy': 4, 'pydata/xarray': 1, 'astropy/astropy': 1, 'sphinx-doc/sphinx': 1, 'matplotlib/matplotlib': 2}
+    Common keywords: import(11), set(9), bug(9), error(8), type(8), test(7), model(7), query(6), function(6), class(6)
+    Issues:
+      - astropy__astropy-14598
+        Inconsistency in double single-quote ('') management in FITS Card
+      - django__django-11265
+        Using exclude on annotated FilteredRelation doesn't work
+      - django__django-11333
+        Optimization: Multiple URLResolvers may be unintentionally be constructed by calls to `django.urls.resolvers.get_resolver`
+      - django__django-11740
+        Change uuid field to FK does not create dependency
+      - django__django-11815
+        Migrations uses value of enum object instead of its name.
+      - django__django-12663
+        Using SimpleLazyObject with a nested subquery annotation fails.
+      - django__django-13158
+        QuerySet.none() on combined queries returns all results.
+      - django__django-14017
+        Q(...) & Exists(...) raises a TypeError
+      - django__django-15916
+        Allow ModelForm meta to specify formfield_callback.
+      - django__django-16082
+        Resolve output_field when combining numeric expressions with MOD operator.
+      - matplotlib__matplotlib-22865
+        [Bug]: Colorbar with drawedges=True and extend='both' does not draw edges at extremities
+      - matplotlib__matplotlib-26291
+        [Bug]: Error while creating inset axes using `mpl_toolkits.axes_grid1.inset_locator.inset_axes`
+      - pydata__xarray-6721
+        Accessing chunks on zarr backed xarray seems to load entire array into memory
+      - sphinx-doc__sphinx-8593
+        autodoc: `:meta public:` does not effect to variables
+      - sympy__sympy-12419
+        Sum of the elements of an identity matrix is zero
+      - sympy__sympy-15599
+        Mod(3*i, 2) unchanged
+      - sympy__sympy-16792
+        autowrap with cython backend fails when array arguments do not appear in wrapped expr
+      - sympy__sympy-19783
+        Dagger() * IdentityOperator() is not simplified
+
+  Agentless: 15 uniquely solved
+    Repos: {'pytest-dev/pytest': 2, 'django/django': 7, 'psf/requests': 1, 'astropy/astropy': 1, 'scikit-learn/scikit-learn': 1, 'matplotlib/matplotlib': 1, 'pydata/xarray': 1, 'sphinx-doc/sphinx': 1}
+    Common keywords: http(10), import(9), set(8), model(7), error(5), fail(5), package(5), file(5), bug(5), fix(4)
+    Issues:
+      - astropy__astropy-13453
+        ASCII table output to HTML does not support supplied "formats"
+      - django__django-11149
+        Admin inlines for auto-created ManyToManyFields are editable if the user only has the view permission
+      - django__django-11206
+        utils.numberformat.format renders small decimals in exponential notation.
+      - django__django-12262
+        Custom template tags raise TemplateSyntaxError when keyword-only arguments with defaults are provided.
+      - django__django-12774
+        Allow QuerySet.in_bulk() for fields with total UniqueConstraints.
+      - django__django-14559
+        Include number of rows matched in bulk_update() return value
+      - django__django-15732
+        Cannot drop unique_together constraint on a single field with its own unique=True constraint
+      - django__django-16938
+        Serialization of m2m relation fails with custom manager using select_related
+      - matplotlib__matplotlib-24637
+        AnnotationBbox gid not passed to renderer
+      - psf__requests-2931
+        Request with binary payload fails due to calling to_native_string
+      - pydata__xarray-7393
+        stack casts int32 dtype coordinate to int64
+      - pytest-dev__pytest-10051
+        caplog.get_records and caplog.clear conflict
+      - pytest-dev__pytest-7490
+        Pytest 6: Dynamically adding xfail marker in test no longer ignores failure
+      - scikit-learn__scikit-learn-14629
+        AttributeError with cross_val_predict(method='predict_proba') when using MultiOuputClassifier
+      - sphinx-doc__sphinx-9673
+        autodoc_typehints_description_target not working with Napoleon
+
+  AutoCodeRover: 11 uniquely solved
+    Repos: {'django/django': 6, 'pydata/xarray': 1, 'sympy/sympy': 2, 'astropy/astropy': 1, 'mwaskom/seaborn': 1}
+    Common keywords: import(7), set(7), file(4), model(4), setting(4), error(4), bug(4), time(4), http(3), class(3)
+    Issues:
+      - astropy__astropy-14539
+        `io.fits.FITSDiff` may sometimes report differences between identical files
+      - django__django-11790
+        AuthenticationForm's username field doesn't set maxlength HTML attribute.
+      - django__django-12273
+        Resetting primary key for a child model doesn't work.
+      - django__django-13346
+        On MySQL, Oracle, and SQLite, __in lookup doesn't work on key transforms.
+      - django__django-14771
+        Auto-reloader should pass -X options (for cpython implementation)
+      - django__django-15037
+        Foreign key to a specific field is not handled in inspectdb
+      - django__django-16454
+        Management command subparsers don’t retain error formatting
+      - mwaskom__seaborn-3069
+        Nominal scale should be drawn the same way as categorical scales
+      - pydata__xarray-4695
+        Naming a dimension "method" throws error when calling ".loc"
+      - sympy__sympy-13877
+        Matrix determinant raises Invalid NaN comparison with particular symbolic entries
+      - sympy__sympy-21379
+        Unexpected `PolynomialError` when using simple `subs()` for particular expressions
+
+  SWE-agent: 4 uniquely solved
+    Repos: {'pydata/xarray': 1, 'sympy/sympy': 1, 'django/django': 1, 'matplotlib/matplotlib': 1}
+    Common keywords: http(3), bug(2), import(2), package(2), set(2), module(2), test(1), pytest(1), type(1), sphinx(1)
+    Issues:
+      - django__django-11141
+        Allow migrations directories without __init__.py files
+      - matplotlib__matplotlib-20826
+        ax.clear() adds extra ticks, un-hides shared-axis tick labels
+      - pydata__xarray-4687
+        xr.where not preserving attributes
+      - sympy__sympy-18211
+        `solveset` raises `NotImplementedError` instead of returning `ConditionSet`
+
+--------------------------------------------------------------------------------
+Hard Tier (1-4 hours)
+--------------------------------------------------------------------------------
+
+  OpenHands: 4 uniquely solved
+    Repos: {'astropy/astropy': 1, 'pydata/xarray': 1, 'django/django': 2}
+    Common keywords: http(3), doc(3), set(3), import(2), file(2), type(2), fix(2), test(2), model(2), package(1)
+    Issues:
+      - astropy__astropy-14369
+        Incorrect units read from MRT (CDS format) files with astropy.table
+      - django__django-15128
+        Query.change_aliases raises an AssertionError
+      - django__django-15268
+        Optimize multiple AlterFooTogether operations into one
+      - pydata__xarray-3993
+        DataArray.integrate has a 'dim' arg, but Dataset.integrate has a 'coord' arg
+
+  Agentless: 3 uniquely solved
+    Repos: {'django/django': 2, 'pylint-dev/pylint': 1}
+    Common keywords: error(2), exception(2), bug(2), crash(2), module(2), package(2), model(2), type(2), list(2), class(2)
+    Issues:
+      - django__django-12325
+        pk setup for MTI to parent get confused by multiple OneToOne references.
+      - django__django-13449
+        Lag() with DecimalField crashes on SQLite.
+      - pylint-dev__pylint-8898
+        bad-names-rgxs mangles regular expressions with commas
+
+  AutoCodeRover: 0 uniquely solved
+    (none)
+
+  SWE-agent: 0 uniquely solved
+    (none)
+
+====================================================================================================
+SPECIAL CASE: Claude 3.5 Agents + GPT-4o MASAI
+====================================================================================================
+
+--------------------------------------------------------------------------------
+Easy Tier (<15 min fix)
+--------------------------------------------------------------------------------
+
+  OpenHands: 8 uniquely solved
+    Repos: {'psf/requests': 1, 'sympy/sympy': 2, 'django/django': 2, 'sphinx-doc/sphinx': 3}
+    Common keywords: import(4), http(4), test(4), model(3), bug(3), file(3), option(3), string(3), type(3), doc(3)
+    Issues:
+      - django__django-14580
+        Missing import statement in generated migration (NameError: name 'models' is not defined)
+      - django__django-14999
+        RenameModel with db_table should be a noop.
+      - psf__requests-5414
+        Getting http://.example.com raises UnicodeError
+      - sphinx-doc__sphinx-10449
+        `autodoc_typehints = "description"` causes autoclass to put a return type
+      - sphinx-doc__sphinx-9230
+        Doc rendering is incorrect when :param has datatype dict(str,str)
+      - sphinx-doc__sphinx-9258
+        [RFE] Support union types specification using | (vertical bar/pipe)
+      - sympy__sympy-15017
+        `len` of rank-0 arrays returns 0
+      - sympy__sympy-15345
+        mathematica_code gives wrong output with Max
+
+  Agentless: 5 uniquely solved
+    Repos: {'matplotlib/matplotlib': 2, 'sphinx-doc/sphinx': 1, 'django/django': 1, 'scikit-learn/scikit-learn': 1}
+    Common keywords: bug(4), error(3), import(3), type(3), set(3), response(2), fail(2), http(2), doc(2), dict(2)
+    Issues:
+      - django__django-14534
+        BoundWidget.id_for_label ignores id set by ChoiceWidget.options
+      - matplotlib__matplotlib-20676
+        interactive SpanSelector incorrectly forces axes limits to include 0
+      - matplotlib__matplotlib-25311
+        [Bug]: Unable to pickle figure with draggable legend
+      - scikit-learn__scikit-learn-25973
+        Unable to pass splits to SequentialFeatureSelector
+      - sphinx-doc__sphinx-10323
+        Use of literalinclude prepend results in incorrect indent formatting for code eamples
+
+  AutoCodeRover: 3 uniquely solved
+    Repos: {'sympy/sympy': 1, 'sphinx-doc/sphinx': 1, 'django/django': 1}
+    Common keywords: http(2), set(2), function(2), error(1), argument(1), doc(1), sphinx(1), exception(1), fail(1), test(1)
+    Issues:
+      - django__django-11299
+        CheckConstraint with OR operator generates incorrect SQL on SQLite and Oracle.
+      - sphinx-doc__sphinx-9281
+        Python Enum values (used to show default values in function signatures) are rendered ugly.
+      - sympy__sympy-15809
+        Zero-argument Min() and Max()
+
+  SWE-agent: 1 uniquely solved
+    Repos: {'django/django': 1}
+    Common keywords: error(1), fix(1), crash(1), fail(1), package(1), file(1), database(1), sql(1), query(1), model(1)
+    Issues:
+      - django__django-13807
+        loaddata crashes on SQLite when table names are SQL keywords.
+
+  MASAI (GPT-4o): 0 uniquely solved
+    (none)
+
+--------------------------------------------------------------------------------
+Moderate Tier (15 min - 1 hour)
+--------------------------------------------------------------------------------
+
+  OpenHands: 15 uniquely solved
+    Repos: {'django/django': 6, 'sympy/sympy': 4, 'pydata/xarray': 1, 'astropy/astropy': 1, 'sphinx-doc/sphinx': 1, 'matplotlib/matplotlib': 2}
+    Common keywords: import(10), set(8), bug(8), error(7), test(7), type(7), function(6), model(5), http(5), time(5)
+    Issues:
+      - astropy__astropy-14598
+        Inconsistency in double single-quote ('') management in FITS Card
+      - django__django-11265
+        Using exclude on annotated FilteredRelation doesn't work
+      - django__django-11333
+        Optimization: Multiple URLResolvers may be unintentionally be constructed by calls to `django.urls.resolvers.get_resolver`
+      - django__django-11740
+        Change uuid field to FK does not create dependency
+      - django__django-12663
+        Using SimpleLazyObject with a nested subquery annotation fails.
+      - django__django-14017
+        Q(...) & Exists(...) raises a TypeError
+      - django__django-15916
+        Allow ModelForm meta to specify formfield_callback.
+      - matplotlib__matplotlib-22865
+        [Bug]: Colorbar with drawedges=True and extend='both' does not draw edges at extremities
+      - matplotlib__matplotlib-26291
+        [Bug]: Error while creating inset axes using `mpl_toolkits.axes_grid1.inset_locator.inset_axes`
+      - pydata__xarray-6721
+        Accessing chunks on zarr backed xarray seems to load entire array into memory
+      - sphinx-doc__sphinx-8593
+        autodoc: `:meta public:` does not effect to variables
+      - sympy__sympy-12419
+        Sum of the elements of an identity matrix is zero
+      - sympy__sympy-15599
+        Mod(3*i, 2) unchanged
+      - sympy__sympy-16792
+        autowrap with cython backend fails when array arguments do not appear in wrapped expr
+      - sympy__sympy-19783
+        Dagger() * IdentityOperator() is not simplified
+
+  Agentless: 14 uniquely solved
+    Repos: {'pytest-dev/pytest': 2, 'django/django': 6, 'psf/requests': 1, 'astropy/astropy': 1, 'scikit-learn/scikit-learn': 1, 'matplotlib/matplotlib': 1, 'pydata/xarray': 1, 'sphinx-doc/sphinx': 1}
+    Common keywords: import(9), http(9), set(8), model(6), error(5), fail(5), package(5), file(5), bug(5), fix(4)
+    Issues:
+      - astropy__astropy-13453
+        ASCII table output to HTML does not support supplied "formats"
+      - django__django-11149
+        Admin inlines for auto-created ManyToManyFields are editable if the user only has the view permission
+      - django__django-11206
+        utils.numberformat.format renders small decimals in exponential notation.
+      - django__django-12262
+        Custom template tags raise TemplateSyntaxError when keyword-only arguments with defaults are provided.
+      - django__django-12774
+        Allow QuerySet.in_bulk() for fields with total UniqueConstraints.
+      - django__django-15732
+        Cannot drop unique_together constraint on a single field with its own unique=True constraint
+      - django__django-16938
+        Serialization of m2m relation fails with custom manager using select_related
+      - matplotlib__matplotlib-24637
+        AnnotationBbox gid not passed to renderer
+      - psf__requests-2931
+        Request with binary payload fails due to calling to_native_string
+      - pydata__xarray-7393
+        stack casts int32 dtype coordinate to int64
+      - pytest-dev__pytest-10051
+        caplog.get_records and caplog.clear conflict
+      - pytest-dev__pytest-7490
+        Pytest 6: Dynamically adding xfail marker in test no longer ignores failure
+      - scikit-learn__scikit-learn-14629
+        AttributeError with cross_val_predict(method='predict_proba') when using MultiOuputClassifier
+      - sphinx-doc__sphinx-9673
+        autodoc_typehints_description_target not working with Napoleon
+
+  AutoCodeRover: 9 uniquely solved
+    Repos: {'django/django': 5, 'pydata/xarray': 1, 'sympy/sympy': 1, 'astropy/astropy': 1, 'mwaskom/seaborn': 1}
+    Common keywords: import(6), set(6), file(4), model(4), setting(4), time(4), class(3), error(3), bug(3), test(3)
+    Issues:
+      - astropy__astropy-14539
+        `io.fits.FITSDiff` may sometimes report differences between identical files
+      - django__django-12273
+        Resetting primary key for a child model doesn't work.
+      - django__django-13346
+        On MySQL, Oracle, and SQLite, __in lookup doesn't work on key transforms.
+      - django__django-14771
+        Auto-reloader should pass -X options (for cpython implementation)
+      - django__django-15037
+        Foreign key to a specific field is not handled in inspectdb
+      - django__django-16454
+        Management command subparsers don’t retain error formatting
+      - mwaskom__seaborn-3069
+        Nominal scale should be drawn the same way as categorical scales
+      - pydata__xarray-4695
+        Naming a dimension "method" throws error when calling ".loc"
+      - sympy__sympy-13877
+        Matrix determinant raises Invalid NaN comparison with particular symbolic entries
+
+  SWE-agent: 4 uniquely solved
+    Repos: {'pydata/xarray': 1, 'sympy/sympy': 1, 'django/django': 1, 'matplotlib/matplotlib': 1}
+    Common keywords: http(3), bug(2), import(2), package(2), set(2), module(2), test(1), pytest(1), type(1), sphinx(1)
+    Issues:
+      - django__django-11141
+        Allow migrations directories without __init__.py files
+      - matplotlib__matplotlib-20826
+        ax.clear() adds extra ticks, un-hides shared-axis tick labels
+      - pydata__xarray-4687
+        xr.where not preserving attributes
+      - sympy__sympy-18211
+        `solveset` raises `NotImplementedError` instead of returning `ConditionSet`
+
+  MASAI (GPT-4o): 4 uniquely solved
+    Repos: {'sympy/sympy': 1, 'django/django': 2, 'scikit-learn/scikit-learn': 1}
+    Common keywords: import(3), date(2), path(2), parse(1), http(1), time(1), error(1), bug(1), fix(1), package(1)
+    Issues:
+      - django__django-11848
+        django.utils.http.parse_http_date two digit year check is incorrect
+      - django__django-15161
+        Use simplified paths for deconstruct of expressions
+      - scikit-learn__scikit-learn-25747
+        FeatureUnion not working when aggregating data and pandas transform output selected
+      - sympy__sympy-13031
+        Behavior of Matrix hstack and vstack changed in sympy 1.1
+
+--------------------------------------------------------------------------------
+Hard Tier (1-4 hours)
+--------------------------------------------------------------------------------
+
+  OpenHands: 4 uniquely solved
+    Repos: {'astropy/astropy': 1, 'pydata/xarray': 1, 'django/django': 2}
+    Common keywords: http(3), doc(3), set(3), import(2), file(2), type(2), fix(2), test(2), model(2), package(1)
+    Issues:
+      - astropy__astropy-14369
+        Incorrect units read from MRT (CDS format) files with astropy.table
+      - django__django-15128
+        Query.change_aliases raises an AssertionError
+      - django__django-15268
+        Optimize multiple AlterFooTogether operations into one
+      - pydata__xarray-3993
+        DataArray.integrate has a 'dim' arg, but Dataset.integrate has a 'coord' arg
+
+  Agentless: 3 uniquely solved
+    Repos: {'django/django': 2, 'pylint-dev/pylint': 1}
+    Common keywords: error(2), exception(2), bug(2), crash(2), module(2), package(2), model(2), type(2), list(2), class(2)
+    Issues:
+      - django__django-12325
+        pk setup for MTI to parent get confused by multiple OneToOne references.
+      - django__django-13449
+        Lag() with DecimalField crashes on SQLite.
+      - pylint-dev__pylint-8898
+        bad-names-rgxs mangles regular expressions with commas
+
+  AutoCodeRover: 0 uniquely solved
+    (none)
+
+  SWE-agent: 0 uniquely solved
+    (none)
+
+  MASAI (GPT-4o): 0 uniquely solved
+    (none)

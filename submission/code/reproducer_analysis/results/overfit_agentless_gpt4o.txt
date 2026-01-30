@@ -1,0 +1,58 @@
+======================================================================
+AGENTLESS GPT-4O-1120 OVERFIT ANALYSIS
+======================================================================
+
+Method: Check for 'Issue resolved' in 3_2_4_run_reproduction_tests (post-patch test)
+
+OVERALL (n=500, attempted=491):
+  Agent claims resolved (repro tests): 88/491 (17.9%)
+  Ground truth resolved: 181/491 (36.9%)
+  OVERFIT RATE: 24/491 (4.9%)
+
+BY DIFFICULTY:
+  Easy (n=194, attempted=188):
+    Agent claims resolved: 43/188 (22.9%)
+    Ground truth resolved: 107/188 (56.9%)
+    OVERFIT RATE: 4/188 (2.1%)
+  Moderate (n=261, attempted=258):
+    Agent claims resolved: 41/258 (15.9%)
+    Ground truth resolved: 73/258 (28.3%)
+    OVERFIT RATE: 16/258 (6.2%)
+  Hard (n=42, attempted=42):
+    Agent claims resolved: 3/42 (7.1%)
+    Ground truth resolved: 1/42 (2.4%)
+    OVERFIT RATE: 3/42 (7.1%)
+  Very Hard (n=3, attempted=3):
+    Agent claims resolved: 1/3 (33.3%)
+    Ground truth resolved: 0/3 (0.0%)
+    OVERFIT RATE: 1/3 (33.3%)
+
+OVERFITTING ISSUES (24 total):
+  Easy (4):
+    - pytest-dev__pytest-10081
+    - scikit-learn__scikit-learn-14983
+    - sphinx-doc__sphinx-10449
+    - sympy__sympy-19954
+  Moderate (16):
+    - astropy__astropy-13977
+    - astropy__astropy-14182
+    - astropy__astropy-14598
+    - matplotlib__matplotlib-20826
+    - matplotlib__matplotlib-22871
+    - matplotlib__matplotlib-23299
+    - matplotlib__matplotlib-24627
+    - matplotlib__matplotlib-25775
+    - pydata__xarray-6938
+    - scikit-learn__scikit-learn-14629
+    - scikit-learn__scikit-learn-25747
+    - scikit-learn__scikit-learn-26194
+    - sympy__sympy-13091
+    - sympy__sympy-15349
+    - sympy__sympy-20801
+    - sympy__sympy-21930
+  Hard (3):
+    - astropy__astropy-14369
+    - django__django-13212
+    - sympy__sympy-13852
+  Very Hard (1):
+    - pydata__xarray-6992

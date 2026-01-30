@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: Creating test database for alias 'default'...\n..System check identified no issues (0 silenced).\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\nDestro",
+  "traj_id": "django__django-11163",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 50,
+    "steps_total": 50,
+    "fields_truncated": []
+  }
+}

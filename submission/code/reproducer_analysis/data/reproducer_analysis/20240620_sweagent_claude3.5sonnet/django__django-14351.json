@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent attempted to create a reproducer script for the marshmallow TimeDelta serialization issue but couldn't reproduce the actual bug. The agent created mock implementations and tested different approaches, but all tests returned the expected value 345 instead of the reported incorrect value 344. Since the original bug couldn't be reproduced, no actual fix was implemented or verified against a working reproducer. The agent was working in the wrong repository (Django instead of marshmallow) and couldn't access the actual marshmallow code.",
+  "traj_id": "django__django-14351",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 54,
+    "steps_total": 54,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-17139",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/simplify/fu.py b/sympy/simplify/fu.py\nindex 0cdedc1..d0b4400 100644\n--- a/sympy/simplify/fu.py\n+++ b/sympy/simplify/fu.py\n@@ -501,6 +501,8 @@ def _TR56(rv, f, g, h, max, pow):\n         if not (rv.is_Pow and rv.base.func == f):\n             return rv\n \n+        if not rv.exp.is_extended_real:\n+            return rv\n         if (rv.exp < 0) == True:\n             return rv\n         if (rv.exp > max) == True:\n",
+    "ground_truth_patch": "diff --git a/sympy/simplify/fu.py b/sympy/simplify/fu.py\n--- a/sympy/simplify/fu.py\n+++ b/sympy/simplify/fu.py\n@@ -500,6 +500,8 @@ def _f(rv):\n         # change is not going to allow a simplification as far as I can tell.\n         if not (rv.is_Pow and rv.base.func == f):\n             return rv\n+        if not rv.exp.is_real:\n+            return rv\n \n         if (rv.exp < 0) == True:\n             return rv\n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a check `if not rv.exp.is_extended_real: return rv` before the existing condition that checks if the exponent is negative. The code in code sample 2 adds a very similar check `if not rv.exp.is_real: return rv` before the same existing condition that checks if the exponent is negative. Both code samples are adding early return conditions to validate properties of the exponent in what appears to be the same function logic.\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical structure and logic, but differ in the specific method name used: `is_extended_real` vs `is_real`. The overall pattern, control flow, and purpose are the same - both add an early return condition checking a property of `rv.exp` before the existing negative exponent check. The only difference is in the literal identifier name of the method being called.\"}"
+}

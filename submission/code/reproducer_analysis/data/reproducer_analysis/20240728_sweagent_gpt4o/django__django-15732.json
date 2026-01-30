@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent attempted to create test files to reproduce the bug but encountered repeated syntax/indentation errors and couldn't successfully run any reproducer. The agent also made a code change to the `_delete_composed_index` method in `schema.py` to filter out primary key constraints, but was unable to verify if this fix actually resolves the issue due to the testing problems. Without successful reproduction or verification, we cannot confirm the bug exists or that the fix works.",
+  "traj_id": "django__django-15732",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 48,
+    "steps_total": 48,
+    "fields_truncated": []
+  }
+}

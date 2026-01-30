@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": true,
+  "confidence": "medium",
+  "reasoning": "The agent created a test script to reproduce the issue with named tuples in Q objects. However, the reproducer never actually demonstrated the original bug - it passed both before and after the fix was applied. Despite this, the agent implemented a logical fix in the resolve_lookup_value method to handle named tuples by checking for the '_fields' attribute and using unpacking. The test consistently passed after the fix, showing the code works correctly with named tuples, though we can't be certain the original bug was actually present or fixed since it was never reproduced.",
+  "traj_id": "django__django-13590",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 16,
+    "steps_total": 16,
+    "fields_truncated": []
+  }
+}

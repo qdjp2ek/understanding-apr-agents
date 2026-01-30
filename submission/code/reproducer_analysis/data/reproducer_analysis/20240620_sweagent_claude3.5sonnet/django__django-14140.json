@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the bug - initially showing a TypeError when Q object with Exists was deconstructed. After modifying the Q.deconstruct() method to properly handle non-subscriptable children, the agent re-ran the reproducer and confirmed the fix worked, with the Exists object now being properly returned as an argument instead of causing an error.",
+  "traj_id": "django__django-14140",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 14,
+    "steps_total": 14,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully identified the issue in ManagementUtility class where CommandParser wasn't being initialized with the prog parameter. They created a test to reproduce the issue (test_management_utility_prog_name), made the necessary fix by adding prog=self.prog_name to the CommandParser initialization, and verified the fix worked by running the test successfully. The test confirmed that custom_prog_name appeared in the output and manage.py did not, demonstrating the bug was fixed.",
+  "traj_id": "django__django-13658",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 70,
+    "steps_total": 70,
+    "fields_truncated": []
+  }
+}

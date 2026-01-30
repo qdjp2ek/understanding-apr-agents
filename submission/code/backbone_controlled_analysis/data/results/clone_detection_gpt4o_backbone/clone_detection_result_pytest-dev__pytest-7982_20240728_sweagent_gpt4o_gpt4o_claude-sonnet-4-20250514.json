@@ -1,0 +1,10 @@
+{
+    "instance_id": "pytest-dev__pytest-7982",
+    "agent": "20240728_sweagent_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "\ndiff --git a/src/_pytest/pathlib.py b/src/_pytest/pathlib.py\nindex f0bdb1481..64c7fec6f 100644\n--- a/src/_pytest/pathlib.py\n+++ b/src/_pytest/pathlib.py\n@@ -558,7 +558,7 @@ def visit(\n     entries = sorted(os.scandir(path), key=lambda entry: entry.name)\n     yield from entries\n     for entry in entries:\n-        if entry.is_dir(follow_symlinks=False) and recurse(entry):\n+        if entry.is_dir(follow_symlinks=True) and recurse(entry):\n             yield from visit(entry.path, recurse)\n \n \n",
+    "ground_truth_patch": "diff --git a/src/_pytest/pathlib.py b/src/_pytest/pathlib.py\n--- a/src/_pytest/pathlib.py\n+++ b/src/_pytest/pathlib.py\n@@ -558,7 +558,7 @@ def visit(\n     entries = sorted(os.scandir(path), key=lambda entry: entry.name)\n     yield from entries\n     for entry in entries:\n-        if entry.is_dir(follow_symlinks=False) and recurse(entry):\n+        if entry.is_dir() and recurse(entry):\n             yield from visit(entry.path, recurse)\n \n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that changes `entry.is_dir(follow_symlinks=False)` to `entry.is_dir(follow_symlinks=True)`, making the directory traversal follow symbolic links. The code in code sample 2 shows a patch that changes `entry.is_dir(follow_symlinks=False)` to `entry.is_dir()`, removing the follow_symlinks parameter entirely (which defaults to True).\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical structure and logic, but differ in literal values - specifically the parameter passed to the is_dir() method. Sample 1 explicitly passes `follow_symlinks=True` while sample 2 omits the parameter entirely, relying on the default value. The overall functionality and code structure remain the same, with only the literal parameter value differing.\"}"
+}

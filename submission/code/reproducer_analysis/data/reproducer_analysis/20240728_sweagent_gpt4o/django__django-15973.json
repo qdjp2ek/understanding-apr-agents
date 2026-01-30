@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "Agent only performed search operations looking for user models within Django codebase, never created reproducer script or attempted to demonstrate the migration bug, made no code changes, and exited due to cost limits",
+  "traj_id": "django__django-15973",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 68,
+    "steps_total": 68,
+    "fields_truncated": []
+  }
+}

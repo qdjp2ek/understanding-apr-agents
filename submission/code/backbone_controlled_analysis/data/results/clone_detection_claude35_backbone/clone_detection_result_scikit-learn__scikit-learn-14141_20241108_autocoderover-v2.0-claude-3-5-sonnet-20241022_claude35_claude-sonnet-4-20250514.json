@@ -1,0 +1,10 @@
+{
+    "instance_id": "scikit-learn__scikit-learn-14141",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sklearn/utils/_show_versions.py b/sklearn/utils/_show_versions.py\nindex e5d3141bf..ecba9ec68 100644\n--- a/sklearn/utils/_show_versions.py\n+++ b/sklearn/utils/_show_versions.py\n@@ -48,6 +48,7 @@ def _get_deps_info():\n         \"Cython\",\n         \"pandas\",\n         \"matplotlib\",\n+        \"joblib\",\n     ]\n \n     def get_version(module):\n",
+    "ground_truth_patch": "diff --git a/sklearn/utils/_show_versions.py b/sklearn/utils/_show_versions.py\n--- a/sklearn/utils/_show_versions.py\n+++ b/sklearn/utils/_show_versions.py\n@@ -48,6 +48,7 @@ def _get_deps_info():\n         \"Cython\",\n         \"pandas\",\n         \"matplotlib\",\n+        \"joblib\",\n     ]\n \n     def get_version(module):\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a Git patch that adds the string 'joblib' to a list of dependencies in the _get_deps_info() function within sklearn/utils/_show_versions.py. The patch shows the addition with a '+' prefix and includes line numbers and context. The code in code sample 2 shows the exact same Git patch - it adds the same string 'joblib' to the same list in the same location of the same file, with identical context lines.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are completely identical in terms of the actual code change being made. The only difference is in the Git diff header formatting - code sample 1 has a more complete diff header with index information while code sample 2 has a shorter header. However, the actual code modification (adding 'joblib' to the dependency list) is exactly the same, including whitespace, layout, and all surrounding context lines.\"}"
+}

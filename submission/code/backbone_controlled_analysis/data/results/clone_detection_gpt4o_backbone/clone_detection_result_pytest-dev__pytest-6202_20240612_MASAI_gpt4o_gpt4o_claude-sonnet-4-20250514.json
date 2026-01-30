@@ -1,0 +1,10 @@
+{
+    "instance_id": "pytest-dev__pytest-6202",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/src/_pytest/python.py\t\n+++ b/src/_pytest/python.py\t\n@@ -286,7 +286,7 @@\n             parts.append(name)\n         parts.reverse()\n         s = \".\".join(parts)\n-        return s.replace(\".[\", \"[\")\n+        return s  # Removed the replacement of \".[\" with \"[\" to fix the headline issue in test reports.\n \n     def reportinfo(self):\n         # XXX caching?\n",
+    "ground_truth_patch": "diff --git a/src/_pytest/python.py b/src/_pytest/python.py\n--- a/src/_pytest/python.py\n+++ b/src/_pytest/python.py\n@@ -285,8 +285,7 @@ def getmodpath(self, stopatmodule=True, includemodule=False):\n                     break\n             parts.append(name)\n         parts.reverse()\n-        s = \".\".join(parts)\n-        return s.replace(\".[\", \"[\")\n+        return \".\".join(parts)\n \n     def reportinfo(self):\n         # XXX caching?\n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies the return statement to simply return the joined string 's' directly with a comment explaining the change, keeping the variable assignment. The code in code sample 2 eliminates the intermediate variable 's' entirely and directly returns the result of '.'.join(parts). Both patches achieve the same functional goal of removing the string replacement operation that was converting '.[' to '['.\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they are syntactically similar and achieve the same functional outcome (removing the string replacement operation), but they use different implementation approaches - one keeps the intermediate variable assignment while the other eliminates it entirely. This represents a modified statement structure while maintaining the same core logic.\"}"
+}

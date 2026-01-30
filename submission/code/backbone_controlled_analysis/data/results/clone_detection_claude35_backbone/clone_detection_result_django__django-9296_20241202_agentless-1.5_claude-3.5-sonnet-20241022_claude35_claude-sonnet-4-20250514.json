@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-9296",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/core/paginator.py b/django/core/paginator.py\nindex 30a29ab..12388bb 100644\n--- a/django/core/paginator.py\n+++ b/django/core/paginator.py\n@@ -124,6 +124,11 @@ class Paginator:\n                 stacklevel=3\n             )\n \n+    def __iter__(self):\n+        \"\"\"Iterate over the pages in the paginator.\"\"\"\n+        for page_num in self.page_range:\n+            yield self.page(page_num)\n+\n \n class Page(collections.abc.Sequence):\n \n",
+    "ground_truth_patch": "diff --git a/django/core/paginator.py b/django/core/paginator.py\n--- a/django/core/paginator.py\n+++ b/django/core/paginator.py\n@@ -34,6 +34,10 @@ def __init__(self, object_list, per_page, orphans=0,\n         self.orphans = int(orphans)\n         self.allow_empty_first_page = allow_empty_first_page\n \n+    def __iter__(self):\n+        for page_number in self.page_range:\n+            yield self.page(page_number)\n+\n     def validate_number(self, number):\n         \"\"\"Validate the given 1-based page number.\"\"\"\n         try:\n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds an `__iter__` method to a class that iterates over page numbers in `self.page_range`, yielding `self.page(page_num)` for each page number, and includes a docstring comment. The code in code sample 2 adds an identical `__iter__` method that iterates over page numbers in `self.page_range`, yielding `self.page(page_number)` for each page number, but without a docstring comment.\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical functionality and structure, but differ in the identifier name used for the loop variable (`page_num` vs `page_number`) and in the presence/absence of a docstring comment. The core logic, method name, and operations are identical, with only superficial differences in naming and comments.\"}"
+}

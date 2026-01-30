@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-13516",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/core/management/base.py b/django/core/management/base.py\nindex c1c76e0..ab68a8f 100644\n--- a/django/core/management/base.py\n+++ b/django/core/management/base.py\n@@ -149,6 +149,7 @@ class OutputWrapper(TextIOBase):\n             msg += ending\n         style_func = style_func or self.style_func\n         self._out.write(style_func(msg))\n+        self._out.flush()\n \n \n class BaseCommand:\n",
+    "ground_truth_patch": "diff --git a/django/core/management/base.py b/django/core/management/base.py\n--- a/django/core/management/base.py\n+++ b/django/core/management/base.py\n@@ -140,6 +140,10 @@ def __init__(self, out, ending='\\n'):\n     def __getattr__(self, name):\n         return getattr(self._out, name)\n \n+    def flush(self):\n+        if hasattr(self._out, 'flush'):\n+            self._out.flush()\n+\n     def isatty(self):\n         return hasattr(self._out, 'isatty') and self._out.isatty()\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a single line `self._out.flush()` directly after writing to the output stream in what appears to be a write method. The code in code sample 2 adds a complete new method called `flush()` that checks if the underlying `_out` object has a flush method and calls it if it exists.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they implement completely different approaches to the same functionality. Sample 1 directly calls flush after every write operation, while sample 2 defines a separate flush method with conditional logic. The structure, logic flow, and implementation patterns are fundamentally different - one is a direct method call addition, the other is a complete method definition with error checking.\"}"
+}

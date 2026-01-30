@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script and demonstrated the bug - the test failed with 'Should have found 1 entry with key '1111'' showing that numeric keys in JSONField has_key lookups don't work on SQLite. However, while the agent identified the issue in the HasKeyLookup.as_sqlite method and attempted a fix, the edit failed due to syntax errors and the agent ran out of cost before completing and verifying the fix.",
+  "traj_id": "django__django-15503",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 68,
+    "steps_total": 68,
+    "fields_truncated": []
+  }
+}

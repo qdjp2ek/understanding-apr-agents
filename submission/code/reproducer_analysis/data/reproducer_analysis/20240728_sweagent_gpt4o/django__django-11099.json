@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test script that demonstrated both validators accepting usernames with trailing newlines (the bug), then after implementing the fix (changing regex from ^...$ to \\A...\\Z), re-ran the test and confirmed both validators now correctly reject usernames with trailing newlines by raising ValidationError.",
+  "traj_id": "django__django-11099",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 12,
+    "steps_total": 12,
+    "fields_truncated": []
+  }
+}

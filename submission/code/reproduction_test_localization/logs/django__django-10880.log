@@ -1,0 +1,14 @@
+[2026-01-12 00:25:29] Step 1 (File-Level Localization): STARTED
+[2026-01-12 00:25:55] Step 1 (File-Level Localization): COMPLETED
+[2026-01-12 00:25:55] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-12 00:26:26] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-12 00:26:26] Step 3 (Embedding Retrieval): STARTED
+[2026-01-12 00:27:03] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-12 00:27:03] Step 4 (Combine Localization): STARTED
+[2026-01-12 00:27:04] Step 4 (Combine Localization): COMPLETED
+[2026-01-12 00:27:04] Step 5 (Related Elements Localization): STARTED
+[2026-01-12 00:27:34] Step 5 (Related Elements Localization): COMPLETED
+[2026-01-12 00:27:34] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-12 00:28:28] Step 6 (Fine-Grain Line-Level Localization): COMPLETED
+[2026-01-12 00:28:28] Step 7 (Merge Localization): STARTED
+[2026-01-12 00:28:29] Step 7 (Merge Localization): COMPLETED

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce_issue.py to demonstrate the bug, successfully reproduced the issue showing coordinate attributes being overwritten (time attributes changed from {'standard_name': 'time', 'long_name': 'Time'} to air variable attributes), made fixes to both computation.py and merge.py, and then re-ran the reproducer which showed the fix worked - time attributes were preserved as {'standard_name': 'time', 'long_name': 'Time'} after xr.where operation.",
+  "traj_id": "pydata__xarray-7229",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 53,
+    "steps_total": 53,
+    "fields_truncated": []
+  }
+}

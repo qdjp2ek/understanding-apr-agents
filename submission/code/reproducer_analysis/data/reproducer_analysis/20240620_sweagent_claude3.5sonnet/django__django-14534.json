@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": true,
+  "confidence": "medium",
+  "reasoning": "Agent created a test file to verify the fix works correctly, but never actually reproduced the original bug before fixing it. The test confirms the expected behavior after the fix, but doesn't prove the issue existed initially.",
+  "traj_id": "django__django-14534",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 40,
+    "steps_total": 40,
+    "fields_truncated": []
+  }
+}

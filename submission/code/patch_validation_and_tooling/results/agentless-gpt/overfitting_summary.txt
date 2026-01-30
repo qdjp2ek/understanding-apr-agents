@@ -1,0 +1,5 @@
+Percentage of tasks overfit (by task difficulty category):
+All tasks: 4.6% (23/500)
+Easy tasks: 2.06% (4/194)
+Moderate tasks: 6.13% (16/261)
+Hard tasks: 4.76% (2/42)

@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-15569",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/django/db/models/query_utils.py\t\n+++ b/django/db/models/query_utils.py\t\n@@ -217,7 +217,7 @@\n         if lookup_name is None:\n             lookup_name = lookup.lookup_name\n         del cls.class_lookups[lookup_name]\n-\n+        cls._clear_cached_lookups()  # Clear the lookup cache to ensure consistency\n \n def select_related_descend(field, restricted, requested, load_fields, reverse=False):\n     \"\"\"\n",
+    "ground_truth_patch": "diff --git a/django/db/models/query_utils.py b/django/db/models/query_utils.py\n--- a/django/db/models/query_utils.py\n+++ b/django/db/models/query_utils.py\n@@ -217,6 +217,7 @@ def _unregister_lookup(cls, lookup, lookup_name=None):\n         if lookup_name is None:\n             lookup_name = lookup.lookup_name\n         del cls.class_lookups[lookup_name]\n+        cls._clear_cached_lookups()\n \n \n def select_related_descend(field, restricted, requested, load_fields, reverse=False):\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a line `cls._clear_cached_lookups()` with a comment explaining it clears the lookup cache to ensure consistency, while the code in code sample 2 shows a patch that adds the exact same line `cls._clear_cached_lookups()` but without the explanatory comment.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they show identical functional changes to the same file - both add the same method call `cls._clear_cached_lookups()` at the same location in the code. The only difference is that code sample 1 includes a comment while code sample 2 does not. According to the type-1 clone definition, differences in comments (along with whitespace and layout) are ignored, making these identical clones.\"}"
+}

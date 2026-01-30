@@ -1,0 +1,10 @@
+{
+    "instance_id": "pydata__xarray-4629",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/xarray/core/merge.py\t\n+++ b/xarray/core/merge.py\t\n@@ -501,7 +501,7 @@\n     if combine_attrs == \"drop\":\n         return {}\n     elif combine_attrs == \"override\":\n-        return variable_attrs[0]\n+        return dict(variable_attrs[0])  # Create a copy of the attributes dictionary to avoid referencing the original\n     elif combine_attrs == \"no_conflicts\":\n         result = dict(variable_attrs[0])\n         for attrs in variable_attrs[1:]:\n",
+    "ground_truth_patch": "diff --git a/xarray/core/merge.py b/xarray/core/merge.py\n--- a/xarray/core/merge.py\n+++ b/xarray/core/merge.py\n@@ -501,7 +501,7 @@ def merge_attrs(variable_attrs, combine_attrs):\n     if combine_attrs == \"drop\":\n         return {}\n     elif combine_attrs == \"override\":\n-        return variable_attrs[0]\n+        return dict(variable_attrs[0])\n     elif combine_attrs == \"no_conflicts\":\n         result = dict(variable_attrs[0])\n         for attrs in variable_attrs[1:]:\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that modifies the 'override' branch of a conditional statement in a merge_attrs function, changing 'return variable_attrs[0]' to 'return dict(variable_attrs[0])' with an explanatory comment about creating a copy to avoid referencing the original. The code in code sample 2 shows the exact same patch modification, changing the same line from 'return variable_attrs[0]' to 'return dict(variable_attrs[0])' but without the explanatory comment.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they show identical code changes to the same file at the same location, with the only difference being the presence of a comment in sample 1 that is absent in sample 2. The functional code modification is exactly the same in both samples, and they differ only in comments, which qualifies as a type-1 clone according to the definition.\"}"
+}

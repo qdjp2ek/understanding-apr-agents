@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: 1\n   True\n   Script completed successfully, no errors.",
+  "traj_id": "django__django-13401",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 61,
+    "steps_total": 61,
+    "fields_truncated": []
+  }
+}

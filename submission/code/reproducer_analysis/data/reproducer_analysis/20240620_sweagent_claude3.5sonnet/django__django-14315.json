@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test script (test_postgresql_client.py) that specifically tested the behavior of the settings_to_cmd_args_env method. The test confirmed that with empty settings, the method would return None for env (as expected after the fix), and with populated settings it would return a non-None env dict. The test passed after the code change, verifying the fix worked correctly. The agent made the exact change needed - modifying the return statement to return None when env is empty instead of always returning the empty dict.",
+  "traj_id": "django__django-14315",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 17,
+    "steps_total": 17,
+    "fields_truncated": []
+  }
+}

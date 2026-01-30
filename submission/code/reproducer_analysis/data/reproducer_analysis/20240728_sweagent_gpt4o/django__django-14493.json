@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: UnboundLocalError: local variable 'substitutions' referenced before assignment",
+  "traj_id": "django__django-14493",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 29,
+    "steps_total": 29,
+    "fields_truncated": []
+  }
+}

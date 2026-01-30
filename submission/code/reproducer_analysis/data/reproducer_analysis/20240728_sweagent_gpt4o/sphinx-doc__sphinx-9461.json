@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer by setting up a Sphinx project with classes containing @classmethod @property decorated methods. The issue was reproduced - the HTML output showed these methods were documented as simple attributes with their return values instead of proper methods with docstrings. The agent attempted to fix this with a custom Sphinx extension but the final HTML output still showed the same problem - the methods were not being documented correctly. The fix was not successful.",
+  "traj_id": "sphinx-doc__sphinx-9461",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 73,
+    "steps_total": 73,
+    "fields_truncated": []
+  }
+}

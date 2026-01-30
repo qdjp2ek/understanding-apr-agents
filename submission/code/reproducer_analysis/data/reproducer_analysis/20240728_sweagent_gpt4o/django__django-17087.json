@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script and successfully reproduced the issue by generating a Django migration that showed the incorrect reference 'profiles.models.Capability.default' instead of 'profiles.models.Profile.Capability.default'. However, the agent did not implement an actual fix to the Django codebase. Instead, they worked around the issue by manually editing the migration file and changing the model structure to use CharField with JSON serialization. The core Django bug that generates incorrect migration references for nested classes remains unfixed.",
+  "traj_id": "django__django-17087",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 53,
+    "steps_total": 53,
+    "fields_truncated": []
+  }
+}

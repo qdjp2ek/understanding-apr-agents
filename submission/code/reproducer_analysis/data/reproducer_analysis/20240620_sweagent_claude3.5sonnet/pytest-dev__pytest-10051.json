@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test file `test_caplog_issue.py` that successfully reproduced the bug where `caplog.get_records('call')` was inconsistent with `caplog.records` after calling `caplog.clear()`. The test initially failed with the expected assertion error. After modifying the `clear()` method in `src/_pytest/logging.py` to properly reset the `caplog_records_key` stash, the agent re-ran the test and it passed, confirming the fix resolved the issue.",
+  "traj_id": "pytest-dev__pytest-10051",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 12,
+    "steps_total": 12,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script with the exact test cases from the issue description. The script successfully reproduced the bug by showing AttributeError when running -2*Poly(x). After fixing the __rmul__ method by removing the decorator and using isinstance check instead of is_Poly attribute, the agent re-ran the reproducer and confirmed all test cases now work correctly, outputting the expected polynomial expressions.",
+  "traj_id": "sympy__sympy-13757",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 39,
+    "steps_total": 39,
+    "fields_truncated": []
+  }
+}

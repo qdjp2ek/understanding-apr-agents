@@ -1,0 +1,16 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent spent the entire trajectory searching for existing test files and models (App1, App2, testapp1, testapp2) but never found them or created a reproducer script to demonstrate the reported bug. No attempt was made to create test models matching the issue description, reproduce the foreign key constraint issue, or implement any fixes. The agent exhausted their cost limit without making any progress on the actual issue.",
+  "traj_id": "django__django-11740",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 33,
+    "steps_total": 33,
+    "fields_truncated": [
+      "observation"
+    ]
+  }
+}

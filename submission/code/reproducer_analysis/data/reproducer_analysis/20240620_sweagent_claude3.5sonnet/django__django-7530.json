@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": false,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a test to verify their fix works but never created a reproducer to demonstrate the original bug where makemigrations calls allow_migrate() with incorrect app_label/model pairs. Without reproducing the original issue, there's no verification that the fix actually addresses the specific problem described in the ticket.",
+  "traj_id": "django__django-7530",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 44,
+    "steps_total": 44,
+    "fields_truncated": []
+  }
+}

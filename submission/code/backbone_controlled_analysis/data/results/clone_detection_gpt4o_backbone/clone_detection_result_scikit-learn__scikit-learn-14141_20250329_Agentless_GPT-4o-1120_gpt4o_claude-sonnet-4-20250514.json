@@ -1,0 +1,10 @@
+{
+    "instance_id": "scikit-learn__scikit-learn-14141",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sklearn/utils/_show_versions.py b/sklearn/utils/_show_versions.py\nindex 72f054a..13bf362 100644\n--- a/sklearn/utils/_show_versions.py\n+++ b/sklearn/utils/_show_versions.py\n@@ -48,6 +48,7 @@ def _get_deps_info():\n         \"Cython\",\n         \"pandas\",\n         \"matplotlib\",\n+        \"joblib\",\n     ]\n \n     def get_version(module):\n",
+    "ground_truth_patch": "diff --git a/sklearn/utils/_show_versions.py b/sklearn/utils/_show_versions.py\n--- a/sklearn/utils/_show_versions.py\n+++ b/sklearn/utils/_show_versions.py\n@@ -48,6 +48,7 @@ def _get_deps_info():\n         \"Cython\",\n         \"pandas\",\n         \"matplotlib\",\n+        \"joblib\",\n     ]\n \n     def get_version(module):\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds the string 'joblib' to a list containing dependency names like 'Cython', 'pandas', and 'matplotlib' in the _get_deps_info() function. The code in code sample 2 shows exactly the same patch - it adds the identical string 'joblib' to the same list in the same location within the same function.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are identical in every way - they show the exact same modification (adding 'joblib' to the dependency list) in the same file, same function, same location, with identical whitespace, layout, and content. The only difference is that code sample 1 includes the index information in the diff header while code sample 2 omits it, but the actual code change being made is completely identical.\"}"
+}

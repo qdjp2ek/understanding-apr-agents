@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test script (test_imagefield.py) to reproduce the issue. Initially, the test showed the post_init signal was always connected even when width_field and height_field were None. After implementing the fix to only connect the signal when width_field or height_field are set, the agent re-ran the test and confirmed that the signal is no longer connected when both fields are None, demonstrating the bug was fixed.",
+  "traj_id": "django__django-16801",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 41,
+    "steps_total": 41,
+    "fields_truncated": []
+  }
+}

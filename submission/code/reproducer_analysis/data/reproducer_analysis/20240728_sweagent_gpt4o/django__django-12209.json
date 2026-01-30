@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script (reproduce.py) and after struggling with migration setup issues, successfully reproduced the issue by getting the script to run without errors in step 63. However, the agent never attempted to implement a fix for the issue - they only got as far as investigating the Django codebase by opening the base.py file and locating the save method before hitting the cost limit. Since no fix was implemented or verified, fix_verified_against_reproducer is false.",
+  "traj_id": "django__django-12209",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 69,
+    "steps_total": 69,
+    "fields_truncated": []
+  }
+}

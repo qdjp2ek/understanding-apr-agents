@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-12419",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/conf/global_settings.py b/django/conf/global_settings.py\nindex be2f32a..5e30e02 100644\n--- a/django/conf/global_settings.py\n+++ b/django/conf/global_settings.py\n@@ -637,6 +637,6 @@ SECURE_HSTS_INCLUDE_SUBDOMAINS = False\n SECURE_HSTS_PRELOAD = False\n SECURE_HSTS_SECONDS = 0\n SECURE_REDIRECT_EXEMPT = []\n-SECURE_REFERRER_POLICY = None\n+SECURE_REFERRER_POLICY = \"same-origin\"\n SECURE_SSL_HOST = None\n-SECURE_SSL_REDIRECT = False\n+SECURE_SSL_REDIRECT = False\n",
+    "ground_truth_patch": "diff --git a/django/conf/global_settings.py b/django/conf/global_settings.py\n--- a/django/conf/global_settings.py\n+++ b/django/conf/global_settings.py\n@@ -637,6 +637,6 @@ def gettext_noop(s):\n SECURE_HSTS_PRELOAD = False\n SECURE_HSTS_SECONDS = 0\n SECURE_REDIRECT_EXEMPT = []\n-SECURE_REFERRER_POLICY = None\n+SECURE_REFERRER_POLICY = 'same-origin'\n SECURE_SSL_HOST = None\n SECURE_SSL_REDIRECT = False\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that changes the value of SECURE_REFERRER_POLICY from None to \\\"same-origin\\\" (using double quotes) in Django's global settings file. The code in code sample 2 shows a very similar patch that also changes SECURE_REFERRER_POLICY from None to 'same-origin' (using single quotes) in the same Django global settings file.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are functionally identical - both change the same configuration variable from None to the same string value 'same-origin'. The only difference is the use of double quotes versus single quotes around the string literal, which is merely a stylistic difference in Python (both are functionally equivalent). This falls under the definition of type-1 clones as they are identical except for minor formatting differences.\"}"
+}

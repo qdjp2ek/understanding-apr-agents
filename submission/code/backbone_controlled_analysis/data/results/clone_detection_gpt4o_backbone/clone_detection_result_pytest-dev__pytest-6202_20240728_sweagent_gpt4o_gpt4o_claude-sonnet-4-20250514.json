@@ -1,0 +1,10 @@
+{
+    "instance_id": "pytest-dev__pytest-6202",
+    "agent": "20240728_sweagent_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "\ndiff --git a/src/_pytest/python.py b/src/_pytest/python.py\nindex b8b365ad3..5f2af31e2 100644\n--- a/src/_pytest/python.py\n+++ b/src/_pytest/python.py\n@@ -286,7 +286,7 @@ class PyobjMixin(PyobjContext):\n             parts.append(name)\n         parts.reverse()\n         s = \".\".join(parts)\n-        return s.replace(\".[\", \"[\")\n+        return s\n \n     def reportinfo(self):\n         # XXX caching?\n",
+    "ground_truth_patch": "diff --git a/src/_pytest/python.py b/src/_pytest/python.py\n--- a/src/_pytest/python.py\n+++ b/src/_pytest/python.py\n@@ -285,8 +285,7 @@ def getmodpath(self, stopatmodule=True, includemodule=False):\n                     break\n             parts.append(name)\n         parts.reverse()\n-        s = \".\".join(parts)\n-        return s.replace(\".[\", \"[\")\n+        return \".\".join(parts)\n \n     def reportinfo(self):\n         # XXX caching?\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that modifies a method to join parts with dots and then return the result directly (removing the `.replace('.[', '[')` call). The code in code sample 2 shows a patch that removes an intermediate variable assignment and directly returns the joined parts (also removing the same `.replace('.[', '[')` call).\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they are syntactically similar patches that achieve the same goal (removing the string replacement operation) but use different approaches - one modifies the return statement while keeping the variable assignment, while the other eliminates the intermediate variable entirely and inlines the operation in the return statement.\"}"
+}

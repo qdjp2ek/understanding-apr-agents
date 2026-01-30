@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "Agent created tests that confirmed validators weren't including invalid values in error messages, made code changes to address this, but the final test runs still showed the %(value)s placeholder wasn't being substituted with actual values, indicating the fix was incomplete.",
+  "traj_id": "django__django-13212",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 70,
+    "steps_total": 70,
+    "fields_truncated": []
+  }
+}

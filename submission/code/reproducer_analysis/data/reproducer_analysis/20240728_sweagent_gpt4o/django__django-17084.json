@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script and successfully reproduced the issue, getting the exact error 'misuse of window function SUM()' that was reported. However, the agent didn't actually fix the Django codebase - they only created a workaround by separating the window function and aggregate queries. The final submission shows only test infrastructure files being added (myapp, settings, etc.) with no actual Django source code fixes. The agent didn't implement any changes to Django's ORM to resolve the underlying issue with window functions in aggregate queries.",
+  "traj_id": "django__django-17084",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 47,
+    "steps_total": 47,
+    "fields_truncated": []
+  }
+}

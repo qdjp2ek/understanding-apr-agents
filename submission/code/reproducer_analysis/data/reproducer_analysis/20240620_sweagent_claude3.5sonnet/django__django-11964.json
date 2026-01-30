@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a test file to reproduce the bug, confirmed the issue by seeing the test fail with 'MyChoice.FIRST_CHOICE' != 'first', then fixed it by adding a __str__ method to the TextChoices class. After the fix, the tests passed completely, confirming the bug was resolved.",
+  "traj_id": "django__django-11964",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 65,
+    "steps_total": 65,
+    "fields_truncated": []
+  }
+}

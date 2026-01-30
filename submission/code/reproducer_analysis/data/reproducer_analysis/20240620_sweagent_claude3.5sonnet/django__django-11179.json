@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test method `test_delete_no_dependencies_clears_pk` to reproduce the bug, confirmed it worked (test passed), and verified the fix was already implemented in the deletion.py file where `setattr(instance, model._meta.pk.attname, None)` sets the PK to None after fast deletion. The test validates that the primary key is properly cleared after deletion for models without dependencies.",
+  "traj_id": "django__django-11179",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 27,
+    "steps_total": 27,
+    "fields_truncated": []
+  }
+}

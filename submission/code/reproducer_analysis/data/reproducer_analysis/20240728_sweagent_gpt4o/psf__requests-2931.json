@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py with the exact code from the issue report, successfully reproduced the UnicodeDecodeError when running it, then modified the to_native_string function to use 'utf-8' instead of 'ascii' encoding, and finally re-ran the reproducer which executed without errors, confirming the fix resolved the issue.",
+  "traj_id": "psf__requests-2931",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 12,
+    "steps_total": 12,
+    "fields_truncated": []
+  }
+}

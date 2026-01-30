@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the bug - matrix subtraction expressions were displayed with (-1) coefficients instead of proper subtraction formatting. However, the agent's attempted fixes led to infinite recursion errors when running the reproducer, indicating the modifications broke the code. The agent never achieved a working fix that properly resolved the original issue.",
+  "traj_id": "sympy__sympy-14248",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 36,
+    "steps_total": 36,
+    "fields_truncated": []
+  }
+}

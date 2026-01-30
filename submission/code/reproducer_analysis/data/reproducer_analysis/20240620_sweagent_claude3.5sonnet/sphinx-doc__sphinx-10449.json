@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a test case with a Square class and Sphinx configuration to reproduce the issue. The initial build showed 'Return type: None' in the class documentation, confirming the bug. After changing autodoc_typehints from 'description' to 'signature', the agent rebuilt and verified the HTML output no longer contained the unwanted return type annotation, demonstrating the fix worked correctly.",
+  "traj_id": "sphinx-doc__sphinx-10449",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 24,
+    "steps_total": 24,
+    "fields_truncated": []
+  }
+}

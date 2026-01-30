@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-15875",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/core/add.py b/sympy/core/add.py\nindex 1046af8..0b35f8a 100644\n--- a/sympy/core/add.py\n+++ b/sympy/core/add.py\n@@ -561,7 +561,7 @@ class Add(Expr, AssocOp):\n             if not im_or_z and not im:\n                 return True\n             if im and not im_or_z:\n-                return False\n+                return None\n         if b.is_zero is False:\n             return False\n \n",
+    "ground_truth_patch": "diff --git a/sympy/core/add.py b/sympy/core/add.py\n--- a/sympy/core/add.py\n+++ b/sympy/core/add.py\n@@ -554,7 +554,7 @@ def _eval_is_zero(self):\n                 return\n         if z == len(self.args):\n             return True\n-        if len(nz) == len(self.args):\n+        if len(nz) == 0 or len(nz) == len(self.args):\n             return None\n         b = self.func(*nz)\n         if b.is_zero:\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a change in a conditional statement where `return False` is changed to `return None` when a condition `im and not im_or_z` is true. This appears to be part of logic handling imaginary number checks. The code in code sample 2 shows a change in a different conditional statement where `if len(nz) == len(self.args):` is modified to `if len(nz) == 0 or len(nz) == len(self.args):`, adding an additional condition to check if the length of `nz` is zero. This appears to be part of logic for evaluating if something is zero.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they modify completely different parts of the code with different logic, different variable names (im, im_or_z vs nz, self.args), different conditional structures, and different purposes. Code sample 1 deals with imaginary number validation while code sample 2 deals with length comparisons for zero evaluation. They share no structural or semantic similarity.\"}"
+}

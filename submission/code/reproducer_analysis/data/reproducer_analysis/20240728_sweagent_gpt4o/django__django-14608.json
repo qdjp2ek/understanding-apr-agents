@@ -1,0 +1,16 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent attempted to create a test case to verify the fix by adding a test method in test_formsets.py that checks for the 'nonform' CSS class in non-form errors. However, the agent was unable to successfully run the tests due to configuration issues with the test environment - encountering errors with missing test_settings module, relative imports, and Django apps not being loaded. The agent made changes to the formsets.py file to add the 'nonform' CSS class but never successfully verified that the fix actually works because the test suite could not be executed properly.",
+  "traj_id": "django__django-14608",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 25,
+    "steps_total": 25,
+    "fields_truncated": [
+      "observation"
+    ]
+  }
+}

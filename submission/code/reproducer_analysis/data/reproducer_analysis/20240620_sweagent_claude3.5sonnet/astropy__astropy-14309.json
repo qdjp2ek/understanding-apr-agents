@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created multiple reproducer scripts to test the IndexError bug in the `is_fits` function. The bug was confirmed in early tests showing IndexError when accessing `args[0]` on empty args. The agent fixed the issue by adding `args and` check before accessing `args[0]`, and verification showed the fix worked - no more IndexError and correct boolean returns for all test cases.",
+  "traj_id": "astropy__astropy-14309",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 44,
+    "steps_total": 44,
+    "fields_truncated": []
+  }
+}

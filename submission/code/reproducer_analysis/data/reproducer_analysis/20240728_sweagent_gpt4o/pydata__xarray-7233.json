@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py with the exact MCVE from the issue, successfully reproduced the bug showing 'day' was demoted from coordinate to data variable, made a targeted fix to preserve all coordinates in the construct method, and re-ran the reproducer confirming the fix worked - 'day' remained as a coordinate after coarsening.",
+  "traj_id": "pydata__xarray-7233",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 16,
+    "steps_total": 16,
+    "fields_truncated": []
+  }
+}

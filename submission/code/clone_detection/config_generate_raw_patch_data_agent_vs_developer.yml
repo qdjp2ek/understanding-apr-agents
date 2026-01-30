@@ -1,0 +1,11 @@
+parquet_file: "/Users/ic/Desktop/Agents/submission/data/swe-bench-verified.parquet"
+models:
+  - "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022"
+  - "20240612_MASAI_gpt4o"
+  - "20240620_sweagent_claude3.5sonnet"
+  - "20241202_agentless-1.5_claude-3.5-sonnet-20241022"
+  - "20241028_agentless-1.5_gpt4o"
+  - "20241029_OpenHands-CodeAct-2.1-sonnet-20241022"
+  - "20250122_autocoderover-v2.1-claude-3-5-sonnet-20241022"
+base_path: "/Users/ic/Desktop/Agents/submission/data/evaluation/verified"
+output_file: "/Users/ic/Desktop/Agents/submission/data/raw_patch_data_agent_vs_developer.json"

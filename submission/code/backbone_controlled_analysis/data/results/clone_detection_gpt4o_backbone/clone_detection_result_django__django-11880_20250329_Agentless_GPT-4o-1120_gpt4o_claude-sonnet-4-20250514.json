@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-11880",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/forms/fields.py b/django/forms/fields.py\nindex f5c7cc2..db63163 100644\n--- a/django/forms/fields.py\n+++ b/django/forms/fields.py\n@@ -200,6 +200,7 @@ class Field:\n         memo[id(self)] = result\n         result.widget = copy.deepcopy(self.widget, memo)\n         result.validators = self.validators[:]\n+        result.error_messages = copy.deepcopy(self.error_messages, memo)\n         return result\n \n \n",
+    "ground_truth_patch": "diff --git a/django/forms/fields.py b/django/forms/fields.py\n--- a/django/forms/fields.py\n+++ b/django/forms/fields.py\n@@ -199,6 +199,7 @@ def __deepcopy__(self, memo):\n         result = copy.copy(self)\n         memo[id(self)] = result\n         result.widget = copy.deepcopy(self.widget, memo)\n+        result.error_messages = self.error_messages.copy()\n         result.validators = self.validators[:]\n         return result\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a __deepcopy__ method implementation that creates a shallow copy of self, stores it in memo, performs deep copy on the widget attribute, copies the validators list, and adds a line to deep copy the error_messages attribute. The code in code sample 2 shows the same __deepcopy__ method but adds a line to copy the error_messages using the .copy() method instead of deepcopy, and the order of copying error_messages and validators is swapped.\", \"is_clone\": false, \"classification\": \"N/A\", \"reasoning\": \"These code samples are not clones because they implement different copying strategies for the error_messages attribute (deepcopy vs shallow copy) and have different statement ordering. While they are both modifying the same __deepcopy__ method and have similar overall structure, the semantic difference in copying behavior (deep vs shallow copy) and the reordering of statements makes them functionally different implementations rather than clones.\"}"
+}

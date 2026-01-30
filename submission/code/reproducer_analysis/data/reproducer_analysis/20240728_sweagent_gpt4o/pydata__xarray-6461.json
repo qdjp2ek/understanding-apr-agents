@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py to demonstrate the bug, successfully reproduced the IndexError when using xr.where with keep_attrs=True, fixed the issue by adding a length check in the lambda function, and verified the fix by re-running the reproducer which ran without errors.",
+  "traj_id": "pydata__xarray-6461",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 13,
+    "steps_total": 13,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent created a reproducer script but it only tested that a request with binary method succeeded (returned 200), not whether the original bug (UnicodeDecodeError when using binary strings as method) was actually present before the fix. The reproducer didn't demonstrate the bug occurring first, so we can't verify the fix actually resolved the reported issue.",
+  "traj_id": "psf__requests-2317",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 11,
+    "steps_total": 11,
+    "fields_truncated": []
+  }
+}

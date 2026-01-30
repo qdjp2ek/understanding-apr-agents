@@ -1,0 +1,10 @@
+{
+    "instance_id": "pallets__flask-5014",
+    "agent": "20241202_agentless-1.5_claude-3.5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/src/flask/blueprints.py b/src/flask/blueprints.py\nindex 678f5f0..7dc18fd 100644\n--- a/src/flask/blueprints.py\n+++ b/src/flask/blueprints.py\n@@ -190,6 +190,8 @@ class Blueprint(Scaffold):\n             root_path=root_path,\n         )\n \n+        if not name:\n+            raise ValueError(\"'name' cannot be empty.\")\n         if \".\" in name:\n             raise ValueError(\"'name' may not contain a dot '.' character.\")\n \n",
+    "ground_truth_patch": "diff --git a/src/flask/blueprints.py b/src/flask/blueprints.py\n--- a/src/flask/blueprints.py\n+++ b/src/flask/blueprints.py\n@@ -190,6 +190,9 @@ def __init__(\n             root_path=root_path,\n         )\n \n+        if not name:\n+            raise ValueError(\"'name' may not be empty.\")\n+\n         if \".\" in name:\n             raise ValueError(\"'name' may not contain a dot '.' character.\")\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a validation check that raises a ValueError with the message \\\"'name' cannot be empty.\\\" when the name parameter is falsy, followed by an existing check for dots in the name. The code in code sample 2 adds the same validation check but with a slightly different error message \\\"'name' may not be empty.\\\" and includes an extra blank line after the new validation, followed by the same existing dot validation check.\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical structure and functionality - both add the same validation logic to check if name is empty and raise a ValueError if it is. The only differences are in the literal value of the error message ('cannot be empty' vs 'may not be empty') and whitespace formatting (presence of an extra blank line), which are exactly the types of differences allowed in type-2 clones.\"}"
+}

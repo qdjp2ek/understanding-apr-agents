@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py to test the bug, confirmed the issue (empty OrderedDict instead of preserving 'units' attribute), modified both dataset.py and variable.py to add keep_attrs parameter support, and verified the fix by re-running the reproducer which showed the correct output: OrderedDict([('units', 'K')])",
+  "traj_id": "pydata__xarray-3305",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 30,
+    "steps_total": 30,
+    "fields_truncated": []
+  }
+}

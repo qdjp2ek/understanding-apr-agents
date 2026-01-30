@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: python\ndef test_unused_annotation_removal(self):\n    query = Query(Book)\n    query.add_annotation(Count('chapters'), 'chapter_count')\n    sql, params = query.get_compiler().as_sql()\n    self.assertNot",
+  "traj_id": "django__django-16263",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 37,
+    "steps_total": 37,
+    "fields_truncated": []
+  }
+}

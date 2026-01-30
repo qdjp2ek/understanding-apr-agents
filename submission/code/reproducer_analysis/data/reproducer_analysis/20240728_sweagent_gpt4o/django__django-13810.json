@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent created a reproduce.py script but it was too simplistic - it only tested basic middleware loading without actually reproducing the specific bug described in the issue (MiddlewareNotUsed exception causing handler chain poisoning). The script ran successfully but this doesn't prove the original bug was fixed since the bug scenario wasn't properly recreated. The agent didn't create a middleware that raises MiddlewareNotUsed to test the actual problematic behavior.",
+  "traj_id": "django__django-13810",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 13,
+    "steps_total": 13,
+    "fields_truncated": []
+  }
+}

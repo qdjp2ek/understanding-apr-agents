@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-14373",
+    "agent": "20240728_sweagent_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "\ndiff --git a/django/utils/dateformat.py b/django/utils/dateformat.py\nindex 38e89c47bb..7185c6921c 100644\n--- a/django/utils/dateformat.py\n+++ b/django/utils/dateformat.py\n@@ -314,7 +314,7 @@ class DateFormat(TimeFormat):\n \n     def Y(self):\n         \"Year, 4 digits; e.g. '1999'\"\n-        return self.data.year\n+        return '%04d' % self.data.year\n \n     def z(self):\n         \"\"\"Day of the year, i.e. 1 to 366.\"\"\"\n",
+    "ground_truth_patch": "diff --git a/django/utils/dateformat.py b/django/utils/dateformat.py\n--- a/django/utils/dateformat.py\n+++ b/django/utils/dateformat.py\n@@ -313,8 +313,8 @@ def y(self):\n         return '%02d' % (self.data.year % 100)\n \n     def Y(self):\n-        \"Year, 4 digits; e.g. '1999'\"\n-        return self.data.year\n+        \"\"\"Year, 4 digits with leading zeros; e.g. '1999'.\"\"\"\n+        return '%04d' % self.data.year\n \n     def z(self):\n         \"\"\"Day of the year, i.e. 1 to 366.\"\"\"\n",
+    "response": "{\"explanation\": \"The code in code sample 1 modifies the Y() method in a DateFormat class to return a 4-digit formatted year string using '%04d' % self.data.year instead of just returning self.data.year directly. The code in code sample 2 makes the exact same functional change to the Y() method (changing from return self.data.year to return '%04d' % self.data.year) but also updates the docstring from a single-line comment to a triple-quoted docstring with slightly different wording that emphasizes 'leading zeros'.\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they contain the same core functional change (formatting the year with leading zeros) but code sample 2 has an additional modification - updating the docstring. The functional logic change is identical, but sample 2 has an extra statement modification that sample 1 doesn't have.\"}"
+}

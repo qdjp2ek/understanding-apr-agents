@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that demonstrated the bug - showing duplicate markers when inheriting from multiple classes. After implementing a fix to the get_unpacked_marks function, they re-ran the reproducer and the output showed the bug was resolved - TestDings now correctly inherits both 'foo' and 'bar' markers without duplicates, and the inheritance chain works properly for TestMoreDings as well.",
+  "traj_id": "pytest-dev__pytest-10356",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 38,
+    "steps_total": 38,
+    "fields_truncated": []
+  }
+}

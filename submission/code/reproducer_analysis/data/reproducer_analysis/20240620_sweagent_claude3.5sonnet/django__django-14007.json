@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a comprehensive reproducer script that demonstrated the bug where custom AutoField's from_db_value method wasn't being called for newly created instances and bulk_create operations. The initial output showed: queried instance worked correctly (<MyIntWrapper: 1>), newly created instance failed (showed raw int 2), and bulk created instance failed (showed None). After implementing fixes including a custom manager with overridden bulk_create and save methods, the final run showed all three cases working correctly: queried (<MyIntWrapper: 1>), newly created (<MyIntWrapper: 2>), and bulk created (<MyIntWrapper: 3>) instances all properly wrapped.",
+  "traj_id": "django__django-14007",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 45,
+    "steps_total": 45,
+    "fields_truncated": []
+  }
+}

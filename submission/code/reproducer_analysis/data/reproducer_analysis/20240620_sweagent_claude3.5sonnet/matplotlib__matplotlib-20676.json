@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script that demonstrated the bug - x-axis limits expanded to include 0 when SpanSelector was created with interactive=True. The initial run showed limits changing from (9.5, 20.5) to (-1.0000000000000009, 21.0). After implementing the fix by adding _update_axes_limits() method and calling it in appropriate places, the agent re-ran the reproducer and confirmed the fix worked - the limits remained at (9.5, 20.5) both before and after creating the SpanSelector.",
+  "traj_id": "matplotlib__matplotlib-20676",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 46,
+    "steps_total": 46,
+    "fields_truncated": []
+  }
+}

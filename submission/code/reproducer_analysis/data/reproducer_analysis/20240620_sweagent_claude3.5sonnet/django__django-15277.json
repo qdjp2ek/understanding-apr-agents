@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test case to reproduce the bug by creating CharField instances with and without max_length parameters and checking the validators list. The test initially failed showing the bug existed (MaxLengthValidator was being added even when max_length was None). After implementing the fix in the CharField.__init__ method to only add the validator when max_length is not None, the agent re-ran the tests and they all passed, confirming the fix works correctly.",
+  "traj_id": "django__django-15277",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 21,
+    "steps_total": 21,
+    "fields_truncated": []
+  }
+}

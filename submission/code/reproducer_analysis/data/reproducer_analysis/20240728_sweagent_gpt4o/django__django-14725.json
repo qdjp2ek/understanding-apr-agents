@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent created test files to verify their implementation of an `allow_new` parameter for formsets, but this was not reproducing the original bug described in the issue. The issue was about model formsets lacking a way to disallow new object creation, but the agent's tests only verified their new functionality worked, not that they reproduced and fixed the original problem. The agent never demonstrated the original bug or showed it was resolved.",
+  "traj_id": "django__django-14725",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 23,
+    "steps_total": 23,
+    "fields_truncated": []
+  }
+}

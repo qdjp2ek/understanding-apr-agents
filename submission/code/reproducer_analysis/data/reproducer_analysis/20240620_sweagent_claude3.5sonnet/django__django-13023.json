@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created comprehensive test cases to reproduce the bug, including test_decimalfield_1 which specifically tests DecimalField.clean({'key': 'value'}) to trigger the TypeError mentioned in the issue. The tests initially failed as expected, confirming the bug existed. After implementing the fix (adding isinstance(value, dict) check to raise ValidationError), the agent re-ran the tests and all passed, demonstrating the fix works correctly and converts the TypeError to a proper ValidationError as intended.",
+  "traj_id": "django__django-13023",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 16,
+    "steps_total": 16,
+    "fields_truncated": []
+  }
+}

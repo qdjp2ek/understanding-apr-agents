@@ -1,0 +1,6 @@
+task_difficulty,regression_run,regression_res,regression_unres,total_tasks
+all,496,231,265,500
+easy,192,128,64,194
+moderate,259,100,159,261
+hard,42,3,39,42
+very_hard,3,0,3,3

@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-14089",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/datastructures.py b/django/utils/datastructures.py\nindex d3f62c3..100578b 100644\n--- a/django/utils/datastructures.py\n+++ b/django/utils/datastructures.py\n@@ -1,3 +1,4 @@\n+\n import copy\n from collections.abc import Mapping\n \n@@ -34,6 +35,9 @@ class OrderedSet:\n     def __len__(self):\n         return len(self.dict)\n \n+    def __reversed__(self):\n+        return reversed(list(self.dict))\n+\n \n class MultiValueDictKeyError(KeyError):\n     pass\n",
+    "ground_truth_patch": "diff --git a/django/utils/datastructures.py b/django/utils/datastructures.py\n--- a/django/utils/datastructures.py\n+++ b/django/utils/datastructures.py\n@@ -25,6 +25,9 @@ def discard(self, item):\n     def __iter__(self):\n         return iter(self.dict)\n \n+    def __reversed__(self):\n+        return reversed(self.dict)\n+\n     def __contains__(self, item):\n         return item in self.dict\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a `__reversed__` method to the OrderedSet class that returns `reversed(list(self.dict))`, converting the dictionary to a list first before reversing it. The code in code sample 2 adds a `__reversed__` method to the same OrderedSet class that returns `reversed(self.dict)`, directly reversing the dictionary without converting it to a list first.\", \"is_clone\": true, \"classification\": \"type-2\", \"reasoning\": \"These code samples are type-2 clones because they have identical structure and purpose (both add a `__reversed__` method to enable reverse iteration), but differ in the literal implementation - one uses `reversed(list(self.dict))` while the other uses `reversed(self.dict)`. This constitutes a difference in literal values/expressions while maintaining the same syntactic structure and semantic intent.\"}"
+}

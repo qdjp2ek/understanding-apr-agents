@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that demonstrated the original TypeError when argv[0] was None. After implementing fixes to handle None values in both the ManagementUtility.__init__ method and CommandParser instantiation, the agent re-ran the reproducer and confirmed the bug was resolved with the output 'System check identified no issues (0 silenced). Script completed successfully, no errors.'",
+  "traj_id": "django__django-13658",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 23,
+    "steps_total": 23,
+    "fields_truncated": []
+  }
+}

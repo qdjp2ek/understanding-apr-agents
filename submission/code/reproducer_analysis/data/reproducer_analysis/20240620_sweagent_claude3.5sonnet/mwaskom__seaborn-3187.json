@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created multiple reproducer scripts to demonstrate the bug where large numbers in legends were not displaying their multiplicative offset values correctly. The issue was confirmed - legend labels showed small values (3.0-6.0) instead of proper large numbers (3000-6000000). While the agent attempted various fixes including modifying ScalarFormatter and creating a LargeNumberFormatter class in scales.py, the final verification attempts with seaborn.objects API failed due to API issues (AttributeError for Legend class), and the trajectory ended before successfully demonstrating the fix worked with the original issue reproduction case.",
+  "traj_id": "mwaskom__seaborn-3187",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 66,
+    "steps_total": 66,
+    "fields_truncated": []
+  }
+}

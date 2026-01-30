@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16333",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/django/contrib/auth/forms.py\t\n+++ b/django/contrib/auth/forms.py\t\n@@ -141,6 +141,7 @@\n         user.set_password(self.cleaned_data[\"password1\"])\n         if commit:\n             user.save()\n+            self.save_m2m()  # Ensure ManyToMany fields are saved\n         return user\n \n \n",
+    "ground_truth_patch": "diff --git a/django/contrib/auth/forms.py b/django/contrib/auth/forms.py\n--- a/django/contrib/auth/forms.py\n+++ b/django/contrib/auth/forms.py\n@@ -141,6 +141,8 @@ def save(self, commit=True):\n         user.set_password(self.cleaned_data[\"password1\"])\n         if commit:\n             user.save()\n+            if hasattr(self, \"save_m2m\"):\n+                self.save_m2m()\n         return user\n \n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 adds a direct call to `self.save_m2m()` after saving the user, with a comment explaining that it ensures ManyToMany fields are saved. The code in code sample 2 adds the same functionality but with a safety check - it first uses `hasattr(self, 'save_m2m')` to verify that the `save_m2m` method exists before calling it.\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they have the same overall intent and structure (both add ManyToMany field saving functionality in the same location), but code sample 2 has an additional conditional statement that wraps the `save_m2m()` call in a safety check. This represents a syntactically similar solution with a modified statement structure.\"}"
+}

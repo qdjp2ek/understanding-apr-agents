@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-23534",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\nindex f4a555c13f..2aca8bab27 100644\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "ground_truth_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that modifies a function call from `symbols(name, **args)` to `symbols(name, cls=cls, **args)`, adding an explicit `cls=cls` parameter. The code in code sample 2 shows exactly the same patch - the identical modification from `symbols(name, **args)` to `symbols(name, cls=cls, **args)` in the same file at the same location.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are identical in every aspect - they show the exact same patch to the same file (sympy/core/symbol.py) at the same line numbers, with the same change being made. The only difference is that code sample 1 includes additional header information in the diff (the index line), but the actual code change is completely identical, including whitespace, layout, and the specific modification being made.\"}"
+}

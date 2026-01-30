@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-23950",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "15 min - 1 hour",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\nindex b2d4268d12..bbdf620e31 100644\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,13 @@ def binary_symbols(self):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n-        raise NotImplementedError()\n+        \"\"\"\n+        Returns the set from the Contains expression.\n+        \n+        Examples\n+        ========\n+        >>> from sympy import Contains, Reals\n+        >>> Contains(x, Reals).as_set()\n+        Reals\n+        \"\"\"\n+        return self.args[1]\n",
+    "ground_truth_patch": "diff --git a/sympy/sets/contains.py b/sympy/sets/contains.py\n--- a/sympy/sets/contains.py\n+++ b/sympy/sets/contains.py\n@@ -45,4 +45,4 @@ def binary_symbols(self):\n             isinstance(i, (Eq, Ne))])\n \n     def as_set(self):\n-        raise NotImplementedError()\n+        return self.args[1]\n",
+    "response": "{\"explanation\": \"The code in code sample 1 replaces a `raise NotImplementedError()` statement with a new implementation that includes a comprehensive docstring with examples and then returns `self.args[1]`. The code in code sample 2 also replaces the same `raise NotImplementedError()` statement but only adds the return statement `return self.args[1]` without any documentation.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they implement exactly the same functional logic - both replace the NotImplementedError with `return self.args[1]`. The only difference between them is the presence of documentation (docstring and comments) in code sample 1, which is absent in code sample 2. According to the type-1 clone definition, identical code that differs only in comments, whitespace, and layout qualifies as a type-1 clone.\"}"
+}

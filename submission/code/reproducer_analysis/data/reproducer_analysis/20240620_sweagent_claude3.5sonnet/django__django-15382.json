@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script that initially raised EmptyResultSet exception when using ~models.Exists with empty querysets. After implementing a fix in django/db/models/sql/where.py that returns '1=0' instead of raising EmptyResultSet for empty conditions, the reproducer ran successfully and generated the expected SQL query with 'WHERE 1=0', confirming the bug was fixed.",
+  "traj_id": "django__django-15382",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 76,
+    "steps_total": 76,
+    "fields_truncated": []
+  }
+}

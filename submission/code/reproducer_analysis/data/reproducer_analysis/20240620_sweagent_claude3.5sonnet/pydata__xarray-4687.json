@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive reproducer script that demonstrated the bug (attributes being lost in xr.where). The initial run confirmed attributes were lost. After implementing the fix by modifying the where function to include a keep_attrs parameter and explicitly handling attribute preservation, the agent re-ran the reproducer and confirmed the fix worked correctly - attributes are now preserved by default and when keep_attrs=True, and are properly dropped when keep_attrs=False.",
+  "traj_id": "pydata__xarray-4687",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 49,
+    "steps_total": 49,
+    "fields_truncated": []
+  }
+}

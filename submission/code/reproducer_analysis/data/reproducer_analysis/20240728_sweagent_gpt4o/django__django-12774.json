@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script that demonstrated the bug - showing the error 'in_bulk()'s field_name must be a unique field but 'slug' isn't.' when using a field with UniqueConstraint. However, despite many attempts to modify the in_bulk method in query.py to handle UniqueConstraint fields, the agent was unable to successfully apply the fix due to repeated syntax errors. The agent never successfully re-ran the reproducer after making working changes, so the fix was never verified.",
+  "traj_id": "django__django-12774",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 63,
+    "steps_total": 63,
+    "fields_truncated": []
+  }
+}

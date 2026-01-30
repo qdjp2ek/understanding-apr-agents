@@ -1,0 +1,10 @@
+{
+    "instance_id": "pytest-dev__pytest-6202",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/src/_pytest/python.py b/src/_pytest/python.py\nindex b8b365ad3..5f2af31e2 100644\n--- a/src/_pytest/python.py\n+++ b/src/_pytest/python.py\n@@ -286,7 +286,7 @@ class PyobjMixin(PyobjContext):\n             parts.append(name)\n         parts.reverse()\n         s = \".\".join(parts)\n-        return s.replace(\".[\", \"[\")\n+        return s\n \n     def reportinfo(self):\n         # XXX caching?\n",
+    "ground_truth_patch": "diff --git a/src/_pytest/python.py b/src/_pytest/python.py\n--- a/src/_pytest/python.py\n+++ b/src/_pytest/python.py\n@@ -285,8 +285,7 @@ def getmodpath(self, stopatmodule=True, includemodule=False):\n                     break\n             parts.append(name)\n         parts.reverse()\n-        s = \".\".join(parts)\n-        return s.replace(\".[\", \"[\")\n+        return \".\".join(parts)\n \n     def reportinfo(self):\n         # XXX caching?\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that modifies a method to join parts with dots and then return the joined string directly (removing the `.replace('.[', '[')` call). The code in code sample 2 shows a patch that removes the intermediate variable assignment and directly returns the joined parts string, also removing the same `.replace('.[', '[')` call.\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they are syntactically similar patches that achieve the same functional change (removing the replace operation and returning the joined string), but they differ in their implementation approach. Sample 1 keeps the intermediate variable `s` and just removes the replace call, while sample 2 eliminates the intermediate variable entirely and returns the join operation directly. This represents a modified statement structure while maintaining the same overall logic and outcome.\"}"
+}

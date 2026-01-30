@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created multiple reproducer scripts (reproduce.py, simple_test.py, test_middleware.py) and successfully demonstrated the bug in step 22 where the middleware received a coroutine instead of an HttpResponse. However, the agent did not actually modify the Django source code to fix the issue. Instead, they only created a custom middleware as a workaround and tested it separately. The original Django codebase was left unchanged, so the bug was never actually fixed in the source code.",
+  "traj_id": "django__django-13344",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 52,
+    "steps_total": 52,
+    "fields_truncated": []
+  }
+}

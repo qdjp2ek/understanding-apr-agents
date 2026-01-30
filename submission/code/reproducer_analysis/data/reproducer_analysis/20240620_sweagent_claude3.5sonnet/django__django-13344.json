@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a test project with middleware to reproduce the issue. In step 42, the output clearly shows 'Request: <class 'django.core.handlers.asgi.ASGIRequest'>, Response: <class 'coroutine'>' which confirms the bug where middleware receives a coroutine instead of HttpResponse. After implementing the fix in the middleware to handle coroutines properly, step 63 shows 'Request: <class 'django.core.handlers.asgi.ASGIRequest'>, Response: <class 'django.http.response.HttpResponse'>' confirming the bug was resolved and the middleware now receives the proper HttpResponse object.",
+  "traj_id": "django__django-13344",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 64,
+    "steps_total": 64,
+    "fields_truncated": []
+  }
+}

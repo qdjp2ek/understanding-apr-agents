@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "medium",
+  "reasoning": "The agent created a comprehensive reproducer script that successfully demonstrated the IntegrityError when saving objects with existing primary keys. The agent then implemented a custom save() method fix and verified it worked by re-running the reproducer, which showed the test passed and the expected behavior (updating existing objects instead of raising errors). However, the fix was implemented as documentation/example rather than a core Django change, and there were some complexities with the test setup that required multiple iterations.",
+  "traj_id": "django__django-12209",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 64,
+    "steps_total": 64,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent spent extensive effort creating a reproducer script (reproduce.py) and setting up the Django environment, but never successfully ran the reproducer due to persistent database/migration issues. The agent got stuck on database table creation problems and never actually reproduced the reported bug or implemented any fix. The trajectory ends with the agent hitting the cost limit while still trying to resolve setup issues.",
+  "traj_id": "django__django-13158",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 70,
+    "steps_total": 70,
+    "fields_truncated": []
+  }
+}

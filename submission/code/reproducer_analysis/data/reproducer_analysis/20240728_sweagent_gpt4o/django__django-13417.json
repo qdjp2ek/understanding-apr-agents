@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that demonstrated the bug - showing qs2.ordered returned True when it should return False for queries with GROUP BY clauses. After implementing the fix (checking for self.query.group_by before checking default_ordering), the agent re-ran the reproducer and confirmed the output changed from 'True True True True' to 'True True False True', proving the bug was fixed.",
+  "traj_id": "django__django-13417",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 28,
+    "steps_total": 28,
+    "fields_truncated": []
+  }
+}

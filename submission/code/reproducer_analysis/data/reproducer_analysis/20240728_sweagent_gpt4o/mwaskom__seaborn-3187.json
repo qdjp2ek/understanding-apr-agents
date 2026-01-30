@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent created a reproducer script and successfully ran it to generate a plot, but could not visually inspect the plot to confirm the bug was present. The agent made code changes to include offset values in legend labels, but when re-running the reproducer, they again could not verify if the fix actually resolved the issue since they couldn't view the generated plot. The verification was entirely inconclusive.",
+  "traj_id": "mwaskom__seaborn-3187",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 23,
+    "steps_total": 23,
+    "fields_truncated": []
+  }
+}

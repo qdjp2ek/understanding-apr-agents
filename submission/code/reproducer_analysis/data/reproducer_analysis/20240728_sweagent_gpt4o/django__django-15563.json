@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent spent the entire trajectory attempting to create a reproducer script but was unable to successfully run it due to Django setup issues. The agent repeatedly encountered 'AppRegistryNotReady' and 'no such table' errors, and never succeeded in demonstrating the reported bug. Since the bug was never reproduced, no fix was implemented or verified. The trajectory shows only failed attempts at creating a working reproducer script.",
+  "traj_id": "django__django-15563",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 58,
+    "steps_total": 58,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script with the provided test case, successfully reproduced the UnicodeEncodeError when using non-ASCII characters in DNS_NAME with iso-8859-1 encoding, implemented a fix by converting DNS_NAME to Punycode using .encode('idna').decode('ascii'), and verified the fix by re-running the reproducer which showed the Message-ID now contains the properly encoded Punycode domain (xn--p8s937b) without errors.",
+  "traj_id": "django__django-11532",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 16,
+    "steps_total": 16,
+    "fields_truncated": []
+  }
+}

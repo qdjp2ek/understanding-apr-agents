@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent successfully created multiple reproducer scripts (reproduce.py and test_reproduce.py) and managed to reproduce the issue, which showed a SQL syntax error 'near FROM: syntax error' when using Sum with default parameter on an annotated queryset. However, the agent did not implement any fix - they only investigated the issue by exploring the Django source code (Sum class, Aggregate class, Coalesce function) but never made any code changes or verified a fix against the reproducer.",
+  "traj_id": "django__django-15375",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 72,
+    "steps_total": 72,
+    "fields_truncated": []
+  }
+}

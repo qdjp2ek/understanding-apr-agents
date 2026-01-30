@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive test case to reproduce the issue with exception context suppression in Django's debug view. The test successfully verified that the `__suppress_context__` attribute is now properly respected - when an exception has `__suppress_context__` set to True, the implicit context is not shown. The agent modified the `explicit_or_implicit_cause` function to check the `__suppress_context__` attribute and return None when it's True, preventing the implicit context from being displayed. The final test run showed 'OK' status, confirming the fix works correctly.",
+  "traj_id": "django__django-13513",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 39,
+    "steps_total": 39,
+    "fields_truncated": []
+  }
+}

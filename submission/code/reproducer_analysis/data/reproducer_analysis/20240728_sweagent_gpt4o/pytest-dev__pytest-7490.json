@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a test_xfail.py file to reproduce the issue and confirmed the bug - dynamically added xfail markers were not working, showing test failures instead of xfailed status. The agent attempted multiple fixes including modifying pytest_pyfunc_call and TestReport.from_item_and_call, but encountered syntax/indentation errors that prevented successful implementation. When they re-ran the test after the first attempted fix, the bug still persisted (test still failed instead of being marked as xfailed), indicating the fix was incomplete.",
+  "traj_id": "pytest-dev__pytest-7490",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 48,
+    "steps_total": 48,
+    "fields_truncated": []
+  }
+}

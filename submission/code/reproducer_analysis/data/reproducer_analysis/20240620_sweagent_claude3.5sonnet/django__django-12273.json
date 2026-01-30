@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive Django test project to reproduce the issue, confirmed the bug with a failing test (AssertionError: False is not true), implemented a fix by modifying the reset() method and adding a custom save() method, and then verified the fix by re-running the test which passed successfully.",
+  "traj_id": "django__django-12273",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 29,
+    "steps_total": 29,
+    "fields_truncated": []
+  }
+}

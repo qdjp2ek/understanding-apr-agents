@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script (reproduce.py) and successfully reproduced the issue where factor() with extension parameter drops the (y-1) factor, returning only 'x - 1' instead of '(x - 1)*(y - 1)'. The agent made a change to the _is_coeff function in polyutils.py but after running the reproducer again, the issue persisted unchanged - the output still showed 'x - 1' instead of the expected '(x - 1)*(y - 1)'. The agent then reverted the change and got stuck in an infinite loop of navigation without making any effective fix.",
+  "traj_id": "sympy__sympy-19040",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 57,
+    "steps_total": 57,
+    "fields_truncated": []
+  }
+}

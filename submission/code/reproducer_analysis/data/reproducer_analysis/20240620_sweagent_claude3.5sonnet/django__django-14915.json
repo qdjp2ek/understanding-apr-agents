@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test to check if ModelChoiceIteratorValue is hashable, but never ran it before implementing the fix to confirm the bug existed. However, they did successfully verify that their fix works by running the test after implementation, which passed and showed the class is now hashable.",
+  "traj_id": "django__django-14915",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 12,
+    "steps_total": 12,
+    "fields_truncated": []
+  }
+}

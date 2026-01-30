@@ -1,0 +1,525 @@
+
+======================================================================
+AGENT: 20240612_MASAI_gpt4o
+Patches: 500, Resolved: 163
+======================================================================
+
+----- AGENT_PATCH -----
+
+  OVERALL (n=500)
+    Avg diff size (lines):  28.1
+    Avg files in diff:      1.02
+    Avg hunks in diff:      1.84
+    Avg hunk size:          13.07
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=194)
+    Avg diff size (lines):  22.9
+    Avg files in diff:      1.01
+    Avg hunks in diff:      1.56
+    Avg hunk size:          11.93
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=261)
+    Avg diff size (lines):  29.6
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.91
+    Avg hunk size:          13.67
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  41.3
+    Avg files in diff:      1.02
+    Avg hunks in diff:      2.57
+    Avg hunk size:          14.56
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  57.3
+    Avg files in diff:      1.00
+    Avg hunks in diff:      4.33
+    Avg hunk size:          13.33
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=163)
+    Avg diff size (lines):  23.4
+    Avg files in diff:      1.04
+    Avg hunks in diff:      1.62
+    Avg hunk size:          12.38
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+----- GROUND_TRUTH_PATCH -----
+
+  OVERALL (n=500)
+    Avg diff size (lines):  38.0
+    Avg files in diff:      1.25
+    Avg hunks in diff:      2.44
+    Avg hunk size:          12.75
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=194)
+    Avg diff size (lines):  19.3
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.37
+    Avg hunk size:          10.22
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=261)
+    Avg diff size (lines):  38.2
+    Avg files in diff:      1.28
+    Avg hunks in diff:      2.48
+    Avg hunk size:          13.93
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  104.3
+    Avg files in diff:      2.00
+    Avg hunks in diff:      5.71
+    Avg hunk size:          16.88
+    Avg new files:          0.02
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  303.7
+    Avg files in diff:      2.00
+    Avg hunks in diff:      22.33
+    Avg hunk size:          15.97
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=163)
+    Avg diff size (lines):  21.0
+    Avg files in diff:      1.01
+    Avg hunks in diff:      1.40
+    Avg hunk size:          11.38
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+======================================================================
+AGENT: 20240728_sweagent_gpt4o
+Patches: 465, Resolved: 116
+======================================================================
+
+----- AGENT_PATCH -----
+
+  OVERALL (n=465)
+    Avg diff size (lines):  226.6
+    Avg files in diff:      3.12
+    Avg hunks in diff:      3.43
+    Avg hunk size:          20.37
+    Avg new files:          1.94
+    Avg reproduce files:    1.00
+
+  EASY (n=179)
+    Avg diff size (lines):  327.9
+    Avg files in diff:      3.07
+    Avg hunks in diff:      3.30
+    Avg hunk size:          22.15
+    Avg new files:          1.79
+    Avg reproduce files:    0.77
+
+  MODERATE (n=241)
+    Avg diff size (lines):  149.9
+    Avg files in diff:      2.81
+    Avg hunks in diff:      3.09
+    Avg hunk size:          18.62
+    Avg new files:          1.71
+    Avg reproduce files:    1.05
+
+  HARD (n=42)
+    Avg diff size (lines):  243.9
+    Avg files in diff:      5.14
+    Avg hunks in diff:      5.64
+    Avg hunk size:          23.53
+    Avg new files:          3.95
+    Avg reproduce files:    1.71
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  102.3
+    Avg files in diff:      2.33
+    Avg hunks in diff:      7.33
+    Avg hunk size:          10.60
+    Avg new files:          0.67
+    Avg reproduce files:    0.67
+
+  RESOLVED (n=116)
+    Avg diff size (lines):  45.4
+    Avg files in diff:      2.07
+    Avg hunks in diff:      2.41
+    Avg hunk size:          12.12
+    Avg new files:          0.86
+    Avg reproduce files:    0.72
+
+----- GROUND_TRUTH_PATCH -----
+
+  OVERALL (n=465)
+    Avg diff size (lines):  38.6
+    Avg files in diff:      1.25
+    Avg hunks in diff:      2.47
+    Avg hunk size:          12.84
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=179)
+    Avg diff size (lines):  19.1
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.36
+    Avg hunk size:          10.14
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=241)
+    Avg diff size (lines):  38.4
+    Avg files in diff:      1.28
+    Avg hunks in diff:      2.48
+    Avg hunk size:          14.09
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  104.3
+    Avg files in diff:      2.00
+    Avg hunks in diff:      5.71
+    Avg hunk size:          16.88
+    Avg new files:          0.02
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  303.7
+    Avg files in diff:      2.00
+    Avg hunks in diff:      22.33
+    Avg hunk size:          15.97
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=116)
+    Avg diff size (lines):  22.4
+    Avg files in diff:      1.04
+    Avg hunks in diff:      1.47
+    Avg hunk size:          11.76
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+======================================================================
+AGENT: 20241029_OpenHands-CodeAct-2.1-sonnet-20241022
+Patches: 499, Resolved: 265
+======================================================================
+
+----- AGENT_PATCH -----
+
+  OVERALL (n=499)
+    Avg diff size (lines):  1344.8
+    Avg files in diff:      8.78
+    Avg hunks in diff:      11.53
+    Avg hunk size:          38.06
+    Avg new files:          6.09
+    Avg reproduce files:    4.45
+
+  EASY (n=194)
+    Avg diff size (lines):  1918.1
+    Avg files in diff:      12.08
+    Avg hunks in diff:      19.98
+    Avg hunk size:          27.78
+    Avg new files:          7.02
+    Avg reproduce files:    5.17
+
+  MODERATE (n=261)
+    Avg diff size (lines):  565.4
+    Avg files in diff:      3.57
+    Avg hunks in diff:      3.84
+    Avg hunk size:          40.44
+    Avg new files:          2.43
+    Avg reproduce files:    1.82
+
+  HARD (n=41)
+    Avg diff size (lines):  1018.2
+    Avg files in diff:      4.41
+    Avg hunks in diff:      6.05
+    Avg hunk size:          63.68
+    Avg new files:          2.95
+    Avg reproduce files:    2.63
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  36544.0
+    Avg files in diff:      309.00
+    Avg hunks in diff:      208.67
+    Avg hunk size:          145.94
+    Avg new files:          308.00
+    Avg reproduce files:    212.67
+
+  RESOLVED (n=265)
+    Avg diff size (lines):  1298.4
+    Avg files in diff:      6.49
+    Avg hunks in diff:      5.40
+    Avg hunk size:          29.72
+    Avg new files:          5.49
+    Avg reproduce files:    4.17
+
+----- GROUND_TRUTH_PATCH -----
+
+  OVERALL (n=499)
+    Avg diff size (lines):  38.0
+    Avg files in diff:      1.25
+    Avg hunks in diff:      2.44
+    Avg hunk size:          12.74
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=194)
+    Avg diff size (lines):  19.3
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.37
+    Avg hunk size:          10.22
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=261)
+    Avg diff size (lines):  38.2
+    Avg files in diff:      1.28
+    Avg hunks in diff:      2.48
+    Avg hunk size:          13.93
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=41)
+    Avg diff size (lines):  106.3
+    Avg files in diff:      2.02
+    Avg hunks in diff:      5.83
+    Avg hunk size:          16.83
+    Avg new files:          0.02
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  303.7
+    Avg files in diff:      2.00
+    Avg hunks in diff:      22.33
+    Avg hunk size:          15.97
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=265)
+    Avg diff size (lines):  26.7
+    Avg files in diff:      1.09
+    Avg hunks in diff:      1.83
+    Avg hunk size:          11.71
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+======================================================================
+AGENT: 20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022
+Patches: 496, Resolved: 231
+======================================================================
+
+----- AGENT_PATCH -----
+
+  OVERALL (n=496)
+    Avg diff size (lines):  23.2
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.25
+    Avg hunk size:          13.73
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=192)
+    Avg diff size (lines):  19.6
+    Avg files in diff:      1.02
+    Avg hunks in diff:      1.20
+    Avg hunk size:          11.17
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=259)
+    Avg diff size (lines):  23.9
+    Avg files in diff:      1.02
+    Avg hunks in diff:      1.24
+    Avg hunk size:          14.74
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  35.2
+    Avg files in diff:      1.14
+    Avg hunks in diff:      1.55
+    Avg hunk size:          19.41
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  17.3
+    Avg files in diff:      1.00
+    Avg hunks in diff:      1.00
+    Avg hunk size:          11.33
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=231)
+    Avg diff size (lines):  20.3
+    Avg files in diff:      1.01
+    Avg hunks in diff:      1.19
+    Avg hunk size:          12.05
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+----- GROUND_TRUTH_PATCH -----
+
+  OVERALL (n=496)
+    Avg diff size (lines):  38.0
+    Avg files in diff:      1.25
+    Avg hunks in diff:      2.43
+    Avg hunk size:          12.77
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=192)
+    Avg diff size (lines):  19.2
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.36
+    Avg hunk size:          10.22
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=259)
+    Avg diff size (lines):  38.0
+    Avg files in diff:      1.27
+    Avg hunks in diff:      2.46
+    Avg hunk size:          13.96
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  104.3
+    Avg files in diff:      2.00
+    Avg hunks in diff:      5.71
+    Avg hunk size:          16.88
+    Avg new files:          0.02
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  303.7
+    Avg files in diff:      2.00
+    Avg hunks in diff:      22.33
+    Avg hunk size:          15.97
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=231)
+    Avg diff size (lines):  24.1
+    Avg files in diff:      1.04
+    Avg hunks in diff:      1.59
+    Avg hunk size:          12.06
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+======================================================================
+AGENT: 20241202_agentless-1.5_claude-3.5-sonnet-20241022
+Patches: 500, Resolved: 254
+======================================================================
+
+----- AGENT_PATCH -----
+
+  OVERALL (n=500)
+    Avg diff size (lines):  21.6
+    Avg files in diff:      1.01
+    Avg hunks in diff:      1.30
+    Avg hunk size:          11.98
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=194)
+    Avg diff size (lines):  18.9
+    Avg files in diff:      1.00
+    Avg hunks in diff:      1.25
+    Avg hunk size:          10.34
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=261)
+    Avg diff size (lines):  21.7
+    Avg files in diff:      1.01
+    Avg hunks in diff:      1.26
+    Avg hunk size:          12.74
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  30.9
+    Avg files in diff:      1.05
+    Avg hunks in diff:      1.60
+    Avg hunk size:          15.08
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  50.7
+    Avg files in diff:      1.00
+    Avg hunks in diff:      4.00
+    Avg hunk size:          9.27
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=254)
+    Avg diff size (lines):  20.3
+    Avg files in diff:      1.00
+    Avg hunks in diff:      1.28
+    Avg hunk size:          11.44
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+----- GROUND_TRUTH_PATCH -----
+
+  OVERALL (n=500)
+    Avg diff size (lines):  38.0
+    Avg files in diff:      1.25
+    Avg hunks in diff:      2.44
+    Avg hunk size:          12.75
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  EASY (n=194)
+    Avg diff size (lines):  19.3
+    Avg files in diff:      1.03
+    Avg hunks in diff:      1.37
+    Avg hunk size:          10.22
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  MODERATE (n=261)
+    Avg diff size (lines):  38.2
+    Avg files in diff:      1.28
+    Avg hunks in diff:      2.48
+    Avg hunk size:          13.93
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  HARD (n=42)
+    Avg diff size (lines):  104.3
+    Avg files in diff:      2.00
+    Avg hunks in diff:      5.71
+    Avg hunk size:          16.88
+    Avg new files:          0.02
+    Avg reproduce files:    0.00
+
+  VERY HARD (n=3)
+    Avg diff size (lines):  303.7
+    Avg files in diff:      2.00
+    Avg hunks in diff:      22.33
+    Avg hunk size:          15.97
+    Avg new files:          0.00
+    Avg reproduce files:    0.00
+
+  RESOLVED (n=254)
+    Avg diff size (lines):  25.5
+    Avg files in diff:      1.07
+    Avg hunks in diff:      1.72
+    Avg hunk size:          11.96
+    Avg new files:          0.00
+    Avg reproduce files:    0.00

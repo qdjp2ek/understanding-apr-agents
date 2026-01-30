@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent successfully created a reproducer script (reproduce_issue.py) that demonstrated the bug by showing 'unsupported operand type(s) for |: 'int' and 'NoneType'' errors in steps 13 and 15. After implementing the fix in the _arithmetic_mask method, the agent re-ran the reproducer in step 39 and confirmed all operations completed successfully without errors, with correct mask propagation behavior observed in all test cases.",
+  "traj_id": "astropy__astropy-14995",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 51,
+    "steps_total": 51,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a comprehensive test script (test_password_reset_token.py) that reproduced the issue by creating a user, generating a password reset token, changing the user's email, and verifying the token status. The initial test output showed 'Initial token verification: True' and 'Token verification after email change: False', which confirms both that the bug was reproduced initially and that the fix works correctly - the token is now properly invalidated when the email changes.",
+  "traj_id": "django__django-13551",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 29,
+    "steps_total": 29,
+    "fields_truncated": []
+  }
+}

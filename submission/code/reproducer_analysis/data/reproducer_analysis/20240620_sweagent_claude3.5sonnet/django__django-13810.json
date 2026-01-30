@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent created a test file to verify the fix but did not create a reproducer that actually demonstrates the original bug. The test only verifies that the handler chain works correctly when MiddlewareNotUsed is raised, but doesn't reproduce the specific ASGI context issue described in the bug report where the handler gets 'poisoned'. The agent made code changes and the test passes, but since the original bug wasn't reproduced, we can't confirm the fix actually resolves the reported issue.",
+  "traj_id": "django__django-13810",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 26,
+    "steps_total": 26,
+    "fields_truncated": []
+  }
+}

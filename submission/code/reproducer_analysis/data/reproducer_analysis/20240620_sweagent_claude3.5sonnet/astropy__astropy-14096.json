@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created multiple reproducer scripts (reproduce_issue.py and test_skycoord.py) that successfully demonstrated the issue - showing that when a property accesses a non-existent attribute, the error message incorrectly reports the property name instead of the actual missing attribute. After modifying the __getattr__ method in SkyCoord to improve the error message, the agent re-ran the test and confirmed the fix worked - the error message now correctly identifies 'random_attr' as the missing attribute while still showing 'prop' as the accessed attribute.",
+  "traj_id": "astropy__astropy-14096",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 52,
+    "steps_total": 52,
+    "fields_truncated": []
+  }
+}

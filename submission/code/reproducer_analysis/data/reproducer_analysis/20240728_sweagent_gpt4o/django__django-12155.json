@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "Agent created reproducer that confirmed the bug with ValueError, made partial fix but got stuck in edit loop and never completed or verified the fix",
+  "traj_id": "django__django-12155",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 67,
+    "steps_total": 67,
+    "fields_truncated": []
+  }
+}

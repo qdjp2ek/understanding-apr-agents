@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the bug with 'near \"THEN\": syntax error'. The agent made extensive changes to the Django expressions.py file, modifying both When and Case classes to handle empty Q objects. However, despite multiple attempts and modifications, the final test runs still showed either the original syntax error or new errors like 'NoneType' object has no attribute 'is_summary', indicating the fix was not successful.",
+  "traj_id": "django__django-15930",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 70,
+    "steps_total": 70,
+    "fields_truncated": []
+  }
+}

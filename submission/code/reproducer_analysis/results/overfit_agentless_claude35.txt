@@ -1,0 +1,51 @@
+======================================================================
+AGENTLESS CLAUDE-3.5-SONNET (OCT) OVERFIT ANALYSIS
+======================================================================
+
+Method: Check for 'Issue resolved' in 3_2_4_run_reproduction_tests (post-patch test)
+
+OVERALL (n=500, attempted=495):
+  Agent claims resolved (repro tests): 102/495 (20.6%)
+  Ground truth resolved: 212/495 (42.8%)
+  OVERFIT RATE: 18/495 (3.6%)
+
+BY DIFFICULTY:
+  Easy (n=194, attempted=192):
+    Agent claims resolved: 52/192 (27.1%)
+    Ground truth resolved: 120/192 (62.5%)
+    OVERFIT RATE: 4/192 (2.1%)
+  Moderate (n=261, attempted=258):
+    Agent claims resolved: 48/258 (18.6%)
+    Ground truth resolved: 89/258 (34.5%)
+    OVERFIT RATE: 13/258 (5.0%)
+  Hard (n=42, attempted=42):
+    Agent claims resolved: 2/42 (4.8%)
+    Ground truth resolved: 3/42 (7.1%)
+    OVERFIT RATE: 1/42 (2.4%)
+  Very Hard (n=3, attempted=3):
+    Agent claims resolved: 0/3 (0.0%)
+    Ground truth resolved: 0/3 (0.0%)
+    OVERFIT RATE: 0/3 (0.0%)
+
+OVERFITTING ISSUES (18 total):
+  Easy (4):
+    - django__django-13023
+    - matplotlib__matplotlib-25332
+    - scikit-learn__scikit-learn-14983
+    - sphinx-doc__sphinx-7454
+  Moderate (13):
+    - astropy__astropy-13033
+    - astropy__astropy-13236
+    - astropy__astropy-14365
+    - matplotlib__matplotlib-22865
+    - matplotlib__matplotlib-25775
+    - pydata__xarray-4695
+    - pydata__xarray-6721
+    - pydata__xarray-6744
+    - pydata__xarray-6938
+    - scikit-learn__scikit-learn-26194
+    - sympy__sympy-13974
+    - sympy__sympy-15599
+    - sympy__sympy-21930
+  Hard (1):
+    - sympy__sympy-16597

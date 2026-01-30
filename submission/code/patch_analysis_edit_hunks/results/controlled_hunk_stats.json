@@ -1,0 +1,572 @@
+{
+  "gpt4o": {
+    "agents": {
+      "20240612_MASAI_gpt4o": {
+        "all": {
+          "n": 415,
+          "diff_size": 29.149397590361446,
+          "files_edited": 1.0506024096385542,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.8867469879518073,
+          "hunk_size": 13.566634155670302
+        },
+        "resolved": {
+          "n": 148,
+          "diff_size": 23.70945945945946,
+          "files_edited": 1.0337837837837838,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.6554054054054055,
+          "hunk_size": 12.31282175032175
+        },
+        "easy": {
+          "n": 162,
+          "diff_size": 23.055555555555557,
+          "files_edited": 1.0308641975308641,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.5555555555555556,
+          "hunk_size": 12.237139917695474
+        },
+        "moderate": {
+          "n": 214,
+          "diff_size": 31.345794392523363,
+          "files_edited": 1.060747663551402,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 2.014018691588785,
+          "hunk_size": 14.193940068239133
+        },
+        "hard": {
+          "n": 36,
+          "diff_size": 41.166666666666664,
+          "files_edited": 1.0833333333333333,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 2.4166666666666665,
+          "hunk_size": 15.839814814814815
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 57.333333333333336,
+          "files_edited": 1.0,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 4.333333333333333,
+          "hunk_size": 13.333333333333334
+        }
+      },
+      "20240728_sweagent_gpt4o": {
+        "all": {
+          "n": 415,
+          "diff_size": 245.7012048192771,
+          "files_edited": 1.219277108433735,
+          "files_added": 1.9710843373493976,
+          "reproducer_files": 0.6216867469879518,
+          "hunks": 3.5204819277108435,
+          "hunk_size": 21.29794442486873
+        },
+        "resolved": {
+          "n": 113,
+          "diff_size": 45.415929203539825,
+          "files_edited": 1.2035398230088497,
+          "files_added": 0.8672566371681416,
+          "reproducer_files": 0.3185840707964602,
+          "hunks": 2.4070796460176993,
+          "hunk_size": 12.185349065880043
+        },
+        "easy": {
+          "n": 162,
+          "diff_size": 353.71604938271605,
+          "files_edited": 1.2592592592592593,
+          "files_added": 1.8209876543209877,
+          "reproducer_files": 0.5432098765432098,
+          "hunks": 3.3209876543209877,
+          "hunk_size": 22.85737853834204
+        },
+        "moderate": {
+          "n": 214,
+          "diff_size": 162.80373831775702,
+          "files_edited": 1.1775700934579438,
+          "files_added": 1.7570093457943925,
+          "reproducer_files": 0.6355140186915887,
+          "hunks": 3.2429906542056073,
+          "hunk_size": 19.740021074460333
+        },
+        "hard": {
+          "n": 36,
+          "diff_size": 264.3611111111111,
+          "files_edited": 1.25,
+          "files_added": 4.027777777777778,
+          "reproducer_files": 0.8888888888888888,
+          "hunks": 5.75,
+          "hunk_size": 24.43337191358025
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 102.33333333333333,
+          "files_edited": 1.6666666666666667,
+          "files_added": 0.6666666666666666,
+          "reproducer_files": 0.6666666666666666,
+          "hunks": 7.333333333333333,
+          "hunk_size": 10.595238095238095
+        }
+      },
+      "20250329_Agentless_GPT-4o-1120": {
+        "all": {
+          "n": 415,
+          "diff_size": 22.573493975903613,
+          "files_edited": 1.0939759036144578,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.3662650602409638,
+          "hunk_size": 11.81714859437751
+        },
+        "resolved": {
+          "n": 163,
+          "diff_size": 19.153374233128833,
+          "files_edited": 1.0245398773006136,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2147239263803682,
+          "hunk_size": 10.987218813905931
+        },
+        "easy": {
+          "n": 162,
+          "diff_size": 19.567901234567902,
+          "files_edited": 1.0246913580246915,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2654320987654322,
+          "hunk_size": 10.497427983539094
+        },
+        "moderate": {
+          "n": 214,
+          "diff_size": 23.5,
+          "files_edited": 1.1168224299065421,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.3831775700934579,
+          "hunk_size": 12.363473520249222
+        },
+        "hard": {
+          "n": 36,
+          "diff_size": 28.944444444444443,
+          "files_edited": 1.2777777777777777,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.6111111111111112,
+          "hunk_size": 14.0625
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 42.333333333333336,
+          "files_edited": 1.0,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 2.6666666666666665,
+          "hunk_size": 17.166666666666668
+        }
+      },
+      "20250329_OpenHands_GPT-4o-1120": {
+        "all": {
+          "n": 415,
+          "diff_size": 331.24819277108435,
+          "files_edited": 1.5710843373493977,
+          "files_added": 1.9204819277108434,
+          "reproducer_files": 1.0795180722891566,
+          "hunks": 3.1542168674698794,
+          "hunk_size": 21.139091189934565
+        },
+        "resolved": {
+          "n": 114,
+          "diff_size": 252.90350877192984,
+          "files_edited": 1.043859649122807,
+          "files_added": 1.3771929824561404,
+          "reproducer_files": 1.0263157894736843,
+          "hunks": 2.56140350877193,
+          "hunk_size": 16.40431381484013
+        },
+        "easy": {
+          "n": 162,
+          "diff_size": 405.7654320987654,
+          "files_edited": 2.2777777777777777,
+          "files_added": 1.7839506172839505,
+          "reproducer_files": 1.0432098765432098,
+          "hunks": 2.9753086419753085,
+          "hunk_size": 19.204112776797967
+        },
+        "moderate": {
+          "n": 214,
+          "diff_size": 299.31775700934577,
+          "files_edited": 1.088785046728972,
+          "files_added": 2.02803738317757,
+          "reproducer_files": 1.0093457943925233,
+          "hunks": 3.2523364485981308,
+          "hunk_size": 22.765684925147525
+        },
+        "hard": {
+          "n": 36,
+          "diff_size": 204.55555555555554,
+          "files_edited": 1.3333333333333333,
+          "files_added": 2.0,
+          "reproducer_files": 1.6944444444444444,
+          "hunks": 3.5277777777777777,
+          "hunk_size": 20.8
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 105.33333333333333,
+          "files_edited": 0.6666666666666666,
+          "files_added": 0.6666666666666666,
+          "reproducer_files": 0.6666666666666666,
+          "hunks": 1.3333333333333333,
+          "hunk_size": 13.666666666666666
+        }
+      }
+    },
+    "ground_truth": {
+      "all": {
+        "n": 415,
+        "diff_size": 38.0,
+        "files_edited": 1.2481927710843375,
+        "files_added": 0.0024096385542168677,
+        "reproducer_files": 0.0,
+        "hunks": 2.4,
+        "hunk_size": 12.929480659902344
+      },
+      "resolved": {
+        "n": 47,
+        "diff_size": 20.27659574468085,
+        "files_edited": 1.0425531914893618,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 1.446808510638298,
+        "hunk_size": 10.056737588652483
+      },
+      "easy": {
+        "n": 162,
+        "diff_size": 18.833333333333332,
+        "files_edited": 1.0246913580246915,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 1.345679012345679,
+        "hunk_size": 10.04969135802469
+      },
+      "moderate": {
+        "n": 214,
+        "diff_size": 37.925233644859816,
+        "files_edited": 1.2757009345794392,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 2.4299065420560746,
+        "hunk_size": 14.265469110328922
+      },
+      "hard": {
+        "n": 36,
+        "diff_size": 102.55555555555556,
+        "files_edited": 2.0277777777777777,
+        "files_added": 0.027777777777777776,
+        "reproducer_files": 0.0,
+        "hunks": 5.305555555555555,
+        "hunk_size": 17.693856837606837
+      },
+      "very hard": {
+        "n": 3,
+        "diff_size": 303.6666666666667,
+        "files_edited": 2.0,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 22.333333333333332,
+        "hunk_size": 15.965079365079367
+      }
+    },
+    "common_instances": 415
+  },
+  "claude35sonnet": {
+    "agents": {
+      "20240620_sweagent_claude3.5sonnet": {
+        "all": {
+          "n": 476,
+          "diff_size": 190.9390756302521,
+          "files_edited": 1.3970588235294117,
+          "files_added": 4.340336134453781,
+          "reproducer_files": 1.315126050420168,
+          "hunks": 3.9831932773109244,
+          "hunk_size": 25.879983057575995
+        },
+        "resolved": {
+          "n": 165,
+          "diff_size": 72.64242424242424,
+          "files_edited": 1.3393939393939394,
+          "files_added": 1.1696969696969697,
+          "reproducer_files": 0.9939393939393939,
+          "hunks": 2.9696969696969697,
+          "hunk_size": 18.920545935545938
+        },
+        "easy": {
+          "n": 186,
+          "diff_size": 181.75806451612902,
+          "files_edited": 1.435483870967742,
+          "files_added": 5.564516129032258,
+          "reproducer_files": 1.010752688172043,
+          "hunks": 3.5591397849462365,
+          "hunk_size": 18.81693948203939
+        },
+        "moderate": {
+          "n": 248,
+          "diff_size": 190.69354838709677,
+          "files_edited": 1.3669354838709677,
+          "files_added": 3.2096774193548385,
+          "reproducer_files": 1.4516129032258065,
+          "hunks": 3.9879032258064515,
+          "hunk_size": 29.785065584057513
+        },
+        "hard": {
+          "n": 39,
+          "diff_size": 234.51282051282053,
+          "files_edited": 1.3846153846153846,
+          "files_added": 5.589743589743589,
+          "reproducer_files": 1.564102564102564,
+          "hunks": 5.615384615384615,
+          "hunk_size": 35.049087194481935
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 214.0,
+          "files_edited": 1.6666666666666667,
+          "files_added": 5.666666666666667,
+          "reproducer_files": 5.666666666666667,
+          "hunks": 8.666666666666666,
+          "hunk_size": 21.770175438596493
+        }
+      },
+      "20241029_OpenHands-CodeAct-2.1-sonnet-20241022": {
+        "all": {
+          "n": 476,
+          "diff_size": 1364.6134453781513,
+          "files_edited": 2.7794117647058822,
+          "files_added": 6.2289915966386555,
+          "reproducer_files": 1.745798319327731,
+          "hunks": 11.888655462184873,
+          "hunk_size": 37.82055093224691
+        },
+        "resolved": {
+          "n": 254,
+          "diff_size": 1351.0787401574803,
+          "files_edited": 1.0118110236220472,
+          "files_added": 5.673228346456693,
+          "reproducer_files": 1.5511811023622046,
+          "hunks": 5.539370078740157,
+          "hunk_size": 30.319496210517997
+        },
+        "easy": {
+          "n": 186,
+          "diff_size": 1997.715053763441,
+          "files_edited": 5.263440860215054,
+          "files_added": 7.279569892473118,
+          "reproducer_files": 1.6559139784946237,
+          "hunks": 20.78494623655914,
+          "hunk_size": 28.507077479539138
+        },
+        "moderate": {
+          "n": 248,
+          "diff_size": 511.1653225806452,
+          "files_edited": 1.1370967741935485,
+          "files_added": 2.2903225806451615,
+          "reproducer_files": 1.6693548387096775,
+          "hunks": 3.717741935483871,
+          "hunk_size": 39.114570135929775
+        },
+        "hard": {
+          "n": 39,
+          "diff_size": 1066.1538461538462,
+          "files_edited": 1.5128205128205128,
+          "files_added": 3.051282051282051,
+          "reproducer_files": 2.641025641025641,
+          "hunks": 6.282051282051282,
+          "hunk_size": 65.69350912620143
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 36544.0,
+          "files_edited": 1.0,
+          "files_added": 308.0,
+          "reproducer_files": 2.0,
+          "hunks": 208.66666666666666,
+          "hunk_size": 145.9351943076081
+        }
+      },
+      "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022": {
+        "all": {
+          "n": 476,
+          "diff_size": 23.313025210084035,
+          "files_edited": 1.031512605042017,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2563025210084033,
+          "hunk_size": 13.770983393357342
+        },
+        "resolved": {
+          "n": 223,
+          "diff_size": 20.295964125560538,
+          "files_edited": 1.0134529147982063,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.1973094170403586,
+          "hunk_size": 11.974215246636774
+        },
+        "easy": {
+          "n": 186,
+          "diff_size": 19.612903225806452,
+          "files_edited": 1.021505376344086,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.1989247311827957,
+          "hunk_size": 11.171146953405016
+        },
+        "moderate": {
+          "n": 248,
+          "diff_size": 24.153225806451612,
+          "files_edited": 1.0201612903225807,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2540322580645162,
+          "hunk_size": 14.79771505376344
+        },
+        "hard": {
+          "n": 39,
+          "diff_size": 36.07692307692308,
+          "files_edited": 1.1538461538461537,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.564102564102564,
+          "hunk_size": 19.828754578754577
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 17.333333333333332,
+          "files_edited": 1.0,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.0,
+          "hunk_size": 11.333333333333334
+        }
+      },
+      "20241202_agentless-1.5_claude-3.5-sonnet-20241022": {
+        "all": {
+          "n": 476,
+          "diff_size": 21.76260504201681,
+          "files_edited": 1.0147058823529411,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.3109243697478992,
+          "hunk_size": 12.090476190476188
+        },
+        "resolved": {
+          "n": 243,
+          "diff_size": 20.255144032921812,
+          "files_edited": 1.0041152263374487,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2839506172839505,
+          "hunk_size": 11.437654320987656
+        },
+        "easy": {
+          "n": 186,
+          "diff_size": 19.0,
+          "files_edited": 1.0053763440860215,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2526881720430108,
+          "hunk_size": 10.42078853046595
+        },
+        "moderate": {
+          "n": 248,
+          "diff_size": 21.858870967741936,
+          "files_edited": 1.0120967741935485,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.2661290322580645,
+          "hunk_size": 12.856854838709678
+        },
+        "hard": {
+          "n": 39,
+          "diff_size": 32.1025641025641,
+          "files_edited": 1.0769230769230769,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 1.6666666666666667,
+          "hunk_size": 15.3974358974359
+        },
+        "very hard": {
+          "n": 3,
+          "diff_size": 50.666666666666664,
+          "files_edited": 1.0,
+          "files_added": 0.0,
+          "reproducer_files": 0.0,
+          "hunks": 4.0,
+          "hunk_size": 9.266666666666667
+        }
+      }
+    },
+    "ground_truth": {
+      "all": {
+        "n": 476,
+        "diff_size": 38.392857142857146,
+        "files_edited": 1.254201680672269,
+        "files_added": 0.0021008403361344537,
+        "reproducer_files": 0.0,
+        "hunks": 2.4642857142857144,
+        "hunk_size": 12.728539580167732
+      },
+      "resolved": {
+        "n": 114,
+        "diff_size": 22.166666666666668,
+        "files_edited": 1.0350877192982457,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 1.394736842105263,
+        "hunk_size": 12.023391812865496
+      },
+      "easy": {
+        "n": 186,
+        "diff_size": 19.22043010752688,
+        "files_edited": 1.032258064516129,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 1.3655913978494623,
+        "hunk_size": 10.187544802867382
+      },
+      "moderate": {
+        "n": 248,
+        "diff_size": 38.42741935483871,
+        "files_edited": 1.2862903225806452,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 2.4919354838709675,
+        "hunk_size": 13.940767700041892
+      },
+      "hard": {
+        "n": 39,
+        "diff_size": 109.2051282051282,
+        "files_edited": 2.051282051282051,
+        "files_added": 0.02564102564102564,
+        "reproducer_files": 0.0,
+        "hunks": 6.0,
+        "hunk_size": 16.889637926176384
+      },
+      "very hard": {
+        "n": 3,
+        "diff_size": 303.6666666666667,
+        "files_edited": 2.0,
+        "files_added": 0.0,
+        "reproducer_files": 0.0,
+        "hunks": 22.333333333333332,
+        "hunk_size": 15.965079365079367
+      }
+    },
+    "common_instances": 476
+  }
+}

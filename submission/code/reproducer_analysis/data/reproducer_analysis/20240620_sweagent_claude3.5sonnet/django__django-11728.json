@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test file test_replace_named_groups.py that reproduced the bug described in the issue - named groups at the end of patterns without trailing slashes weren't being replaced. The test initially failed, confirming the bug. After modifying the replace_named_groups function to handle the end-of-pattern case with an 'else' clause and reversing the replacement order, the test passed, confirming the fix works correctly.",
+  "traj_id": "django__django-11728",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 18,
+    "steps_total": 18,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16429",
+    "agent": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/utils/timesince.py b/django/utils/timesince.py\nindex 701c49bab9..f582d0e4f2 100644\n--- a/django/utils/timesince.py\n+++ b/django/utils/timesince.py\n@@ -97,6 +97,7 @@ def timesince(d, now=None, reversed=False, time_strings=None, depth=2):\n             d.hour,\n             d.minute,\n             d.second,\n+            tzinfo=d.tzinfo,\n         )\n     else:\n         pivot = d\n",
+    "ground_truth_patch": "diff --git a/django/utils/timesince.py b/django/utils/timesince.py\n--- a/django/utils/timesince.py\n+++ b/django/utils/timesince.py\n@@ -97,6 +97,7 @@ def timesince(d, now=None, reversed=False, time_strings=None, depth=2):\n             d.hour,\n             d.minute,\n             d.second,\n+            tzinfo=d.tzinfo,\n         )\n     else:\n         pivot = d\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a Git patch that adds a line `tzinfo=d.tzinfo,` to what appears to be a datetime constructor call within the `timesince` function in Django's utils module. The patch shows the modification with context lines including `d.hour,`, `d.minute,`, `d.second,` and the closing parenthesis and `else:` clause. The code in code sample 2 shows exactly the same Git patch - it adds the identical line `tzinfo=d.tzinfo,` in the same location within the same function, with identical context lines.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are completely identical in every aspect - the same file path, same line numbers, same added content, same context lines, and even the same whitespace and layout. The only difference is that code sample 1 includes the index hash in the diff header while code sample 2 does not, but this is just metadata about the Git patch format and doesn't affect the actual code content being modified.\"}"
+}

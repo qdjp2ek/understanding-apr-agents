@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-23534",
+    "agent": "20241029_OpenHands-CodeAct-2.1-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\nindex f4a555c13f..2aca8bab27 100644\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n",
+    "ground_truth_patch": "diff --git a/sympy/core/symbol.py b/sympy/core/symbol.py\n--- a/sympy/core/symbol.py\n+++ b/sympy/core/symbol.py\n@@ -791,7 +791,7 @@ def literal(s):\n         return tuple(result)\n     else:\n         for name in names:\n-            result.append(symbols(name, **args))\n+            result.append(symbols(name, cls=cls, **args))\n \n         return type(names)(result)\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a Git patch that modifies a function in sympy/core/symbol.py, specifically changing line 794 from `result.append(symbols(name, **args))` to `result.append(symbols(name, cls=cls, **args))`. The code in code sample 2 shows the exact same Git patch - it's modifying the same file, same function, same line number, with the identical change from `result.append(symbols(name, **args))` to `result.append(symbols(name, cls=cls, **args))`.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are identical patches showing the exact same modification to the same file. The only difference is minor formatting in the patch headers (code sample 2 is missing the index line), but the actual code change being made is completely identical in both samples, including whitespace, layout, and the specific modification being applied.\"}"
+}

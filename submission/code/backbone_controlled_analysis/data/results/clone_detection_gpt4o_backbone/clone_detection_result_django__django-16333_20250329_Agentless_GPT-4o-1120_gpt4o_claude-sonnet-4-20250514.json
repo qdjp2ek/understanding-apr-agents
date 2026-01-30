@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-16333",
+    "agent": "20250329_Agentless_GPT-4o-1120",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/contrib/auth/forms.py b/django/contrib/auth/forms.py\nindex 9d4c3a8..c71b56e 100644\n--- a/django/contrib/auth/forms.py\n+++ b/django/contrib/auth/forms.py\n@@ -141,6 +141,7 @@ class UserCreationForm(forms.ModelForm):\n         user.set_password(self.cleaned_data[\"password1\"])\n         if commit:\n             user.save()\n+            self.save_m2m()\n         return user\n \n \n",
+    "ground_truth_patch": "diff --git a/django/contrib/auth/forms.py b/django/contrib/auth/forms.py\n--- a/django/contrib/auth/forms.py\n+++ b/django/contrib/auth/forms.py\n@@ -141,6 +141,8 @@ def save(self, commit=True):\n         user.set_password(self.cleaned_data[\"password1\"])\n         if commit:\n             user.save()\n+            if hasattr(self, \"save_m2m\"):\n+                self.save_m2m()\n         return user\n \n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a direct call to `self.save_m2m()` after saving the user when `commit` is True. The code in code sample 2 shows a patch that adds a conditional check using `hasattr(self, 'save_m2m')` before calling `self.save_m2m()`, providing a safer approach that only calls the method if it exists.\", \"is_clone\": true, \"classification\": \"type-3\", \"reasoning\": \"These code samples are type-3 clones because they have the same overall structure and purpose (both add a call to save_m2m() in the same location within the save method), but code sample 2 includes an additional conditional statement (`if hasattr(self, 'save_m2m'):`) that modifies the logic. This represents a syntactically similar implementation with a modified statement that adds defensive programming.\"}"
+}

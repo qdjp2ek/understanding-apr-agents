@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "Agent created a reproducer that confirmed local links weren't being checked (marked as '-local-'), implemented a fix to validate local file existence, and re-ran the reproducer showing local links are now properly marked as 'broken' when files don't exist.",
+  "traj_id": "sphinx-doc__sphinx-7985",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 13,
+    "steps_total": 13,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a test script that reproduced the bug by testing the trim_docstring function with multiple test cases. The bug was confirmed when test case 3 (single line docstring) threw a 'ValueError: min() arg is an empty sequence' error. After implementing the fix, the agent re-ran the test script and all three test cases passed successfully, demonstrating that the bug was resolved.",
+  "traj_id": "django__django-12155",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 14,
+    "steps_total": 14,
+    "fields_truncated": []
+  }
+}

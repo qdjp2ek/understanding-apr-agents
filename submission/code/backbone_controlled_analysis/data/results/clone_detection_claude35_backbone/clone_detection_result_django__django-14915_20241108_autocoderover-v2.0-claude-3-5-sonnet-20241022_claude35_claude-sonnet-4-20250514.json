@@ -1,0 +1,10 @@
+{
+    "instance_id": "django__django-14915",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/django/forms/models.py b/django/forms/models.py\nindex 5dcf923c12..0ccc714afc 100644\n--- a/django/forms/models.py\n+++ b/django/forms/models.py\n@@ -1170,6 +1170,9 @@ class ModelChoiceIteratorValue:\n         if isinstance(other, ModelChoiceIteratorValue):\n             other = other.value\n         return self.value == other\n+        \n+    def __hash__(self):\n+        return hash(self.value)\n \n \n class ModelChoiceIterator:\n",
+    "ground_truth_patch": "diff --git a/django/forms/models.py b/django/forms/models.py\n--- a/django/forms/models.py\n+++ b/django/forms/models.py\n@@ -1166,6 +1166,9 @@ def __init__(self, value, instance):\n     def __str__(self):\n         return str(self.value)\n \n+    def __hash__(self):\n+        return hash(self.value)\n+\n     def __eq__(self, other):\n         if isinstance(other, ModelChoiceIteratorValue):\n             other = other.value\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a `__hash__` method to the `ModelChoiceIteratorValue` class after the existing `__eq__` method. The `__hash__` method returns `hash(self.value)`. The code in code sample 2 shows a different patch that also adds the same `__hash__` method to the same class, but it's being inserted before the `__eq__` method instead of after it.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they contain identical code (`def __hash__(self): return hash(self.value)`) with only differences in whitespace and layout. The actual method implementation is exactly the same - both add the same `__hash__` method to the same class, just in different positions relative to the `__eq__` method.\"}"
+}

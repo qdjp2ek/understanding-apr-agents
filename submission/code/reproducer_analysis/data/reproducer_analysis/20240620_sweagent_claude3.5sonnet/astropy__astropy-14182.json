@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script to test the RST format with header_rows parameter. However, when the script was executed, it showed that the feature was already working (no TypeError was raised), indicating the issue was already resolved in the installed Astropy version 6.0.1. Since the bug was not reproduced (the feature worked as expected), there was no fix to verify.",
+  "traj_id": "astropy__astropy-14182",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 36,
+    "steps_total": 36,
+    "fields_truncated": []
+  }
+}

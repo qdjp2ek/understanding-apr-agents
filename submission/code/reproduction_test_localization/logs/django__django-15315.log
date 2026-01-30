@@ -1,0 +1,36 @@
+[2026-01-11 20:13:57] Step 1 (File-Level Localization): STARTED
+[2026-01-11 20:14:31] Step 1 (File-Level Localization): COMPLETED
+[2026-01-11 20:14:31] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-11 20:15:07] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-11 20:15:07] Step 3 (Embedding Retrieval): STARTED
+[2026-01-11 20:16:05] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-11 20:16:05] Step 4 (Combine Localization): STARTED
+[2026-01-11 20:16:05] Step 4 (Combine Localization): COMPLETED
+[2026-01-11 20:16:05] Step 5 (Related Elements Localization): STARTED
+[2026-01-11 20:16:38] Step 5 (Related Elements Localization): COMPLETED
+[2026-01-11 20:16:38] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-11 20:17:27] Step 6 (Fine-Grain Line-Level Localization): COMPLETED
+[2026-01-11 20:17:27] Step 7 (Merge Localization): STARTED
+[2026-01-11 20:17:28] Step 7 (Merge Localization): COMPLETED
+[2026-01-11 22:50:00] Step 1 (File-Level Localization): STARTED
+[2026-01-11 22:50:04] Step 1 (File-Level Localization): COMPLETED
+[2026-01-11 22:50:04] Step 2 (File-Level Irrelevant Filtering): STARTED
+[2026-01-11 22:50:07] Step 2 (File-Level Irrelevant Filtering): COMPLETED
+[2026-01-11 22:50:07] Step 3 (Embedding Retrieval): STARTED
+[2026-01-11 22:50:12] Step 3 (Embedding Retrieval): COMPLETED
+[2026-01-11 22:50:12] Step 4 (Combine Localization): STARTED
+[2026-01-11 22:50:12] Step 4 (Combine Localization): FAILED (exit code: 1)
+--- BEGIN ERROR ---
+Traceback (most recent call last):
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 82, in <module>
+    main()
+  File "/Users/ic/Desktop/Agentless-repro-tests/agentless/fl/combine.py", line 70, in main
+    assert not os.path.exists(args.output_file), "Output file already exists"
+AssertionError: Output file already exists
+--- END ERROR ---
+[2026-01-11 22:50:12] Step 5 (Related Elements Localization): STARTED
+[2026-01-11 22:50:15] Step 5 (Related Elements Localization): COMPLETED
+[2026-01-11 22:50:15] Step 6 (Fine-Grain Line-Level Localization): STARTED
+[2026-01-11 22:50:17] Step 6 (Fine-Grain Line-Level Localization): COMPLETED
+[2026-01-11 22:50:17] Step 7 (Merge Localization): STARTED
+[2026-01-11 22:50:18] Step 7 (Merge Localization): COMPLETED

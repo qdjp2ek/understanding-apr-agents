@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": null,
+  "issue_reproduced": null,
+  "fix_verified_against_reproducer": null,
+  "confidence": "low",
+  "reasoning": "Failed to parse LLM response: python sympy/core/tests/test_mod_reduction.py\n.\n----------------------------------------------------------------------\nRan 1 test in 0.004s\n\nOK",
+  "traj_id": "sympy__sympy-15599",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 25,
+    "steps_total": 25,
+    "fields_truncated": []
+  }
+}

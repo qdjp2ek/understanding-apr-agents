@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": true,
+  "confidence": "medium",
+  "reasoning": "The agent created a comprehensive test script to reproduce the UnboundLocalError when max_post_process_passes=0, but the test never actually triggered the original bug - it passed immediately even before the fix was applied. However, the agent did successfully implement the correct fix (initializing substitutions=False before the loop) and verified that the test continued to pass after the fix. While the reproducer didn't demonstrate the original bug, the fix itself is correct and addresses the root cause of the UnboundLocalError.",
+  "traj_id": "django__django-14493",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 19,
+    "steps_total": 19,
+    "fields_truncated": []
+  }
+}

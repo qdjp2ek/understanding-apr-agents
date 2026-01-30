@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-13480",
+    "agent": "20240612_MASAI_gpt4o",
+    "difficulty": "<15 min fix",
+    "backbone": "gpt4o",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "--- a/sympy/functions/elementary/hyperbolic.py\t\n+++ b/sympy/functions/elementary/hyperbolic.py\t\n@@ -587,7 +587,7 @@\n                 x, m = _peeloff_ipi(arg)\n                 if m:\n                     cothm = coth(m)\n-                    if cotm is S.ComplexInfinity:\n+                    if cothm is S.ComplexInfinity:  # Fixed typo: replaced 'cotm' with 'cothm'\n                         return coth(x)\n                     else: # cothm == 0\n                         return tanh(x)\n",
+    "ground_truth_patch": "diff --git a/sympy/functions/elementary/hyperbolic.py b/sympy/functions/elementary/hyperbolic.py\n--- a/sympy/functions/elementary/hyperbolic.py\n+++ b/sympy/functions/elementary/hyperbolic.py\n@@ -587,7 +587,7 @@ def eval(cls, arg):\n                 x, m = _peeloff_ipi(arg)\n                 if m:\n                     cothm = coth(m)\n-                    if cotm is S.ComplexInfinity:\n+                    if cothm is S.ComplexInfinity:\n                         return coth(x)\n                     else: # cothm == 0\n                         return tanh(x)\n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that fixes a typo in a hyperbolic function implementation, changing 'cotm' to 'cothm' in a conditional statement and includes a comment explaining the fix. The code in code sample 2 shows the exact same patch that fixes the same typo by changing 'cotm' to 'cothm' in the same conditional statement, but without the explanatory comment.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they represent the exact same code change - fixing the typo from 'cotm' to 'cothm' in the same file at the same location. The only difference is the presence of an explanatory comment in sample 1, which falls under the definition of type-1 clones that are identical except for differences in comments, whitespace, and layout.\"}"
+}

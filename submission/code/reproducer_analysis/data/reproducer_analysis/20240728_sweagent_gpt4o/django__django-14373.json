@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script to test the DateFormat.Y() method with year 999. Initially it output '999' confirming the bug (no zero-padding). After modifying the Y() method to use '%04d' % self.data.year, they re-ran the reproducer and got '0999', confirming the fix works correctly.",
+  "traj_id": "django__django-14373",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 14,
+    "steps_total": 14,
+    "fields_truncated": []
+  }
+}

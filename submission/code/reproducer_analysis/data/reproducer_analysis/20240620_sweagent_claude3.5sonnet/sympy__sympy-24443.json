@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script with the exact code from the issue description, successfully reproduced the ValueError exception, made targeted fixes to the homomorphisms.py file to handle inverted generators properly, and then re-ran the reproducer which completed successfully without errors, confirming the fix resolved the issue.",
+  "traj_id": "sympy__sympy-24443",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 8,
+    "steps_total": 8,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that successfully demonstrated the issue - inspect.signature() was returning (*args, **kwargs) instead of the proper function signature. After applying the functools.wraps fix to manager.py, they re-ran the reproducer and confirmed the output now shows the expected signature: (objs, batch_size=None, ignore_conflicts=False, update_conflicts=False, update_fields=None, unique_fields=None). The fix was properly verified.",
+  "traj_id": "django__django-15731",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 44,
+    "steps_total": 44,
+    "fields_truncated": []
+  }
+}

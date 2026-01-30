@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "Agent created reproducer script, successfully reproduced the ValueError with evaluate(False) context, implemented fix by moving coordinate validation after evaluation and changing from im(a) check to is_real check, then verified fix works by re-running reproducer showing all tests pass including the previously failing context manager case.",
+  "traj_id": "sympy__sympy-22714",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 39,
+    "steps_total": 39,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "instance_id": "sympy__sympy-14711",
+    "agent": "20241108_autocoderover-v2.0-claude-3-5-sonnet-20241022",
+    "difficulty": "<15 min fix",
+    "backbone": "claude35",
+    "judge_model": "claude-sonnet-4-20250514",
+    "agent_patch": "diff --git a/sympy/physics/vector/vector.py b/sympy/physics/vector/vector.py\nindex a048ee57f1..8849119218 100644\n--- a/sympy/physics/vector/vector.py\n+++ b/sympy/physics/vector/vector.py\n@@ -57,6 +57,8 @@ def __hash__(self):\n \n     def __add__(self, other):\n         \"\"\"The add operator for Vector. \"\"\"\n+        if other == 0:\n+            return self\n         other = _check_vector(other)\n         return Vector(self.args + other.args)\n \n",
+    "ground_truth_patch": "diff --git a/sympy/physics/vector/vector.py b/sympy/physics/vector/vector.py\n--- a/sympy/physics/vector/vector.py\n+++ b/sympy/physics/vector/vector.py\n@@ -57,6 +57,8 @@ def __hash__(self):\n \n     def __add__(self, other):\n         \"\"\"The add operator for Vector. \"\"\"\n+        if other == 0:\n+            return self\n         other = _check_vector(other)\n         return Vector(self.args + other.args)\n \n",
+    "response": "{\"explanation\": \"The code in code sample 1 shows a patch that adds a check in the `__add__` method of a Vector class - if the `other` parameter equals 0, it returns `self` directly, otherwise it proceeds with the normal vector addition logic. The code in code sample 2 shows the exact same patch that adds the identical check in the `__add__` method - if `other` equals 0, it returns `self`, otherwise it continues with the normal vector addition process.\", \"is_clone\": true, \"classification\": \"type-1\", \"reasoning\": \"These code samples are type-1 clones because they are completely identical in terms of functionality, syntax, identifier names, and structure. The only difference is in the patch metadata (the index line is present in sample 1 but not in sample 2), but the actual code changes being made are character-for-character identical, including whitespace, comments, variable names, and logic flow.\"}"
+}

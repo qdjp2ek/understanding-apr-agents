@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that initially triggered the expected error 'Expression contains mixed types: DateTimeField, DurationField. You must set output_field.' Then they applied a fix using ExpressionWrapper with explicit output_field, re-ran the reproducer, and confirmed the query executed successfully with proper SQL generation.",
+  "traj_id": "django__django-13128",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 33,
+    "steps_total": 33,
+    "fields_truncated": []
+  }
+}

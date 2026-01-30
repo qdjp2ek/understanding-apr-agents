@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that successfully demonstrated the bug where modifying an array after passing it to annotate() affected the annotation position. After implementing a fix to copy the xy parameter in the _AnnotationBase class, the agent re-ran the reproducer and confirmed that both annotations maintained their original positions despite modifying the array afterward, proving the fix worked.",
+  "traj_id": "matplotlib__matplotlib-26466",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 33,
+    "steps_total": 33,
+    "fields_truncated": []
+  }
+}

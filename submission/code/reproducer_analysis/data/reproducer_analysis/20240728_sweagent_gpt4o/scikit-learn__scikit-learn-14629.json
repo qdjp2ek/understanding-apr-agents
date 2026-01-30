@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py file with the exact code from the issue report, successfully reproduced the AttributeError: 'MultiOutputClassifier' object has no attribute 'classes_', made the appropriate fix by changing estimator.classes_[i_label] to estimator.estimators_[i_label].classes_, and then re-ran the reproducer which executed without errors, confirming the fix resolved the issue.",
+  "traj_id": "scikit-learn__scikit-learn-14629",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 11,
+    "steps_total": 11,
+    "fields_truncated": []
+  }
+}

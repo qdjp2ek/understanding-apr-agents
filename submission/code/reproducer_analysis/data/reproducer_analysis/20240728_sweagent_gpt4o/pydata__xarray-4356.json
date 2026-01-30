@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce.py with the exact code from the issue, successfully reproduced the ValueError about min_count not being available for multiple dimensions, modified the nanops.py file to handle multiple dimensions by removing the ValueError and updating the calculation logic, then re-ran the reproducer which executed without errors, confirming the fix worked.",
+  "traj_id": "pydata__xarray-4356",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 11,
+    "steps_total": 11,
+    "fields_truncated": []
+  }
+}

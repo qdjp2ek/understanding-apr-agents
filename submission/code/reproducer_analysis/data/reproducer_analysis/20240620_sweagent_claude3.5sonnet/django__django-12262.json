@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created comprehensive test cases in tests/test_template_tags.py to reproduce the bug with keyword-only arguments in Django template tags. The tests initially failed with TemplateSyntaxError confirming the bug existed. After modifying the parse_bits function in django/template/library.py to properly handle keyword-only arguments with default values, all tests passed successfully, demonstrating the fix works correctly.",
+  "traj_id": "django__django-12262",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 67,
+    "steps_total": 67,
+    "fields_truncated": []
+  }
+}

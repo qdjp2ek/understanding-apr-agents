@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "high",
+  "reasoning": "The agent attempted to create reproducer scripts (cycle_data.py and test_cycle_data.py) but was unable to properly reproduce the original issue due to configuration problems and missing dependencies. The agent made a code change to django/db/models/deletion.py adding .only('id') to limit fields fetched during deletion, but never successfully ran the reproducer to verify the fix worked. The trajectory ended with repeated configuration errors and the agent was unable to execute the test cases.",
+  "traj_id": "django__django-11087",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 60,
+    "steps_total": 60,
+    "fields_truncated": []
+  }
+}

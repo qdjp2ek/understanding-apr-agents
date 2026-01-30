@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "medium",
+  "reasoning": "The agent created a test script to verify the fix worked, but never actually reproduced the original bug first. The test script only ran after the fix was applied and showed correct signature behavior, but there's no evidence the bug existed before the fix or that the original incorrect behavior was demonstrated.",
+  "traj_id": "django__django-15731",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 19,
+    "steps_total": 19,
+    "fields_truncated": []
+  }
+}

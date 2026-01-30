@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproduce.py script that successfully demonstrated the issue - the lambdified function showed '232/3' instead of using mpmath's high-precision representation. After implementing the fix by adding a _print_Rational method to MpmathPrinter class, the agent re-ran the reproducer and confirmed the fix worked - the output now shows 'mpf(-232)/mpf(3)' with proper high-precision arithmetic, and the numerical results show the expected precision improvement.",
+  "traj_id": "sympy__sympy-14976",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 51,
+    "steps_total": 51,
+    "fields_truncated": []
+  }
+}

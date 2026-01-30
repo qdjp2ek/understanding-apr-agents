@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script with the exact code from the issue description, successfully reproduced the IndexError bug, implemented a comprehensive fix to handle feature name mismatches in the export_text function, and verified the fix by re-running the reproducer which then executed successfully and produced the expected tree output without errors.",
+  "traj_id": "scikit-learn__scikit-learn-14053",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 19,
+    "steps_total": 19,
+    "fields_truncated": []
+  }
+}

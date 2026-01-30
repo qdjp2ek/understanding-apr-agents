@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created a reproducer script that initially showed the bug with error 'Error: one of the arguments --shop-id --shop is required'. After implementing the fix to handle mutually exclusive groups in call_command, the agent re-ran the reproducer and it successfully output 'Shop ID: 1', demonstrating the bug was fixed.",
+  "traj_id": "django__django-11749",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 24,
+    "steps_total": 24,
+    "fields_truncated": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": true,
+  "fix_verified_against_reproducer": true,
+  "confidence": "high",
+  "reasoning": "The agent created reproduce_bug.py to test the issue with URLs containing leading dots. The bug was successfully reproduced, showing LocationParseError when calling requests.get('http://.example.com'). The agent then implemented a fix in requests/models.py to handle URLs with leading dots in the host part by removing the dot and reconstructing the URL. After the fix, the reproducer script ran successfully without any errors, confirming the bug was resolved.",
+  "traj_id": "psf__requests-5414",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 19,
+    "steps_total": 19,
+    "fields_truncated": []
+  }
+}

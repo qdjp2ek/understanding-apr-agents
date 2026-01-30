@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent attempted to create test files to reproduce the issue but encountered repeated syntax errors and Django setup problems that prevented successful execution. The agent successfully made the code fix by adding an early return check for None username/password in the ModelBackend.authenticate method, but was unable to verify the fix due to configuration issues with the test setup. The reproducer was never successfully executed to confirm either the original bug or that the fix resolved it.",
+  "traj_id": "django__django-11451",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 54,
+    "steps_total": 54,
+    "fields_truncated": []
+  }
+}

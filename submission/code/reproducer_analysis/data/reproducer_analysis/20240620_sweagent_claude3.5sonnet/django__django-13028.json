@@ -1,0 +1,14 @@
+{
+  "issue_reproducer_attempted": true,
+  "issue_reproduced": false,
+  "fix_verified_against_reproducer": false,
+  "confidence": "low",
+  "reasoning": "The agent created a test file to reproduce the issue, but the test didn't actually demonstrate the original bug. The agent modified the check_filterable method without first confirming the bug existed, then ran the test which passed - but this doesn't verify the fix since the test was written after the fix and may not have properly reproduced the original issue described in the trajectory.",
+  "traj_id": "django__django-13028",
+  "truncation_info": {
+    "trajectory_truncated": false,
+    "steps_included": 14,
+    "steps_total": 14,
+    "fields_truncated": []
+  }
+}
